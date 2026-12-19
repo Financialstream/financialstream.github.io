@@ -1,0 +1,276 @@
+// Financial Stream: one bounded manual orbit, local touch guidance and six standard links.
+const languageCopy = {
+  ru: {
+    group:'Услуги на композиции', title:'Направления работы Financial Stream',
+    labels:['Регистрация бизнеса','Учёт в QuickBooks','Отчётность по налогу с продаж','Payroll и квартальные отчёты L&I','Налоговые декларации','Финансовые консультации'],
+    detail:'Подробнее',
+    surface:'Интерактивная 3D-композиция Financial Stream',
+    help:'Стрелки влево и вправо поворачивают композицию. Когда отпускаете клавишу, ракурс возвращается сам. Home или Escape возвращают исходный ракурс сразу.'
+  },
+  en: {
+    group:'Services on the sculpture', title:'Financial Stream services',
+    labels:['Business setup','QuickBooks bookkeeping','Sales tax reporting','Payroll and quarterly L&I reporting','Tax return preparation','Financial consulting'],
+    detail:'Learn more',
+    surface:'Interactive Financial Stream 3D sculpture',
+    help:'Use Left and Right to turn the sculpture. Release the arrow to return to center. Home or Escape returns to center immediately.'
+  }
+};
+const slugs=['company-formation','quickbooks-bookkeeping','sales-tax-dor-reporting','payroll-li-quarterly','tax-returns','financial-consulting'];
+export const sceneServiceHref=(lang,i)=>slugs[i] ? 'https://financialstreamllc.com/'+(lang==='ru'?'ru/':'')+'services/'+slugs[i]+'.html' : null;
+export const angleLimit=pointerType=>pointerType==='touch'?16:20;
+const clamp=(v,limit)=>Math.max(-limit,Math.min(limit,v));
+const RADIANS=Math.PI/180;
+export const RETURN_MS=300;
+export function returningYaw(from,elapsed){
+  if(elapsed>=RETURN_MS)return 0;
+  return from*(1-Math.max(0,elapsed)/RETURN_MS)**3;
+}
+
+// Skip diagonals and preserve the native vertical-scrolling/pinch path at all times.
+export function gestureAxis(dx,dy) {
+  if(Math.max(Math.abs(dx),Math.abs(dy))<12)return 'pending';
+  return Math.abs(dx)>=12&&Math.abs(dx)>Math.abs(dy)*1.35?'turn':'native';
+}
+export function rotationAfterDrag(from,dx,pointerType) {
+  const rate=pointerType==='touch'?.16:.085;
+  return clamp(from+Math.sign(dx)*Math.max(0,Math.abs(dx)-12)*rate,angleLimit(pointerType));
+}
+
+export async function mountFinancialScene(HeroClass, copy, duration) {
+  const lang=new URLSearchParams(location.search).get('lang')==='ru'?'ru':'en';
+  const t=languageCopy[lang];
+  document.documentElement.lang=lang;
+  document.title=t.title;
+  const scene=document.getElementById('scene'), stage=document.getElementById('stage');
+  const layer=document.getElementById('targets'), info=document.getElementById('caption');
+  const poster=document.getElementById('poster');
+  poster.src='./assets/fs-v8-pose-'+lang+'.webp';poster.alt=copy[lang].aria;layer.setAttribute('aria-label',t.group);
+  const media=matchMedia('(prefers-reduced-motion: reduce)');
+  const coarse=matchMedia('(pointer: coarse)');
+  const hero=new HeroClass(stage,{language:lang,playing:!media.matches});
+  const controls=document.getElementById('scene-controls');
+  const details=document.getElementById('scene-detail');
+  document.getElementById('scene-keys').textContent=t.help;
+  const targets=[];
+  let hover=-1,focus=-1,touchSelection=-1,selected=-2,orientation=0;
+  let active=null,blockClick=false,lastPointer=null,controller,returnFrame=0,returnDelay=0;
+  const canTurn=()=>hero.ready && !hero.playing && hero.time>=duration;
+  function applyYaw(degrees) {
+    if(degrees===orientation)return;
+    orientation=degrees;hero.cameraYaw=orientation*RADIANS;
+    hero.invalidate();
+  }
+  function stopReturn(){
+    if(returnFrame)cancelAnimationFrame(returnFrame);
+    if(returnDelay)clearTimeout(returnDelay);
+    returnFrame=returnDelay=0;
+  }
+  function returnToCenter({immediate=false}={}){
+    stopReturn();
+    if(!orientation)return;
+    if(immediate||media.matches||document.hidden){applyYaw(0);return;}
+    const from=orientation, start=performance.now();
+    function sample(now){
+      returnFrame=0;
+      if(!canTurn())return;
+      const yaw=returningYaw(from,now-start);
+      applyYaw(yaw);
+      if(yaw!==0)returnFrame=requestAnimationFrame(sample);
+    }
+    returnFrame=requestAnimationFrame(sample);
+  }
+  function endKeyboardTurn(){
+    if(active?.turn||!orientation||returnDelay||returnFrame)return;
+    // A discrete key press remains perceptible before returning, even with Reduced Motion.
+    returnDelay=setTimeout(()=>returnToCenter(),160);
+  }
+  function paint(){
+    const id=hover>=0?hover:focus>=0?focus:touchSelection;
+    if(selected===id)return;
+    selected=id;
+    hero.serviceGroups.forEach((g,i)=>{
+      const on=id===i,a=g.userData;
+      a.glow=on?1:0;
+      a.panel.material.color.copy(a.idleColor);
+      if(on)a.panel.material.color.setHex(0x7da9c5);
+      a.outline.visible=!on;a.brightOutline.visible=on;
+      a.panel.material.emissive.setHex(on?0x225584:0x000000);
+      a.panel.material.emissiveIntensity=on?.22:0;
+      a.rail.material.emissive.setHex(on?0x2a82b6:0x000000);
+      a.rail.material.emissiveIntensity=on?.78:0;
+      a.line.material.emissive.setHex(on?0x317ab0:0x000000);
+      a.line.material.emissiveIntensity=on?.76:0;
+    });
+    info.textContent=id<0?'':t.labels[id];
+    hero.invalidate();
+    document.body.dataset.selection=id;
+  }
+  function chooseTouch(i) {
+    touchSelection=i;
+    details.hidden=i<0;
+    if(i>=0){
+      details.href=sceneServiceHref(lang,i);
+      details.textContent=t.detail+' →';
+      details.setAttribute('aria-label',t.detail+': '+t.labels[i]);
+    } else {
+      details.removeAttribute('href');
+    }
+    paint();
+  }
+  function finish({center=true}={}) {
+    if(!active)return;
+    const a=active;active=null;
+    delete scene.dataset.dragging;
+    if(scene.hasPointerCapture?.(a.id)){
+      try{scene.releasePointerCapture(a.id);}catch{/* already released */}
+    }
+    if(a.turn&&center)returnToCenter();
+  }
+  function fallback(){
+    finish({center:false});stopReturn();controller?.abort();
+    stage.removeAttribute('tabindex');
+    document.body.dataset.mode='still';
+    layer.hidden=true;controls.hidden=true;
+    poster.removeAttribute('aria-hidden');
+  }
+  stage.addEventListener('scenefallback',fallback,{once:true});
+
+  function addLink(i){
+    const a=document.createElement('a');
+    a.className='hit';a.dataset.index=String(i);a.href=sceneServiceHref(lang,i);a.target='_parent';a.draggable=false;
+    a.setAttribute('aria-label',t.labels[i]);
+    a.addEventListener('pointerenter', e=>{
+      if(e.pointerType!=='touch'&&!active?.turn){hover=i;paint();}
+    });
+    a.addEventListener('pointerleave',()=>{
+      if(hover===i){hover=-1;paint();}
+    });
+    a.addEventListener('focus',()=>{if(a.matches(':focus-visible')){focus=i;paint();}});
+    a.addEventListener('blur',()=>{if(focus===i){focus=-1;paint();}});
+    a.addEventListener('keydown',e=>{
+      if(e.key==='Escape'){hover=focus=-1;chooseTouch(-1);return;}
+      const next={ArrowUp:-1,ArrowLeft:-1,ArrowDown:1,ArrowRight:1}[e.key];
+      if(next){e.preventDefault();targets[(i+6+next)%6]?.focus();}
+    });
+    targets.push(a);layer.append(a);
+  }
+  let lastProject=0,oldWidth=-1,oldHeight=-1;
+  function positionHits(){
+    if(!hero.serviceGroups.length)return;
+    const now=performance.now(),w=stage.clientWidth,h=stage.clientHeight;
+    if(hero.playing&&w===oldWidth&&h===oldHeight&&now-lastProject<33)return;
+    oldWidth=w;oldHeight=h;lastProject=now;
+    hero.camera.updateMatrixWorld(true);hero.root.updateMatrixWorld(true);
+    hero.serviceGroups.forEach((g,i)=>{
+      const box=targets[i];if(!box)return;
+      const project=(x,y)=>{const p=g.position.clone().set(x,y,.09);g.localToWorld(p);p.project(hero.camera);return[(p.x+1)*w/2,(1-p.y)*h/2,p.z];};
+      const corners=[project(-1.14,.44),project(1.14,.44),project(-1.14,-.44),project(1.14,-.44)];
+      const xs=corners.map(c=>c[0]),ys=corners.map(c=>c[1]);const x=Math.min(...xs),y=Math.min(...ys);
+      const sw=Math.max(...xs)-x,sh=Math.max(...ys)-y;
+      // Nearer panels win if their hit rectangles meet at the ends of the orbit.
+      box.style.zIndex=String(Math.round((1-corners.reduce((n,c)=>n+c[2],0)/4)*100000));
+      box.style.left=x.toFixed(1)+'px';box.style.top=(y-(Math.max(25,sh)-sh)*.5).toFixed(1)+'px';
+      box.style.width=sw.toFixed(1)+'px';box.style.height=Math.max(25,sh).toFixed(1)+'px';
+    });
+  }
+
+  function onDown(e) {
+    if(e.pointerType==='touch' && e.isPrimary===false) {
+      if(active){blockClick=true;touchSelection=-1;chooseTouch(-1);finish();}
+      return;
+    }
+    if(e.button!==0)return;
+    blockClick=false;
+    lastPointer={type:e.pointerType,time:performance.now()};
+    if(e.target.closest?.('#scene-controls') || active)return;
+    active={id:e.pointerId,x:e.clientX,y:e.clientY,from:orientation,type:e.pointerType,allowed:canTurn(),turn:false};
+  }
+  function onMove(e){
+    if(!active || active.id!==e.pointerId)return;
+    if(active.type==='mouse'){
+      const {left,top,right,bottom}=scene.getBoundingClientRect();
+      if(e.clientX<left||e.clientX>right||e.clientY<top||e.clientY>bottom){blockClick=true;finish();return;}
+    }
+    const dx=e.clientX-active.x,dy=e.clientY-active.y;
+    if(!active.turn){
+      const axis=gestureAxis(dx,dy);
+      if(axis==='pending')return;
+      blockClick=true;
+      if(axis==='native'||!active.allowed){finish();return;}
+      stopReturn();
+      active.from=orientation;
+      active.turn=true;
+      scene.dataset.dragging='true';
+      hover=-1;chooseTouch(-1);
+      try{scene.setPointerCapture(e.pointerId);}catch{/* pointer released already */}
+    }
+    // No preventDefault: touch-action expresses native pan-y + pinch-zoom.
+    applyYaw(rotationAfterDrag(active.from,dx,active.type));
+  }
+  function onUp(e){
+    if(active?.id===e.pointerId)finish();
+  }
+  function onCancel(e){
+    if(active?.id===e.pointerId){blockClick=true;finish();}
+  }
+  function onClick(e) {
+    // A pointer-generated click after a drag/swipe cannot activate any anchor.
+    if(blockClick && e.detail!==0){blockClick=false;e.preventDefault();e.stopImmediatePropagation();return;}
+    const tile=e.target.closest?.('a.hit');
+    if(!tile || e.detail===0)return; // Native keyboard click always follows the actual link.
+    const recent=lastPointer && performance.now()-lastPointer.time<1800;
+    const touch=(recent && lastPointer.type==='touch') || e.pointerType==='touch' || e.sourceCapabilities?.firesTouchEvents || (!recent && coarse.matches);
+    if(touch){
+      e.preventDefault();
+      hover=focus=-1;
+      chooseTouch(Number(tile.dataset.index));
+    }
+  }
+  function onLeave(e){
+    if(active?.id===e.pointerId&&active.type==='mouse'){blockClick=true;finish();}
+  }
+  function enableInput(){
+    controller=new AbortController();
+    const opts={signal:controller.signal},passive={...opts,passive:true};
+    scene.addEventListener('pointerdown',onDown,passive);
+    window.addEventListener('pointermove',onMove,passive);
+    window.addEventListener('pointerup',onUp,passive);
+    window.addEventListener('pointercancel',onCancel,passive);
+    scene.addEventListener('lostpointercapture',onCancel,passive);
+    scene.addEventListener('pointerleave',onLeave,passive);
+    window.addEventListener('blur',()=>{if(active){blockClick=true;finish();}else endKeyboardTurn();},opts);
+    document.addEventListener('visibilitychange',()=>{
+      if(document.hidden){
+        if(active){blockClick=true;finish({center:false});}
+        returnToCenter({immediate:true});
+      }
+    },opts);
+    media.addEventListener('change',e=>{if(e.matches&&!active?.turn&&returnFrame)returnToCenter({immediate:true});},opts);
+    scene.addEventListener('click',onClick,{...opts,capture:true});
+    layer.addEventListener('dragstart',e=>e.preventDefault(),opts);
+    stage.tabIndex=0;
+    stage.setAttribute('role','group');
+    stage.setAttribute('aria-label',t.surface);
+    stage.setAttribute('aria-describedby','scene-keys');
+    stage.setAttribute('aria-keyshortcuts','ArrowLeft ArrowRight Home Escape');
+    stage.addEventListener('keydown',e=>{
+      if(!canTurn()||active?.turn)return;
+      if(e.key==='Home'||e.key==='Escape'){e.preventDefault();returnToCenter({immediate:true});return;}
+      const dir=e.key==='ArrowLeft'?-1:e.key==='ArrowRight'?1:0;
+      if(dir){e.preventDefault();stopReturn();applyYaw(clamp(orientation+dir*4,coarse.matches?16:20));}
+    },opts);
+    stage.addEventListener('keyup',e=>{
+      if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();endKeyboardTurn();}
+    },opts);
+    stage.addEventListener('blur',endKeyboardTurn,opts);
+  }
+  try {
+    await hero.init();
+    if(!hero.ready)throw new Error('Render not ready');
+    for(let i=0;i<slugs.length;i++)addLink(i);
+    hero.onArtwork=positionHits;hero.onArtwork();
+    enableInput();
+    document.body.dataset.mode='webgl';layer.hidden=false;controls.hidden=false;poster.setAttribute('aria-hidden','true');
+    hero.startLoop();paint();
+  } catch {fallback();}
+}
