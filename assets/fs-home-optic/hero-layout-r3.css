@@ -1,0 +1,50 @@
+/* Financial Stream homepage only. Preserve original type, colour, shell and editorial copy. */
+.hero.fs-hero-r3{max-height:none}
+.fs-hero-r3 .fs-home-optic-slot{position:relative;isolation:isolate;min-width:0;width:100%;max-width:54rem;align-self:center;justify-self:center}
+.fs-hero-r3 .fs-home-optic-slot [data-fs-optic]{display:block;width:100%;max-width:100%}
+.fs-hero-r3 .fs-home-optic-slot img,.fs-hero-r3 .fs-home-optic-slot canvas{max-width:100%}
+.hero.fs-hero-r3 .fs-hero-r3-actions{margin-block-start:26px}
+.hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fs-hero-r3 .hero-support-lines{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:.4rem clamp(.5rem,1.2vw,1rem);margin:.4rem auto 0;width:100%;max-width:44rem;
+}
+.fs-hero-r3 .hero-support-lines .hero-support-chip{
+  display:inline;min-width:0;padding:0;border:0;border-radius:0;box-shadow:none;
+  background:transparent;white-space:normal;line-height:1.35;font-size:.78rem;
+  color:#355262;text-align:center;opacity:1
+}
+.fs-hero-r3 .hero-support-lines .hero-support-chip::before{display:none}
+@media (max-width:1024px){
+  .hero.fs-hero-r3{padding-top:clamp(24px,4.4vw,38px);padding-bottom:clamp(22px,4vw,36px)}
+  .hero.fs-hero-r3 .hero-grid--premium{gap:clamp(12px,2vw,22px)}
+  .fs-hero-r3 .fs-home-optic-slot{width:min(100%,39rem);margin-inline:auto}
+  .hero.fs-hero-r3 .fs-hero-r3-actions{margin-block-start:clamp(14px,3vw,24px)}
+}
+@media (max-width:680px){
+  .hero.fs-hero-r3 .hero-copy{container-type:inline-size}
+  .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions{
+    grid-template-columns:1fr;width:100%;max-width:34rem;gap:8px
+  }
+  .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions .btn{
+    min-width:0;min-height:48px;padding:8px clamp(8px,2vw,14px);line-height:1.2;
+    font-size:.875rem;white-space:normal;overflow-wrap:normal
+  }
+  @container (min-width:316px){
+    .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions{grid-template-columns:minmax(0,1.32fr) minmax(0,1fr)}
+  }
+  .fs-hero-r3 .fs-home-optic-slot{width:100%;max-width:28rem}
+  .fs-hero-r3 .hero-support-lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 8px;margin-top:4px}
+}
+@media(max-width:420px){
+  html[lang="ru"] .hero.fs-hero-r3 .hero-copy .hero-title-premium{font-size:clamp(23px,7.65vw,32px);letter-spacing:-.045em}
+}
+/* Russian long CTA: preserve the phrase and make both button labels fit two lines. */
+@media(max-width:680px){
+  html[lang="ru"] .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions{grid-template-columns:1fr}
+  @container (min-width:330px){
+    html[lang="ru"] .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions{grid-template-columns:minmax(0,2.4fr) minmax(0,1fr)}
+    html[lang="ru"] .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions .btn-primary{padding-inline:8px}
+    html[lang="ru"] .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions .btn-secondary{padding-inline:5px}
+  }
+}

@@ -1,0 +1,158 @@
+/* Financial Stream — HOME E5 / editorial instrument set.
+   Intentionally scoped below the hero. Colors derived from the existing blue, steel and sea-glass palette. */
+.fs-home-r5 {
+ --r5-navy:#172f40; --r5-teal:#275d68; --r5-copy:#3e5869; --r5-muted:#4f6878;
+ --r5-rule:#c9d6dd; --r5-edge:#94abb6; --r5-ice:#f1f6f7; --r5-paper:#fcfdfd;
+}
+.fs-home-r5 :is(.proof-strip,.services-overview,.situation-clarity,.process-section,.filing-section,.client-trust-section,.resource-library-section,.answer-desk-section,.final-cta-section) :is(h2,h3) {
+ text-wrap:balance;
+}
+.fs-home-r5 :is(.proof-strip,.services-overview,.situation-clarity,.process-section,.filing-section,.client-trust-section,.resource-library-section,.answer-desk-section,.final-cta-section) :is(a,button):focus-visible{
+ outline:3px solid #237181; outline-offset:4px;
+}
+
+/* Proof is a band of facts, not three collectible floating tiles. */
+.fs-home-r5 .proof-strip .proof-strip__grid{gap:0;border-block:1px solid var(--r5-edge);background:linear-gradient(106deg,#f7fafb,#edf3f5 54%,#f9fbfb)}
+.fs-home-r5 .proof-strip .proof-card{min-height:0;padding:clamp(21px,2.5vw,34px);border:0;border-radius:0;box-shadow:none;background:none}
+.fs-home-r5 .proof-strip .proof-card+.proof-card{border-inline-start:1px solid var(--r5-rule)}
+.fs-home-r5 .proof-strip .proof-card::before,.fs-home-r5 .proof-strip .proof-card::after{content:none}
+.fs-home-r5 .proof-strip .proof-icon{width:30px;height:30px;margin-bottom:12px;border:0;border-radius:6px;box-shadow:none;background:#dce9ec;color:var(--r5-teal)}
+.fs-home-r5 .proof-strip .proof-value{max-width:25ch;color:var(--r5-navy);font-variant-numeric:tabular-nums;font-size:clamp(1.28rem,2vw,1.86rem);line-height:1.15;letter-spacing:-.035em}
+.fs-home-r5 .proof-strip .proof-copy{margin-top:8px;color:var(--r5-copy);line-height:1.52}
+
+/* One service atlas, three departments, six native optical emblems. */
+.fs-home-r5 .services-overview .service-map--hybrid{padding:clamp(8px,1.3vw,19px);background:var(--r5-paper);border:1px solid var(--r5-rule);border-radius:20px;box-shadow:0 12px 34px -28px #315266}
+.fs-home-r5 .services-overview .service-bucket{gap:16px;border:none;background:transparent;box-shadow:none;border-radius:0;padding:clamp(16px,1.6vw,24px)}
+.fs-home-r5 .services-overview .service-bucket__head{display:block;padding:0 2px 10px;border-bottom:1px solid #a4b9c2}
+.fs-home-r5 .services-overview .service-map__motif{display:none}
+.fs-home-r5 .services-overview .service-bucket__head h3{font-size:clamp(1.16rem,1.7vw,1.52rem);font-weight:720;line-height:1.17;letter-spacing:-.035em;color:var(--r5-navy)}
+.fs-home-r5 .services-overview .service-bucket__head p{font-size:.9rem;line-height:1.48;color:var(--r5-muted)}
+.fs-home-r5 .services-overview .service-bucket__rows{border:0;padding:0}
+.fs-home-r5 .services-overview .service-row{margin:0;padding:13px 6px 17px;border:0;border-radius:8px;background:transparent;box-shadow:none}
+.fs-home-r5 .services-overview .service-row+.service-row{margin:0;border-top:1px solid #d9e1e4}
+.fs-home-r5 .services-overview .service-row::before{content:none}
+.fs-home-r5 .services-overview .service-row[data-r5-art=formation]{--r5-art:url('formation.svg')}
+.fs-home-r5 .services-overview .service-row[data-r5-art=consulting]{--r5-art:url('consulting.svg')}
+.fs-home-r5 .services-overview .service-row[data-r5-art=bookkeeping]{--r5-art:url('bookkeeping.svg')}
+.fs-home-r5 .services-overview .service-row[data-r5-art=payroll]{--r5-art:url('payroll.svg')}
+.fs-home-r5 .services-overview .service-row[data-r5-art=returns]{--r5-art:url('returns.svg')}
+.fs-home-r5 .services-overview .service-row[data-r5-art=sales-tax]{--r5-art:url('sales-tax.svg')}
+.fs-home-r5 .services-overview .service-row .service-row__title{width:100%;display:grid;grid-template-columns:clamp(42px,4.1vw,58px) minmax(0,1fr);align-items:center;gap:10px;position:relative;min-height:48px;font-size:clamp(1.06rem,1.27vw,1.24rem);line-height:1.24;font-weight:730;letter-spacing:-.024em;color:#174456;transform:none;text-wrap:pretty}
+.fs-home-r5 .services-overview .service-row__title::before{content:"";display:block;width:100%;aspect-ratio:1;background:var(--r5-art) center/contain no-repeat;transition:transform .2s ease}
+.fs-home-r5 .services-overview .service-row__title::after{content:none}
+.fs-home-r5 .services-overview .service-row p:not(.service-row__meta){margin-top:6px;color:var(--r5-copy);font-size:.94rem;line-height:1.52}
+.fs-home-r5 .services-overview .service-row .service-row__meta{margin-top:8px;color:#375c69;font-size:.8rem;font-weight:650;line-height:1.45}
+@media(hover:hover) and (pointer:fine){
+ .fs-home-r5 .services-overview .service-row:has(.service-row__title:hover){background:#eef4f5;box-shadow:none}
+ .fs-home-r5 .services-overview .service-row__title:hover::before{transform:translateY(-2px)}
+ .fs-home-r5 .services-overview .service-row .service-row__title:hover{color:#0d5967;transform:none}
+}
+
+/* Diagnostic: a thin index tab shows the selection; only the answer is elevated. */
+.fs-home-r5 .situation-clarity .situation-diagnostic__selector{background:#f5f8f8;border:1px solid #cfdbdf;border-radius:16px;box-shadow:none}
+.fs-home-r5 .situation-clarity .situation-diagnostic__trigger{border-radius:7px}
+.fs-home-r5 .situation-clarity .situation-diagnostic__trigger.is-active{background:#dce9eb;color:#163e4b;border-color:transparent;box-shadow:inset 3px 0 #3c7781}
+.fs-home-r5 .situation-clarity .situation-diagnostic__panel{background:linear-gradient(128deg,#fff 10%,#f5f9f9 92%);border:1px solid #b6c9d0;border-radius:18px;box-shadow:0 16px 30px -28px #243f50}
+.fs-home-r5 .situation-clarity .situation-diagnostic__kicker{color:var(--r5-teal);letter-spacing:.055em}
+.fs-home-r5 .situation-clarity .situation-diagnostic__grid h4{color:var(--r5-navy)}
+
+/* Process becomes a calm five-stop rail (no sticky card ever masks the next step). */
+.fs-home-r5 .process-section .process-workflow{max-width:100%;margin-inline:auto}
+.fs-home-r5 .process-section .process-stack{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding-bottom:0;border-top:1px solid #94acb5;background:transparent}
+.fs-home-r5 .process-section .process-stack::before{content:none}
+.fs-home-r5 .process-section .process-card,.fs-home-r5 .process-section .process-card:nth-child(n){position:relative;top:auto;z-index:auto;min-height:0;margin:0;transform:none;padding:clamp(18px,2vw,29px) 4px;border:0;border-bottom:1px solid #c9d6db;border-radius:0;box-shadow:none;background:transparent;display:grid;grid-template-columns:clamp(48px,6vw,84px) minmax(0,1fr);grid-template-areas:"number title" "number copy";align-items:start;column-gap:clamp(12px,1.8vw,26px);row-gap:5px}
+.fs-home-r5 .process-section .process-card::before,.fs-home-r5 .process-section .process-card::after{content:none}
+/* The settled rail must outrank the inherited nth-child reveal transforms. */
+.proto-ready .fs-home-r5 .process-section.is-visible .process-card:nth-child(n){transform:none}
+.fs-home-r5 .process-section .process-card__number{font-size:clamp(1.32rem,2.5vw,2.1rem);font-variant-numeric:tabular-nums;line-height:1.1;letter-spacing:-.055em;font-weight:560;color:#37717d}
+.fs-home-r5 .process-section .process-card h3{align-self:start;max-width:none;margin:0;color:var(--r5-navy);font-size:clamp(1.15rem,1.7vw,1.52rem);line-height:1.22}
+.fs-home-r5 .process-section .process-card p{max-width:64ch;margin:0;color:var(--r5-copy);line-height:1.55}
+@media(min-width:1000px){
+ .fs-home-r5 .process-section .process-card,.fs-home-r5 .process-section .process-card:nth-child(n){grid-template-columns:66px minmax(0,.78fr) minmax(0,1.22fr);grid-template-areas:"number title copy";align-items:baseline;gap:clamp(16px,2.3vw,32px)}
+ .fs-home-r5 .process-section .process-card h3,.fs-home-r5 .process-section .process-card p{align-self:baseline}
+}
+
+/* Preparation: an edged dossier, clear index, fine rules, no decorations on the content. */
+.fs-home-r5 .filing-section .filing-dossier{border:1px solid #afc2ca;border-radius:14px;background:linear-gradient(90deg,#d7e5e8 0 5px,#fbfcfc 5px 100%);box-shadow:0 12px 34px -27px #284052}
+.fs-home-r5 .filing-section .filing-dossier__label{color:var(--r5-teal);letter-spacing:.06em}
+.fs-home-r5 .filing-section .filing-record{border-top-color:#c6d5da}
+.fs-home-r5 .filing-section .filing-record__index{color:#356673;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.fs-home-r5 .filing-section .filing-record__body h3{color:var(--r5-navy)}
+.fs-home-r5 .filing-section .filing-markers{color:#456671}
+
+/* Proof by people stays human: genuine testimonials and all originals retained. */
+.fs-home-r5 .client-trust-section .trust-marquee{border-block:1px solid #cdd9dd;padding-block:14px}
+.fs-home-r5 .client-trust-section .trust-card.trust-card--testimonial{border-radius:16px;border-color:#c7d4d9;background:#fdfdfc;box-shadow:0 10px 28px -24px #203b4c}
+.fs-home-r5 .client-trust-section .trust-card.trust-card--sage{background:#f1f6f3}
+.fs-home-r5 .client-trust-section .trust-card.trust-card--champagne{background:#f8f5ef}
+.fs-home-r5 .client-trust-section .trust-card blockquote{color:#253e4d;line-height:1.58;font-weight:480}
+.fs-home-r5 .client-trust-section .trust-quote{color:#b8cbd0}
+.fs-home-r5 .client-trust-section .trust-card--proof{border-radius:16px}
+.fs-home-r5 .client-trust-section .trust-author{color:#304c5b}
+
+/* Resource library: the first guide is a book cover, the other guides an editorial index. */
+.fs-home-r5 .resource-library-section .resource-featured-card{isolation:isolate;overflow:hidden;border:1px solid #284654;border-radius:18px;box-shadow:0 12px 32px -24px #1b3546;color:#fff;background:radial-gradient(ellipse at 95% 9%,#436e75 0,transparent 50%),linear-gradient(145deg,#253f51,#172e40 75%)}
+.fs-home-r5 .resource-library-section .resource-featured-card::before,.fs-home-r5 .resource-library-section .resource-featured-card::after{content:none}
+.fs-home-r5 .resource-library-section .resource-featured-card h3{display:block;color:#fff;text-wrap:balance;overflow:visible;-webkit-line-clamp:unset;max-width:22ch;line-height:1.12}
+.fs-home-r5 .resource-library-section .resource-featured-card p{color:#e1eaf0;line-height:1.55}
+.fs-home-r5 .resource-library-section .resource-featured-card .resource-featured-label{border:1px solid #7899a3;background:transparent;color:#fff;border-radius:4px;box-shadow:none;letter-spacing:.055em}
+.fs-home-r5 .resource-library-section .resource-featured-card .resource-meta{color:#edf5f5}
+.fs-home-r5 .resource-library-section .resource-featured-card .resource-card-cta{color:#fff}
+.fs-home-r5 .resource-library-section .resource-reading-list{gap:0;border-top:1px solid #9cb1ba}
+.fs-home-r5 .resource-library-section .resource-compact-card{border:0;border-bottom:1px solid #cbd7dc;border-radius:0;background:transparent;box-shadow:none}
+.fs-home-r5 .resource-library-section .resource-compact-card::before,.fs-home-r5 .resource-library-section .resource-compact-card::after{content:none}
+.fs-home-r5 .resource-library-section .resource-compact-card h3{display:block;overflow:visible;-webkit-line-clamp:unset;color:var(--r5-navy);line-height:1.23}
+
+/* FAQ remains the existing native answer desk. Its active question turns into an index tab. */
+.fs-home-r5 .answer-desk-section .answer-question-list{gap:0;border-top:1px solid #aabec5}
+.fs-home-r5 .answer-desk-section .answer-question-button{border:none;border-bottom:1px solid #c8d7dd;border-radius:0;background:transparent;box-shadow:none;color:#253e4d;min-height:54px}
+/* Keep the selected circular marker separate from the index edge, including zero-inline-padding layouts. */
+.fs-home-r5 .answer-desk-section .answer-question-item.is-active .answer-question-button{background:#e4edef;border-color:#a4bec4;box-shadow:none}
+.fs-home-r5 .answer-desk-section .answer-question-button::before{content:none}
+.fs-home-r5 .answer-desk-section .answer-desk-panel{border-radius:15px;background:linear-gradient(125deg,#f9fcfc,#edf4f4);border:1px solid #bbcdd3;box-shadow:none}
+.fs-home-r5 .answer-desk-section .answer-question-state{color:#3c6470}
+.fs-home-r5 .answer-desk-section .answer-panel-label{color:#416874}
+
+/* Final signature stays dark and quiet, with the original two destinations. */
+.fs-home-r5 .final-cta-section .final-cta-card{border:1px solid #35515e;border-radius:18px;background:radial-gradient(ellipse at 94% 13%,#325866 0%,transparent 54%),linear-gradient(120deg,#193242,#122b3b 78%);box-shadow:0 14px 36px -30px #193245}
+.fs-home-r5 .final-cta-section .final-cta-card::before{background:linear-gradient(90deg,transparent,#aac4cb,transparent);opacity:.52}
+.fs-home-r5 .final-cta-section .final-cta-watermark{color:#b2cad0;opacity:.085}
+.fs-home-r5 .final-cta-section .final-cta-copy h2{color:#fff}
+.fs-home-r5 .final-cta-section .final-cta-copy p,.fs-home-r5 .final-cta-section .final-cta-microcopy{color:#e0eaec}
+.fs-home-r5 .final-cta-section :is(a,button):focus-visible,.fs-home-r5 .resource-library-section .resource-featured-card:focus-visible{outline-color:#42a4ae}
+@media(max-width:760px){
+ .fs-home-r5 .proof-strip .proof-strip__grid{grid-template-columns:minmax(0,1fr)}
+ .fs-home-r5 .proof-strip .proof-card{padding:16px 14px;display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:12px;align-items:start}
+ .fs-home-r5 .proof-strip .proof-card+.proof-card{border-inline-start:0;border-top:1px solid #cdd8dc}
+ .fs-home-r5 .proof-strip .proof-icon{grid-column:1;grid-row:1/3;margin:1px 0 0}
+ .fs-home-r5 .proof-strip .proof-value,.fs-home-r5 .proof-strip .proof-copy{grid-column:2;max-width:none}
+ .fs-home-r5 .proof-strip .proof-copy{margin:4px 0 0}
+ .fs-home-r5 .services-overview .service-bucket{padding:14px 9px}
+ .fs-home-r5 .services-overview .service-row{padding:12px 0 15px}
+ .fs-home-r5 .services-overview .service-row .service-row__title{font-size:1.09rem;grid-template-columns:48px minmax(0,1fr)}
+ .fs-home-r5 .process-section .process-card,.fs-home-r5 .process-section .process-card:nth-child(n){padding:16px 0}
+ .fs-home-r5 .resource-library-section .resource-featured-card{padding:24px;min-height:0}
+ .fs-home-r5 .resource-library-section .resource-featured-card h3{max-width:none}
+ .fs-home-r5 .resource-library-section .resource-featured-card .resource-doc-visual{position:relative;inset:auto;align-self:flex-end;width:82px;height:70px;margin:0 0 12px;opacity:.88;transform:none}
+ .fs-home-r5 .resource-library-section .resource-compact-card{padding-inline:6px}
+}
+@media(prefers-reduced-motion:reduce){
+ .fs-home-r5 .services-overview .service-row__title::before{transition:none;transform:none}
+ .fs-home-r5 .client-trust-section .trust-marquee__track{animation:none}
+}
+@media(forced-colors:active){
+ .fs-home-r5 .services-overview .service-row__title{text-decoration:underline}
+ .fs-home-r5 .situation-clarity .situation-diagnostic__trigger.is-active,.fs-home-r5 .answer-desk-section .answer-question-item.is-active .answer-question-button{border:2px solid Highlight}
+}
+/* Replace the inherited CSS paper-folder collage with an optical, open journal.
+   Keep the mark in normal flow so no long Russian title can sit underneath. */
+.fs-home-r5 .resource-library-section .resource-featured-card .resource-doc-visual{
+ display:block;position:relative;inset:auto;align-self:flex-end;flex:none;
+ width:clamp(112px,13vw,168px);height:auto;aspect-ratio:3 / 2;
+ margin:8px 0 14px auto;opacity:1;transform:none;
+ background:url('folio.svg') center/contain no-repeat;
+}
+.fs-home-r5 .resource-library-section .resource-doc-visual > span{display:none}
+@media(max-width:760px){
+ .fs-home-r5 .resource-library-section .resource-featured-card .resource-doc-visual{width:94px;margin:4px 0 12px auto}
+}

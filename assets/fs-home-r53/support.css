@@ -1,0 +1,31 @@
+/* FINANCIAL STREAM HOME R5.3. Informational metadata only; no button treatment. */
+.fs-hero-r3 .hero-support-lines.fs-r53-support{
+ display:grid;grid-template-areas:"remote language agency";
+ grid-template-columns:repeat(3,minmax(0,max-content));
+ column-gap:.78rem;row-gap:.16rem;
+ align-items:baseline;justify-content:center;
+ width:100%;max-width:44rem;padding:0;
+ margin:.42rem auto 0;
+ list-style:none;
+}
+.fs-hero-r3 .fs-r53-support .hero-support-chip{
+ min-width:0;padding:0;text-align:center;
+ color:#405968;font-size:clamp(.77rem,1vw,.82rem);font-weight:520;
+ line-height:1.38;white-space:normal;overflow-wrap:anywhere;
+}
+.fs-hero-r3 .fs-r53-support [data-chip=remote]{grid-area:remote}
+.fs-hero-r3 .fs-r53-support [data-chip=language]{grid-area:language}
+.fs-hero-r3 .fs-r53-support [data-chip=agency]{grid-area:agency}
+.fs-hero-r3 .fs-r53-support :is([data-chip=language],[data-chip=agency])::before{
+ content:"";display:inline-block;width:3px;height:3px;margin:0 .64rem .18em 0;
+ border-radius:50%;background:#65818d;vertical-align:baseline;
+}
+@media(max-width:740px){
+ .fs-hero-r3 .hero-support-lines.fs-r53-support{
+  grid-template-areas:"remote language" "agency agency";
+  grid-template-columns:repeat(2,minmax(0,max-content));
+  column-gap:.45rem;margin-block-start:.3rem;
+ }
+ .fs-hero-r3 .fs-r53-support [data-chip=agency]::before{display:none}
+ .fs-hero-r3 .fs-r53-support [data-chip=language]::before{margin-inline-end:.42rem}
+}
