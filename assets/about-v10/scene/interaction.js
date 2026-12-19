@@ -21,6 +21,28 @@ export const angleLimit=pointerType=>pointerType==='touch'?16:20;
 const clamp=(v,limit)=>Math.max(-limit,Math.min(limit,v));
 const RADIANS=Math.PI/180;
 export const RETURN_MS=300;
+export const HOVER_GRACE_MS=300;
+export const SELECTION_MOTION_MS=150;
+export const CTA_RIM_GAP=8;
+
+// A fixed neutral camera projects the original bottom dais, not its soft shadow.
+// It matches the exact resting V10 render and is never recomputed per hover/drag.
+export function projectedBaseBottom(hero,width,height) {
+  const rim=hero.base?.children[0], vertices=rim?.geometry?.getAttribute('position');
+  if(!vertices||!width||!height)return height;
+  const camera=hero.camera.clone(), aspect=width/height;
+  const distance=Math.max(10.75,16.8/Math.max(.64,aspect)), angle=-.235+.272;
+  camera.aspect=aspect;camera.updateProjectionMatrix();
+  camera.position.set(Math.sin(angle)*distance,2.6,Math.cos(angle)*distance);
+  camera.lookAt(0,-.25,.13);camera.updateMatrixWorld(true);
+  const vertex=rim.position.clone();
+  let bottom=0;
+  for(let i=0;i<vertices.count;i++){
+    vertex.fromBufferAttribute(vertices,i);rim.localToWorld(vertex);vertex.project(camera);
+    bottom=Math.max(bottom,(1-vertex.y)*height/2);
+  }
+  return Math.min(height,bottom);
+}
 export function returningYaw(from,elapsed){
   if(elapsed>=RETURN_MS)return 0;
   return from*(1-Math.max(0,elapsed)/RETURN_MS)**3;
@@ -41,7 +63,7 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
   const t=languageCopy[lang];
   document.documentElement.lang=lang;
   document.title=t.title;
-  const scene=document.getElementById('scene'), stage=document.getElementById('stage');
+  const scene=document.getElementById('scene'), art=document.getElementById('scene-art'), stage=document.getElementById('stage');
   const layer=document.getElementById('targets'), info=document.getElementById('caption');
   const poster=document.getElementById('poster');
   poster.src='./assets/fs-v8-pose-'+lang+'.webp';poster.alt=copy[lang].aria;layer.setAttribute('aria-label',t.group);
@@ -52,7 +74,8 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
   const details=document.getElementById('scene-detail');
   document.getElementById('scene-keys').textContent=t.help;
   const targets=[];
-  let hover=-1,focus=-1,touchSelection=-1,selected=-2,orientation=0;
+  let hover=-1,focus=-1,detailFocus=-1,touchSelection=-1,selected=-2,orientation=0;
+  let graceTimer=0,candidateTimer=0,candidate=-1,bridge=null,onAction=false,selectionMotion=null;
   let active=null,blockClick=false,lastPointer=null,controller,returnFrame=0,returnDelay=0;
   const canTurn=()=>hero.ready && !hero.playing && hero.time>=duration;
   function applyYaw(degrees) {
@@ -85,9 +108,21 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
     returnDelay=setTimeout(()=>returnToCenter(),160);
   }
   function paint(){
-    const id=hover>=0?hover:focus>=0?focus:touchSelection;
+    const id=detailFocus>=0?detailFocus:focus>=0?focus:hover>=0?hover:touchSelection;
     if(selected===id)return;
     selected=id;
+    details.hidden=id<0;
+    selectionMotion?.cancel();selectionMotion=null;
+    if(id>=0){
+      details.href=sceneServiceHref(lang,id);
+      details.textContent=t.detail+' →';
+      details.setAttribute('aria-label',t.detail+': '+t.labels[id]);
+      if(!media.matches&&typeof details.animate==='function')selectionMotion=details.animate(
+        [{opacity:.92,transform:'translateY(2px)'},{opacity:1,transform:'translateY(0)'}],
+        {duration:SELECTION_MOTION_MS,easing:'cubic-bezier(.22,.65,.32,1)'});
+    } else {
+      details.removeAttribute('href');
+    }
     hero.serviceGroups.forEach((g,i)=>{
       const on=id===i,a=g.userData;
       a.glow=on?1:0;
@@ -105,29 +140,72 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
     hero.invalidate();
     document.body.dataset.selection=id;
   }
-  function chooseTouch(i) {
-    touchSelection=i;
-    details.hidden=i<0;
-    if(i>=0){
-      details.href=sceneServiceHref(lang,i);
-      details.textContent=t.detail+' →';
-      details.setAttribute('aria-label',t.detail+': '+t.labels[i]);
-    } else {
-      details.removeAttribute('href');
+  function chooseTouch(i){touchSelection=i;paint();}
+  function cancelCandidate(){
+    if(candidateTimer)clearTimeout(candidateTimer);
+    candidateTimer=0;candidate=-1;
+  }
+  function cancelGrace(){
+    if(graceTimer)clearTimeout(graceTimer);
+    graceTimer=0;bridge=null;
+  }
+  function abandonHover(){
+    cancelCandidate();cancelGrace();hover=-1;onAction=false;
+  }
+  function linkDistance(e){
+    const r=details.getBoundingClientRect();
+    const x=Math.max(r.left-e.clientX,e.clientX-r.right,0);
+    const y=Math.max(r.top-e.clientY,e.clientY-r.bottom,0);
+    return Math.hypot(x,y);
+  }
+  function armGrace(){
+    if(graceTimer)clearTimeout(graceTimer);
+    graceTimer=setTimeout(()=>{
+      abandonHover();paint();
+    },HOVER_GRACE_MS);
+  }
+  function beginBridge(e) {
+    if(hover<0||onAction)return;
+    bridge={best:linkDistance(e)};armGrace();
+  }
+  function onBridgeMove(e){
+    if(!bridge||e.pointerType==='touch'||active?.turn||onAction)return;
+    const distance=linkDistance(e);
+    // Refresh only while making measurable progress toward the link, never on
+    // jitter, a pause, or movement elsewhere. Safe slow crossing can still click.
+    if(distance+2<=bridge.best){
+      bridge.best=distance;armGrace();
+      if(candidate>=0)dwellOnTile(candidate);
     }
-    paint();
+  }
+  function dwellOnTile(i){
+    cancelCandidate();candidate=i;
+    candidateTimer=setTimeout(()=>{
+      cancelCandidate();cancelGrace();
+      if(!active?.turn&&!onAction){hover=i;paint();}
+    },SELECTION_MOTION_MS);
+  }
+  function enterTile(i){
+    cancelCandidate();
+    if(hover<0||hover===i){
+      cancelGrace();hover=i;paint();return;
+    }
+    // Preserve the old href during a safe crossing. Keep enough grace for
+    // a settled visit to a new plaque even near the old grace deadline.
+    if(bridge)armGrace();
+    dwellOnTile(i);
   }
   function finish({center=true}={}) {
     if(!active)return;
     const a=active;active=null;
     delete scene.dataset.dragging;
-    if(scene.hasPointerCapture?.(a.id)){
-      try{scene.releasePointerCapture(a.id);}catch{/* already released */}
+    if(art.hasPointerCapture?.(a.id)){
+      try{art.releasePointerCapture(a.id);}catch{/* already released */}
     }
     if(a.turn&&center)returnToCenter();
   }
   function fallback(){
-    finish({center:false});stopReturn();controller?.abort();
+    finish({center:false});stopReturn();abandonHover();selectionMotion?.cancel();controller?.abort();
     stage.removeAttribute('tabindex');
     document.body.dataset.mode='still';
     layer.hidden=true;controls.hidden=true;
@@ -140,27 +218,41 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
     a.className='hit';a.dataset.index=String(i);a.href=sceneServiceHref(lang,i);a.target='_parent';a.draggable=false;
     a.setAttribute('aria-label',t.labels[i]);
     a.addEventListener('pointerenter', e=>{
-      if(e.pointerType!=='touch'&&!active?.turn){hover=i;paint();}
+      if(e.pointerType!=='touch'&&!e.sourceCapabilities?.firesTouchEvents&&!active?.turn)enterTile(i);
     });
-    a.addEventListener('pointerleave',()=>{
-      if(hover===i){hover=-1;paint();}
+    a.addEventListener('pointerleave',e=>{
+      if(candidate===i)cancelCandidate();
+      if(hover===i&&e.pointerType!=='touch')beginBridge(e);
     });
     a.addEventListener('focus',()=>{if(a.matches(':focus-visible')){focus=i;paint();}});
-    a.addEventListener('blur',()=>{if(focus===i){focus=-1;paint();}});
+    a.addEventListener('blur',e=>{
+      if(focus!==i)return;
+      if(e.relatedTarget===details){detailFocus=i;focus=-1;paint();return;}
+      queueMicrotask(()=>{
+        if(focus!==i||document.activeElement===a)return;
+        if(document.activeElement===details)detailFocus=i;
+        focus=-1;paint();
+      });
+    });
     a.addEventListener('keydown',e=>{
-      if(e.key==='Escape'){hover=focus=-1;chooseTouch(-1);return;}
+      if(e.key==='Escape'){abandonHover();focus=detailFocus=-1;chooseTouch(-1);return;}
       const next={ArrowUp:-1,ArrowLeft:-1,ArrowDown:1,ArrowRight:1}[e.key];
       if(next){e.preventDefault();targets[(i+6+next)%6]?.focus();}
     });
     targets.push(a);layer.append(a);
   }
   let lastProject=0,oldWidth=-1,oldHeight=-1;
+  function placeAction(w,h){
+    if(w&&h)controls.style.top=(projectedBaseBottom(hero,w,h)+CTA_RIM_GAP).toFixed(1)+'px';
+  }
   function positionHits(){
     if(!hero.serviceGroups.length)return;
     const now=performance.now(),w=stage.clientWidth,h=stage.clientHeight;
     if(hero.playing&&w===oldWidth&&h===oldHeight&&now-lastProject<33)return;
+    const resized=w!==oldWidth||h!==oldHeight;
     oldWidth=w;oldHeight=h;lastProject=now;
     hero.camera.updateMatrixWorld(true);hero.root.updateMatrixWorld(true);
+    if(resized)placeAction(w,h);
     hero.serviceGroups.forEach((g,i)=>{
       const box=targets[i];if(!box)return;
       const project=(x,y)=>{const p=g.position.clone().set(x,y,.09);g.localToWorld(p);p.project(hero.camera);return[(p.x+1)*w/2,(1-p.y)*h/2,p.z];};
@@ -182,13 +274,13 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
     if(e.button!==0)return;
     blockClick=false;
     lastPointer={type:e.pointerType,time:performance.now()};
-    if(e.target.closest?.('#scene-controls') || active)return;
+    if(!art.contains(e.target) || active)return;
     active={id:e.pointerId,x:e.clientX,y:e.clientY,from:orientation,type:e.pointerType,allowed:canTurn(),turn:false};
   }
   function onMove(e){
     if(!active || active.id!==e.pointerId)return;
     if(active.type==='mouse'){
-      const {left,top,right,bottom}=scene.getBoundingClientRect();
+      const {left,top,right,bottom}=art.getBoundingClientRect();
       if(e.clientX<left||e.clientX>right||e.clientY<top||e.clientY>bottom){blockClick=true;finish();return;}
     }
     const dx=e.clientX-active.x,dy=e.clientY-active.y;
@@ -201,8 +293,8 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
       active.from=orientation;
       active.turn=true;
       scene.dataset.dragging='true';
-      hover=-1;chooseTouch(-1);
-      try{scene.setPointerCapture(e.pointerId);}catch{/* pointer released already */}
+      abandonHover();detailFocus=-1;chooseTouch(-1);
+      try{art.setPointerCapture(e.pointerId);}catch{/* pointer released already */}
     }
     // No preventDefault: touch-action expresses native pan-y + pinch-zoom.
     applyYaw(rotationAfterDrag(active.from,dx,active.type));
@@ -222,12 +314,12 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
     const touch=(recent && lastPointer.type==='touch') || e.pointerType==='touch' || e.sourceCapabilities?.firesTouchEvents || (!recent && coarse.matches);
     if(touch){
       e.preventDefault();
-      hover=focus=-1;
+      abandonHover();focus=detailFocus=-1;
       chooseTouch(Number(tile.dataset.index));
     }
   }
   function onLeave(e){
-    if(active?.id===e.pointerId&&active.type==='mouse'){blockClick=true;finish();}
+    if(active&&active.id===e.pointerId&&active.type==='mouse'){blockClick=true;finish();}
   }
   function enableInput(){
     controller=new AbortController();
@@ -236,8 +328,21 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
     window.addEventListener('pointermove',onMove,passive);
     window.addEventListener('pointerup',onUp,passive);
     window.addEventListener('pointercancel',onCancel,passive);
-    scene.addEventListener('lostpointercapture',onCancel,passive);
-    scene.addEventListener('pointerleave',onLeave,passive);
+    art.addEventListener('lostpointercapture',onCancel,passive);
+    art.addEventListener('pointerleave',onLeave,passive);
+    scene.addEventListener('pointermove',onBridgeMove,passive);
+    scene.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch'){abandonHover();paint();}},passive);
+    details.addEventListener('pointerenter',e=>{
+      if(e.pointerType==='touch')return;
+      onAction=true;cancelCandidate();cancelGrace();
+    },passive);
+    details.addEventListener('pointerleave',e=>{
+      if(e.pointerType!=='touch'){onAction=false;beginBridge(e);}
+    },passive);
+    details.addEventListener('focus',()=>{
+      if(selected>=0){detailFocus=selected;paint();}
+    },opts);
+    details.addEventListener('blur',()=>{detailFocus=-1;paint();},opts);
     window.addEventListener('blur',()=>{if(active){blockClick=true;finish();}else endKeyboardTurn();},opts);
     document.addEventListener('visibilitychange',()=>{
       if(document.hidden){
@@ -245,7 +350,12 @@ export async function mountFinancialScene(HeroClass, copy, duration) {
         returnToCenter({immediate:true});
       }
     },opts);
-    media.addEventListener('change',e=>{if(e.matches&&!active?.turn&&returnFrame)returnToCenter({immediate:true});},opts);
+    media.addEventListener('change',e=>{
+      if(e.matches){
+        selectionMotion?.cancel();selectionMotion=null;
+        if(!active?.turn&&returnFrame)returnToCenter({immediate:true});
+      }
+    },opts);
     scene.addEventListener('click',onClick,{...opts,capture:true});
     layer.addEventListener('dragstart',e=>e.preventDefault(),opts);
     stage.tabIndex=0;
