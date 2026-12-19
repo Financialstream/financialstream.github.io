@@ -29,7 +29,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/hero/fs-hero-main-en.webp" type="image/webp">
+<link rel="preload" as="image" href="/assets/fs-home-optic/poster-start-en.webp" type="image/webp" media="(prefers-reduced-motion: no-preference)">
+<link rel="preload" as="image" href="/assets/fs-home-optic/poster-en.webp" type="image/webp" media="(prefers-reduced-motion: reduce)">
 <link rel="stylesheet" href="assets/css/site.css">
 <script type="application/ld+json" data-schema="financial-stream-seo">
 {
@@ -65,6 +66,11 @@
 </script>
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/fs-home-optic/scene.css">
+<link rel="stylesheet" href="/assets/fs-home-optic/hero-layout-r3.css">
+<script type="module" src="/assets/fs-home-optic/scene.js"></script>
+<link rel="stylesheet" href="/assets/fs-home-r5/homepage.css">
+<link rel="stylesheet" href="/assets/fs-home-r53/support.css">
 </head>
 <body class="proto-body proto-page home-page">
 <div class="proto-bg" aria-hidden="true"></div>
@@ -100,29 +106,17 @@
   </div>
 </header>
 
-<main>
-  <section class="hero">
+<main class="fs-home-r5">
+  <section class="hero fs-hero-r3">
     <div class="container hero-grid hero-grid--premium">
       <div class="hero-copy fade-in">
         <div class="eyebrow">Financial Stream LLC · Accounting &amp; Tax Support</div>
         <h1 class="hero-title-premium">Structured accounting and tax support for small businesses</h1>
         <p class="lead">From QuickBooks bookkeeping and cleanup to tax preparation, payroll records, Sales Tax / DOR reporting, and business setup &mdash; Financial Stream LLC helps organize the financial details before the next step is taken. Start with a structured request so we can review your situation clearly.</p>
-        <div class="btn-group" style="margin-top: 26px;"><a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a><a class="btn btn-secondary" href="#services">View services</a></div>
-        <div class="hero-support-lines" aria-label="Support details">
-          <span class="hero-support-chip" data-chip="remote">Remote U.S. support</span>
-          <span class="hero-support-chip" data-chip="books">QuickBooks-ready records</span>
-          <span class="hero-support-chip" data-chip="agency">Washington DOR / L&amp;I context</span>
-          <span class="hero-support-chip" data-chip="language">EN/RU support</span>
-        </div>
+        <div class="btn-group fs-hero-r3-actions"><a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a><a class="btn btn-secondary" href="#services">View services</a></div>
       </div>
-      <div class="hero-visual-shell hero-visual-shell--approved fade-in" aria-label="Financial Stream service visual">
-        <section class="hero-image-visual" data-approved-hero-visual aria-label="Financial Stream approved hero visual">
-          <div class="hero-image-plane">
-            <picture><source srcset="assets/hero/fs-hero-main-en.webp" type="image/webp"><img class="hero-approved-image" src="assets/hero/fs-hero-main-en.webp" width="2048" height="1773" alt="Financial Stream services: business setup, QuickBooks bookkeeping, sales tax reporting, payroll, tax return preparation, and financial consulting" decoding="async" fetchpriority="high"></picture>
-            <div class="hero-effect-layer hero-breathing-light" aria-hidden="true"></div><div class="hero-effect-layer hero-global-shimmer" aria-hidden="true"></div><div class="hero-effect-layer hero-glass-reflection" aria-hidden="true"></div><div class="hero-composition-idle-sheen" aria-hidden="true"></div><div class="hero-lunar-shimmer" aria-hidden="true"></div>
-            <div class="hero-hover-zones" aria-hidden="true"><span class="hero-hotspot hero-hotspot-central" data-tone="blue"></span><span class="hero-hotspot hero-hotspot-business" data-tone="aqua"></span><span class="hero-hotspot hero-hotspot-quickbooks" data-tone="aqua"></span><span class="hero-hotspot hero-hotspot-sales" data-tone="blue"></span><span class="hero-hotspot hero-hotspot-payroll" data-tone="blue"></span><span class="hero-hotspot hero-hotspot-tax" data-tone="champagne"></span><span class="hero-hotspot hero-hotspot-consulting" data-tone="aqua"></span></div>
-          </div>
-        </section>
+      <div class="fs-home-optic-slot"><div data-fs-optic lang="en"><div class="fso-stage"><picture class="fso-poster-source"><source media="(prefers-reduced-motion: reduce)" srcset="/assets/fs-home-optic/poster-en.webp"/><img class="fso-poster" src="/assets/fs-home-optic/poster-start-en.webp" fetchpriority="high" width="1100" height="952" alt="Financial Stream and six service areas, arranged in optical glass" decoding="async"/></picture><span class="fso-poster-fallback" aria-hidden="true"></span><noscript><style>[data-fs-optic] .fso-poster-fallback{visibility:visible;background-image:var(--fso-poster-still)}</style></noscript><canvas aria-hidden="true" class="fso-canvas"></canvas></div></div>
+        <ul class="hero-support-lines fs-r53-support" aria-label="Support details" role="list"><li class="hero-support-chip" data-chip="remote">Remote U.S. support</li><li class="hero-support-chip" data-chip="language">EN/RU support</li><li class="hero-support-chip" data-chip="agency">Washington DOR / L&amp;I context</li></ul>
       </div>
     </div>
   </section>
@@ -142,9 +136,9 @@
     <div class="container"><div class="services-overview__layout">
       <div class="section-heading services-overview__intro"><div class="eyebrow">Services</div><h2>Core Service Areas</h2><p class="lead">Six primary directions for business and individuals. If you are unsure where to start, submit a structured request and we will guide you.</p><div class="services-overview__actions"><a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a><a class="services-overview__all" href="/services/">View all services</a></div></div>
       <div class="service-map service-map--hybrid" aria-label="Financial Stream service areas">
-        <article class="service-bucket service-bucket--setup"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Business setup &amp; documents</h3><p>Formation, documents, and first financial structure.</p></div></div><div class="service-bucket__rows"><div class="service-row"><a class="service-row__title" href="/services/company-formation.html">Business Formation</a><p class="service-row__meta">LLC setup | EIN | business license | first books</p><p>Set up the company details and first record structure before ongoing bookkeeping begins.</p></div><div class="service-row"><a class="service-row__title" href="/services/financial-consulting.html">Financial Consulting / Document Review</a><p class="service-row__meta">reports | notices | documents | next steps</p><p>Review documents, reports, or notices to clarify what should happen next.</p></div></div></article>
-        <article class="service-bucket service-bucket--books"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Bookkeeping &amp; payroll</h3><p>Books, payroll records, and reporting-ready data.</p></div></div><div class="service-bucket__rows"><div class="service-row"><a class="service-row__title" href="/services/quickbooks-bookkeeping.html">QuickBooks Bookkeeping</a><p class="service-row__meta">cleanup | catch-up | reconciliations | tax-ready records</p><p>Keep QuickBooks organized, accounts reconciled, and records ready for reporting or tax preparation.</p></div><div class="service-row"><a class="service-row__title" href="/services/payroll-li-quarterly.html">Payroll / L&amp;I Reporting</a><p class="service-row__meta">payroll records | quarterly reports | L&amp;I | employees</p><p>Organize payroll-related records and reporting documents so they stay clear and review-ready.</p></div></div></article>
-        <article class="service-bucket service-bucket--tax"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Tax &amp; reporting</h3><p>Returns, Sales Tax, DOR, and filing-ready documents.</p></div></div><div class="service-bucket__rows"><div class="service-row"><a class="service-row__title" href="/services/tax-returns.html">Tax Return Preparation</a><p class="service-row__meta">business returns | individual returns | documents | prior years</p><p>Prepare returns using organized income, expense, payroll, and supporting documents.</p></div><div class="service-row"><a class="service-row__title" href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR Reporting</a><p class="service-row__meta">Sales Tax | DOR reports | notices | payment confirmations</p><p>Organize sales tax records, DOR reports, confirmations, and related notices.</p></div></div></article>
+        <article class="service-bucket service-bucket--setup"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Business setup &amp; documents</h3><p>Formation, documents, and first financial structure.</p></div></div><div class="service-bucket__rows"><div class="service-row" data-r5-art="formation"><a class="service-row__title" href="/services/company-formation.html">Business Formation</a><p class="service-row__meta">LLC setup | EIN | business license | first books</p><p>Set up the company details and first record structure before ongoing bookkeeping begins.</p></div><div class="service-row" data-r5-art="consulting"><a class="service-row__title" href="/services/financial-consulting.html">Financial Consulting / Document Review</a><p class="service-row__meta">reports | notices | documents | next steps</p><p>Review documents, reports, or notices to clarify what should happen next.</p></div></div></article>
+        <article class="service-bucket service-bucket--books"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Bookkeeping &amp; payroll</h3><p>Books, payroll records, and reporting-ready data.</p></div></div><div class="service-bucket__rows"><div class="service-row" data-r5-art="bookkeeping"><a class="service-row__title" href="/services/quickbooks-bookkeeping.html">QuickBooks Bookkeeping</a><p class="service-row__meta">cleanup | catch-up | reconciliations | tax-ready records</p><p>Keep QuickBooks organized, accounts reconciled, and records ready for reporting or tax preparation.</p></div><div class="service-row" data-r5-art="payroll"><a class="service-row__title" href="/services/payroll-li-quarterly.html">Payroll / L&amp;I Reporting</a><p class="service-row__meta">payroll records | quarterly reports | L&amp;I | employees</p><p>Organize payroll-related records and reporting documents so they stay clear and review-ready.</p></div></div></article>
+        <article class="service-bucket service-bucket--tax"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Tax &amp; reporting</h3><p>Returns, Sales Tax, DOR, and filing-ready documents.</p></div></div><div class="service-bucket__rows"><div class="service-row" data-r5-art="returns"><a class="service-row__title" href="/services/tax-returns.html">Tax Return Preparation</a><p class="service-row__meta">business returns | individual returns | documents | prior years</p><p>Prepare returns using organized income, expense, payroll, and supporting documents.</p></div><div class="service-row" data-r5-art="sales-tax"><a class="service-row__title" href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR Reporting</a><p class="service-row__meta">Sales Tax | DOR reports | notices | payment confirmations</p><p>Organize sales tax records, DOR reports, confirmations, and related notices.</p></div></div></article>
       </div>
     </div></div>
   </section>

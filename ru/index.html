@@ -29,7 +29,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="../assets/hero/fs-hero-main-ru.webp" type="image/webp">
+<link rel="preload" as="image" href="/assets/fs-home-optic/poster-start-ru.webp" type="image/webp" media="(prefers-reduced-motion: no-preference)">
+<link rel="preload" as="image" href="/assets/fs-home-optic/poster-ru.webp" type="image/webp" media="(prefers-reduced-motion: reduce)">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script type="application/ld+json" data-schema="financial-stream-seo">
 {
@@ -65,6 +66,11 @@
 </script>
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/fs-home-optic/scene.css">
+<link rel="stylesheet" href="/assets/fs-home-optic/hero-layout-r3.css">
+<script type="module" src="/assets/fs-home-optic/scene.js"></script>
+<link rel="stylesheet" href="/assets/fs-home-r5/homepage.css">
+<link rel="stylesheet" href="/assets/fs-home-r53/support.css">
 </head>
 <body class="proto-body proto-page home-page ru-home-page">
 <div class="proto-bg" aria-hidden="true"></div>
@@ -100,24 +106,17 @@
   </div>
 </header>
 
-<main>
-  <section class="hero">
+<main class="fs-home-r5">
+  <section class="hero fs-hero-r3">
     <div class="container hero-grid hero-grid--premium">
       <div class="hero-copy fade-in">
         <div class="eyebrow">Financial Stream LLC · Бухгалтерия и налоги в США</div>
         <h1 class="hero-title-premium">Структурированная бухгалтерская и налоговая поддержка для бизнеса в США</h1>
         <p class="lead">От бухгалтерского учёта / bookkeeping в QuickBooks и cleanup / наведения порядка в учёте до налоговых деклараций, документов по зарплате / payroll, налога с продаж / Sales Tax, DOR и регистрации бизнеса &mdash; Financial Stream LLC помогает привести финансовые данные в порядок перед следующим шагом. Начните со структурированного запроса, чтобы мы могли ясно понять ситуацию.</p>
-        <div class="btn-group" style="margin-top: 26px;"><a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a><a class="btn btn-secondary" href="#services">Посмотреть услуги</a></div>
-        <div class="hero-support-lines" aria-label="Детали поддержки"><span class="hero-support-chip" data-chip="remote">Удалённая поддержка по США</span><span class="hero-support-chip" data-chip="books">Учёт в QuickBooks</span><span class="hero-support-chip" data-chip="agency">DOR / L&amp;I в Washington</span><span class="hero-support-chip" data-chip="language">Поддержка EN/RU</span></div>
+        <div class="btn-group fs-hero-r3-actions"><a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a><a class="btn btn-secondary" href="#services">Посмотреть услуги</a></div>
       </div>
-      <div class="hero-visual-shell hero-visual-shell--approved fade-in" aria-label="Визуальная композиция услуг Financial Stream">
-        <section class="hero-image-visual" data-approved-hero-visual aria-label="Утверждённый Hero visual Financial Stream">
-          <div class="hero-image-plane">
-            <picture><source srcset="../assets/hero/fs-hero-main-ru.webp" type="image/webp"><img class="hero-approved-image" src="../assets/hero/fs-hero-main-ru.webp" width="2048" height="1773" alt="Financial Stream: регистрация бизнеса, QuickBooks, sales tax, payroll, налоговые декларации и финансовые консультации" decoding="async" fetchpriority="high"></picture>
-            <div class="hero-effect-layer hero-breathing-light" aria-hidden="true"></div><div class="hero-effect-layer hero-global-shimmer" aria-hidden="true"></div><div class="hero-effect-layer hero-glass-reflection" aria-hidden="true"></div><div class="hero-composition-idle-sheen" aria-hidden="true"></div><div class="hero-lunar-shimmer" aria-hidden="true"></div>
-            <div class="hero-hover-zones" aria-hidden="true"><span class="hero-hotspot hero-hotspot-central" data-tone="blue"></span><span class="hero-hotspot hero-hotspot-business" data-tone="aqua"></span><span class="hero-hotspot hero-hotspot-quickbooks" data-tone="aqua"></span><span class="hero-hotspot hero-hotspot-sales" data-tone="blue"></span><span class="hero-hotspot hero-hotspot-payroll" data-tone="blue"></span><span class="hero-hotspot hero-hotspot-tax" data-tone="champagne"></span><span class="hero-hotspot hero-hotspot-consulting" data-tone="aqua"></span></div>
-          </div>
-        </section>
+      <div class="fs-home-optic-slot"><div data-fs-optic lang="ru"><div class="fso-stage"><picture class="fso-poster-source"><source media="(prefers-reduced-motion: reduce)" srcset="/assets/fs-home-optic/poster-ru.webp"/><img class="fso-poster" src="/assets/fs-home-optic/poster-start-ru.webp" fetchpriority="high" width="1100" height="952" alt="Оптическая композиция Financial Stream и шести направлений услуг" decoding="async"/></picture><span class="fso-poster-fallback" aria-hidden="true"></span><noscript><style>[data-fs-optic] .fso-poster-fallback{visibility:visible;background-image:var(--fso-poster-still)}</style></noscript><canvas aria-hidden="true" class="fso-canvas"></canvas></div></div>
+        <ul class="hero-support-lines fs-r53-support" aria-label="Детали поддержки" role="list"><li class="hero-support-chip" data-chip="remote">Удалённая поддержка по США</li><li class="hero-support-chip" data-chip="language">Поддержка EN/RU</li><li class="hero-support-chip" data-chip="agency">DOR / L&amp;I в Washington</li></ul>
       </div>
     </div>
   </section>
@@ -137,9 +136,9 @@
     <div class="container"><div class="services-overview__layout">
       <div class="section-heading services-overview__intro"><div class="eyebrow">Услуги</div><h2>Основные направления услуг</h2><p class="lead">Шесть ключевых направлений для бизнеса и частных лиц. Если сомневаетесь &mdash; начните со структурированного запроса, мы поможем определить следующий шаг.</p><div class="services-overview__actions"><a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a><a class="services-overview__all" href="/ru/services/">Посмотреть все услуги</a></div></div>
       <div class="service-map service-map--hybrid" aria-label="Направления услуг Financial Stream">
-        <article class="service-bucket service-bucket--setup"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Бизнес, документы и первые шаги</h3><p>Регистрация, документы и первый финансовый порядок.</p></div></div><div class="service-bucket__rows"><div class="service-row"><a class="service-row__title" href="/ru/services/company-formation.html">Регистрация бизнеса</a><p class="service-row__meta">LLC | EIN | business license | первый учёт</p><p>Оформление базовых данных компании и первой структуры учёта перед дальнейшей работой.</p></div><div class="service-row"><a class="service-row__title" href="/ru/services/financial-consulting.html">Финансовый разбор / документы</a><p class="service-row__meta">отчёты | уведомления | документы | следующий шаг</p><p>Разбор документов, отчётов или уведомлений, чтобы понять, что делать дальше.</p></div></div></article>
-        <article class="service-bucket service-bucket--books"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Учёт, QuickBooks и payroll</h3><p>Учёт, зарплатные документы и данные для отчётности.</p></div></div><div class="service-bucket__rows"><div class="service-row"><a class="service-row__title" href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерский учёт / QuickBooks</a><p class="service-row__meta">cleanup | catch-up | сверка | готовность к налогам</p><p>Порядок в QuickBooks, сверенные счета и данные, которые можно использовать для отчётности и налогов.</p></div><div class="service-row"><a class="service-row__title" href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><p class="service-row__meta">Документы по зарплате | quarterly reports | L&amp;I | сотрудники</p><p>Организация документов по зарплате и связанных отчётов, чтобы данные были понятны и готовы к проверке.</p></div></div></article>
-        <article class="service-bucket service-bucket--tax"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Налоги и отчётность</h3><p>Декларации, Sales Tax, DOR и документы для подачи.</p></div></div><div class="service-bucket__rows"><div class="service-row"><a class="service-row__title" href="/ru/services/tax-returns.html">Подготовка налоговых деклараций</a><p class="service-row__meta">Business returns | personal returns | документы | прошлые годы</p><p>Подготовка деклараций на основе собранных документов, отчётов и данных за нужный налоговый период.</p></div><div class="service-row"><a class="service-row__title" href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><p class="service-row__meta">Sales Tax | отчёты DOR | уведомления | подтверждения оплат</p><p>Организация данных по налогу с продаж, отчётов DOR, подтверждений и связанных уведомлений.</p></div></div></article>
+        <article class="service-bucket service-bucket--setup"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Бизнес, документы и первые шаги</h3><p>Регистрация, документы и первый финансовый порядок.</p></div></div><div class="service-bucket__rows"><div class="service-row" data-r5-art="formation"><a class="service-row__title" href="/ru/services/company-formation.html">Регистрация бизнеса</a><p class="service-row__meta">LLC | EIN | business license | первый учёт</p><p>Оформление базовых данных компании и первой структуры учёта перед дальнейшей работой.</p></div><div class="service-row" data-r5-art="consulting"><a class="service-row__title" href="/ru/services/financial-consulting.html">Финансовый разбор / документы</a><p class="service-row__meta">отчёты | уведомления | документы | следующий шаг</p><p>Разбор документов, отчётов или уведомлений, чтобы понять, что делать дальше.</p></div></div></article>
+        <article class="service-bucket service-bucket--books"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Учёт, QuickBooks и payroll</h3><p>Учёт, зарплатные документы и данные для отчётности.</p></div></div><div class="service-bucket__rows"><div class="service-row" data-r5-art="bookkeeping"><a class="service-row__title" href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерский учёт / QuickBooks</a><p class="service-row__meta">cleanup | catch-up | сверка | готовность к налогам</p><p>Порядок в QuickBooks, сверенные счета и данные, которые можно использовать для отчётности и налогов.</p></div><div class="service-row" data-r5-art="payroll"><a class="service-row__title" href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><p class="service-row__meta">Документы по зарплате | quarterly reports | L&amp;I | сотрудники</p><p>Организация документов по зарплате и связанных отчётов, чтобы данные были понятны и готовы к проверке.</p></div></div></article>
+        <article class="service-bucket service-bucket--tax"><div class="service-bucket__head"><div class="service-map__motif" aria-hidden="true"><span></span><span></span><span></span></div><div><h3>Налоги и отчётность</h3><p>Декларации, Sales Tax, DOR и документы для подачи.</p></div></div><div class="service-bucket__rows"><div class="service-row" data-r5-art="returns"><a class="service-row__title" href="/ru/services/tax-returns.html">Подготовка налоговых деклараций</a><p class="service-row__meta">Business returns | personal returns | документы | прошлые годы</p><p>Подготовка деклараций на основе собранных документов, отчётов и данных за нужный налоговый период.</p></div><div class="service-row" data-r5-art="sales-tax"><a class="service-row__title" href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><p class="service-row__meta">Sales Tax | отчёты DOR | уведомления | подтверждения оплат</p><p>Организация данных по налогу с продаж, отчётов DOR, подтверждений и связанных уведомлений.</p></div></div></article>
       </div>
     </div></div>
   </section>
