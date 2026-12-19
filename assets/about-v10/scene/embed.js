@@ -9,7 +9,7 @@ image.src='./assets/fs-v8-pose-'+locale+'.webp';
 image.alt=isRu?'Эмблема Financial Stream и шесть направлений услуг на стеклянных крыльях.':'The Financial Stream emblem and six service plaques connected by glass wings.';
 {
  let sent=false;
- const start=()=>{if(sent)return;sent=true;import('./engine.js?v=10').catch(()=>{document.body.dataset.mode='still'});};
+ const start=()=>{if(sent)return;sent=true;import('./engine.js?v=12').catch(()=>{document.body.dataset.mode='still'});};
  if('IntersectionObserver' in window){
   const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();start()}},{rootMargin:'120px'});
   observer.observe(document.getElementById('scene'));

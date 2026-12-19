@@ -1,6 +1,7 @@
 *{box-sizing:border-box}
 html,body,figure{margin:0;width:100%;height:100%;overflow:hidden;background:transparent!important}
 #scene{position:relative;isolation:isolate;touch-action:pan-y pinch-zoom}
+#scene-art{position:absolute;inset:0 0 56px;overflow:hidden;touch-action:pan-y pinch-zoom}
 #stage,#targets,#poster{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y pinch-zoom}
 /* One transparent scene layer per frame. Never alpha-blend two different poses. */
 #poster{object-fit:contain;pointer-events:none}
@@ -14,19 +15,19 @@ body[data-mode=webgl] #poster{visibility:hidden}
 .hit:focus-visible{outline:2px solid #1b6578;outline-offset:2px}
 .sr-only{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden;white-space:nowrap}
 
-/* No permanent controls over the sculpture. The touch link uses the clear 44px top lane. */
+/* Link is aligned with the visible solid dais; it does not resize the artwork or absorb gestures. */
 body[data-mode=webgl] #stage{cursor:grab}
 #stage:focus-visible{outline:2px solid #1b6578;outline-offset:-4px;border-radius:8px}
 #scene[data-dragging=true] #stage,#scene[data-dragging=true] a.hit{cursor:grabbing;user-select:none}
-#scene-controls{position:absolute;inset:0;pointer-events:none;z-index:2}
+#scene-controls{position:absolute;inset-inline:0;top:calc(100% - 48px);height:44px;display:grid;justify-items:center;pointer-events:none;z-index:2}
 #scene-detail{
-  position:absolute;top:4px;left:50%;transform:translateX(-50%);min-height:44px;min-width:44px;
-  padding:6px 16px;display:flex;align-items:center;justify-content:center;white-space:nowrap;
-  border:1px solid #78919c;border-radius:7px;
-  background:linear-gradient(168deg,#41545e 0%,#293b46 47%,#23333d 55%,#172831 100%);
-  color:#f2f7f8;font:650 14px/1.25 system-ui;text-decoration:none;
-  box-shadow:inset 0 1px #d0e0ea52,inset 0 -1px #071824a0,0 3px 10px -5px #1127369e;
+  min-height:44px;min-width:44px;max-width:calc(100% - 20px);
+  padding:6px 15px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;
+  border:1px solid #6d99af;border-radius:7px;
+  background:linear-gradient(180deg,rgba(252,255,255,.85),rgba(224,244,250,.82));
+  color:#17485e;font:650 14px/1.25 system-ui;text-decoration:none;
   pointer-events:auto;touch-action:pan-y pinch-zoom;
 }
-#scene-detail:hover{color:#fff;border-color:#a0b7c1}
+#scene-detail:hover{background:rgba(232,249,253,.95);border-color:#387fa3}
 #scene-detail:focus-visible{outline:2px solid #1b6578;outline-offset:2px}
+@media(forced-colors:active){#scene-detail{border-color:LinkText;color:LinkText;background:Canvas}}

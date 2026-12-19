@@ -185,7 +185,7 @@ main#main.fs-about-r3 .fs-actions{margin-top:25px}
 main#main.fs-about-r3 .fs-button{min-height:47px;border-radius:6px;letter-spacing:0;padding-inline:17px}
 main#main.fs-about-r3 .fs-link{padding:0 10px;min-height:46px;border-radius:6px;color:var(--fs-teal)}
 main#main.fs-about-r3 .fs-viewport{overflow:visible;border:0;border-radius:0;background:none;box-shadow:none}
-main#main.fs-about-r3 .fs-viewport iframe{height:clamp(365px,39vw,530px);width:100%;border-radius:0;display:block;background:transparent;touch-action:pan-y pinch-zoom}
+main#main.fs-about-r3 .fs-viewport iframe{height:calc(clamp(365px,39vw,530px) + 56px);width:100%;border-radius:0;display:block;background:transparent;touch-action:pan-y pinch-zoom}
 main#main.fs-about-r3 .fs-context{width:100%;border-color:#cbdad9;padding:15px 0 16px;font-size:12px;position:relative;justify-content:space-between;gap:9px;color:#47626c}
 main#main.fs-about-r3 .fs-context span+span::before{display:none}
 main#main.fs-about-r3 .fs-voice{padding:clamp(62px,7.4vw,112px) 0;background:
@@ -244,7 +244,7 @@ main#main.fs-about-r3 h1#company-name{font-size:clamp(58px,10vw,82px);margin:16p
 main#main.fs-about-r3 .fs-lead{line-height:1.54;max-width:54ch}
 main#main.fs-about-r3 .fs-actions{margin-top:17px;gap:1px 11px}
 main#main.fs-about-r3 .fs-model{margin-inline:-10px}
-main#main.fs-about-r3 .fs-viewport iframe{height:clamp(285px,61vw,400px)}
+main#main.fs-about-r3 .fs-viewport iframe{height:calc(clamp(285px,61vw,400px) + 56px)}
 main#main.fs-about-r3 .fs-context{justify-content:flex-start;gap:3px 13px;font-size:11px;padding:12px 0 13px}
 main#main.fs-about-r3 .fs-voice-grid{gap:clamp(23px,4.5vw,48px)}
 main#main.fs-about-r3 .fs-who-grid{gap:5%}
@@ -266,7 +266,7 @@ main#main.fs-about-r3 .fs-services a{min-height:0;padding-block:15px 17px}
 @media(max-width:360px){
 main#main.fs-about-r3 h1#company-name{font-size:clamp(50px,17.2vw,58px)}
 main#main.fs-about-r3 .fs-intro-inner{width:calc(100% - 30px)}
-main#main.fs-about-r3 .fs-viewport iframe{height:253px}
+main#main.fs-about-r3 .fs-viewport iframe{height:309px}
 main#main.fs-about-r3 .fs-actions{row-gap:3px}
 main#main.fs-about-r3 .fs-context{gap:3px 10px}
 }
@@ -282,7 +282,7 @@ main#main.fs-about-r3 .fs-services a:focus-visible,main#main.fs-about-r3 .fs-art
 @media(min-width:1025px){
 main#main.fs-about-r3 .fs-intro-inner{grid-template-columns:minmax(340px,.84fr) minmax(0,1.24fr);column-gap:clamp(14px,1.85vw,28px)}
 main#main.fs-about-r3 .fs-intro-text{padding-left:clamp(0px,2.2vw,32px)}
-main#main.fs-about-r3 .fs-viewport iframe{height:clamp(385px,38vw,532px)}
+main#main.fs-about-r3 .fs-viewport iframe{height:calc(clamp(385px,38vw,532px) + 56px)}
 main#main.fs-about-r3 .fs-process .fs-section-head p{max-width:35ch}
 main#main.fs-about-r3 .fs-practice-head p{max-width:47ch}
 }
