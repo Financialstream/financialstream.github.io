@@ -26,3 +26,24 @@
 
 /* Dim, broad parent atmosphere, stationary behind poster and live canvas. */
 .fs-hero-r3 .fs-home-optic-slot::before{content:"";position:absolute;inset:-7% -11% 6%;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at center,rgba(167,182,197,0) 43%,rgba(167,182,197,.13) 57%,rgba(167,182,197,.078) 65%,rgba(167,182,197,0) 80%)}
+
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){[data-fs-optic][data-optic-state=settled] .fso-stage{cursor:grab}[data-fs-optic][data-orbit=dragging] .fso-stage{cursor:grabbing}}
+
+/* Desktop daylight finish only. Same field and silhouette during load, WebGL,
+   reduced motion, and static fallback. No color layer over the crystal. */
+@media (min-width:1181px) and (hover:hover) and (pointer:fine) {
+  .hero.fs-hero-r3 {
+    background:
+      radial-gradient(ellipse 70% 75% at 72% 45%, rgba(228,236,238,.36), transparent 74%),
+      linear-gradient(180deg,#f9fbfc 0%,#f9fbfc 72%,rgba(249,251,252,0) 100%);
+  }
+  .hero.fs-hero-r3::before {opacity:.20}
+  .fs-hero-r3 .fs-home-optic-slot::before {
+    inset:-11% -15% 2%;
+    background:radial-gradient(ellipse at 50% 45%,rgba(185,200,205,.14),rgba(185,200,205,.052) 45%,transparent 72%);
+  }
+  .fs-hero-r3 [data-fs-optic] .fso-stage {
+    -webkit-mask-image:url('/assets/fs-home-optic/edge-daylight.png');
+    mask-image:url('/assets/fs-home-optic/edge-daylight.png');
+  }
+}
