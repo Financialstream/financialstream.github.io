@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" fill="none">
+ <defs>
+  <linearGradient id="jade" x2=".94" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#679b93"/><stop offset=".46" stop-color="#264c4d"/><stop offset="1" stop-color="#16363a"/></linearGradient>
+  <linearGradient id="cream" x2="1" y2=".75"><stop stop-color="#e3eee3"/><stop offset=".44" stop-color="#aec7bd"/><stop offset="1" stop-color="#71958d"/></linearGradient>
+  <linearGradient id="gilt" x2="1" y2=".35"><stop stop-color="#65503a"/><stop offset=".2" stop-color="#dcbf84"/><stop offset=".45" stop-color="#fff3c9"/><stop offset="1" stop-color="#9a764e"/></linearGradient>
+  <radialGradient id="shade"><stop stop-color="#031519" stop-opacity=".7"/><stop offset="1" stop-color="#031519" stop-opacity="0"/></radialGradient>
+ </defs>
+ <ellipse cx="144" cy="120" rx="121" ry="19" fill="url(#shade)"/>
+ <path d="m22 83 67-54q23-4 47 0 18-11 48-12l75 35 1 9-73 62q-27-4-47 4-11-4-22-2l-93-31z" fill="#132c2d" stroke="#77998b" stroke-width="1.1"/>
+ <path d="m27 80 65-51q24-4 45 0 19-11 47-12l69 34-68 59q-26-4-46 6-18-5-25-3z" fill="url(#gilt)" stroke="#deb584" stroke-width="1.1" stroke-linejoin="round"/>
+ <path d="m28 80 66-53q20-4 43 1l2 86q-14-4-25-2z" fill="url(#jade)"/>
+ <path d="M137 28q20-11 46-12l70 35-69 57q-28-4-45 6z" fill="url(#cream)"/>
+ <path d="m137 28-33 30 35 56 31-70z" fill="#173b3b" opacity=".07"/>
+ <g stroke="#a8cab8" stroke-width="1.4" opacity=".65"><path d="m54 76 46-37 24 3M52 83l54-44m-39 41 42-34m-34 36 41-33m-31 36 41-32"/><path d="m60 64 49 12m-40-21 49 12m-33-23 40 10"/></g>
+ <g stroke="#517e76" stroke-linecap="round" stroke-width="1.6"><path d="m149 35 30-8 48 22-29 24m-46-31 29-7 38 17m-64-2 28-7 28 12m-53 2 26-6 18 8m-41 7 22-5 9 4"/></g>
+ <path d="M136 29q-2 38 3 84m-3-83q2 45 5 82" stroke="url(#gilt)" stroke-width="2.5"/>
+ <path d="m149 25 8-3 6 77-6 7-3-3z" fill="url(#gilt)"/>
+ <path d="m27 87 86 30q12-1 26 3 17-10 46-6l69-59" stroke="#c0ac83" opacity=".7"/>
+ <path d="m33 92 79 27m80-5 58-49" stroke="#a1c4b6" opacity=".55"/>
+</svg>
