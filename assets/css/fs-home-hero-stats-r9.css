@@ -1,0 +1,77 @@
+/* R9: portrait reading order. Do not resize, recolour, mask or re-light the optic. */
+@media (max-width:680px) and (orientation:portrait){
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-grid--premium{
+    grid-template-areas:"eyebrow" "title" "copy" "actions" "optic";
+    gap:clamp(.7rem,3vw,1rem);
+  }
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy p.lead{
+    max-inline-size:55ch;font-size:clamp(.96rem,3.8vw,1.07rem);line-height:1.55;
+  }
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions{margin:0!important}
+}
+/* Three evidence pieces, not links: satin marine glass / nickel / limestone. */
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-strip__grid{
+  padding:0;border:0;background:none;gap:clamp(.65rem,1.65vw,1.25rem);
+}
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card{
+  --r9-accent:#235d68;--r9-recess:#dcecea;--r9-edge:#adcaca;--r9-lens:#edf7f4;
+  position:relative;min-inline-size:0;isolation:isolate;overflow:hidden;box-sizing:border-box;
+  padding:clamp(1.1rem,2.3vw,2.2rem);border:1px solid var(--r9-edge);border-radius:1rem;
+  background:radial-gradient(ellipse at 104% -17%,var(--r9-recess),transparent 60%),
+    linear-gradient(145deg,#fdfefb 14%,var(--r9-lens) 70%,var(--r9-recess));
+  box-shadow:inset 0 1px 0 #fff,inset 0 -3px 4px #1e484908,0 9px 20px -16px #193a43aa;
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+}
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card:nth-child(2){
+  --r9-accent:#254c69;--r9-recess:#dce6ed;--r9-edge:#b5c5d2;--r9-lens:#edf2f6;
+}
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card:nth-child(3){
+  --r9-accent:#665733;--r9-recess:#e8e3d5;--r9-edge:#c8c0a9;--r9-lens:#f7f5ed;
+}
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card::before{
+  content:"";position:absolute;inset:.5rem 1rem auto;height:1px;
+  border:0;opacity:.95;transform:none;background:linear-gradient(90deg,var(--r9-edge),white 36% 67%,transparent);
+  pointer-events:none;
+}
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card::after{
+  content:"";position:absolute;inset:auto 1.05rem .5rem;height:1px;
+  background:linear-gradient(90deg,var(--r9-accent),var(--r9-edge) 45%,transparent);opacity:.68;
+  transform-origin:left;pointer-events:none;
+}
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-icon{
+  display:grid;place-items:center;inline-size:2.6rem;block-size:2.6rem;opacity:1;box-sizing:border-box;
+  border:1px solid var(--r9-edge);border-radius:.72rem;color:var(--r9-accent);
+  background:linear-gradient(145deg,#fff 2%,var(--r9-recess) 69%,var(--r9-lens));
+  box-shadow:inset 0 1px 1px #fff,0 3px 5px -4px var(--r9-accent);
+}
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-icon svg{
+  width:1.55rem;height:1.55rem;
+}
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-value [data-proof-value]{
+  display:block;inline-size:max-content;color:var(--r9-accent);font-size:clamp(2.45rem,4.8vw,4.1rem);
+  font-variant-numeric:tabular-nums;letter-spacing:-.062em;line-height:1.05;margin-bottom:.22rem;
+}
+/* Each proof retains its own rim at mobile widths. No carousel or scroll capture. */
+@media(max-width:680px){
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card{
+    display:grid;grid-template-columns:2.6rem minmax(0,1fr);column-gap:.82rem;
+    padding:1.15rem 1rem 1.3rem;
+  }
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-icon{grid-column:1;grid-row:1 / 3}
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] :is(.proof-value,.proof-copy){grid-column:2}
+}
+/* Keep non-interactive evidence still on hover; numeric animation is the single original native counter. */
+.fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card:hover{transform:none}
+@media(prefers-reduced-motion:no-preference){
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"][data-entered] .proof-card{
+    animation:fs-r9-proof-arrive .54s cubic-bezier(.18,.7,.28,1) backwards!important;
+  }
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"][data-entered] .proof-card:nth-child(2){animation-delay:145ms!important}
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"][data-entered] .proof-card:nth-child(3){animation-delay:290ms!important}
+}
+@keyframes fs-r9-proof-arrive{from{opacity:.77;translate:0 .55rem}to{opacity:1;translate:0 0}}
+@media print,(prefers-reduced-motion:reduce){
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card,
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card::before,
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-fs-r8="proof"] .proof-card::after{animation:none!important;transition:none!important}
+}

@@ -1,0 +1,107 @@
+/* R13 owner pass: phone reading flow and restrained desktop labels/emblems. Hero, wording and URLs stay intact. */
+@media screen and (max-width:980px), screen and (max-height:500px) {
+  html[data-fs-r13-holding] { overflow-anchor:none; scroll-behavior:auto!important }
+  [data-situation-diagnostic] .situation-diagnostic__item { align-content:start; overflow-anchor:none }
+  [data-situation-diagnostic] .situation-diagnostic__mobile-slot { min-width:0 }
+  [data-situation-diagnostic] .situation-diagnostic__mobile-slot .situation-diagnostic__panel {
+    /* Parent item already has an 8px row gap. Avoid a 100%-height nested grid. */
+    min-height:0; margin-top:0; padding:clamp(17px,3.1vw,29px); gap:clamp(15px,2.35vw,22px);
+  }
+  [data-situation-diagnostic] .situation-diagnostic__mobile-slot .situation-diagnostic__panel-head h3 {
+    text-wrap:pretty; overflow-wrap:break-word;
+  }
+  [data-situation-diagnostic] .situation-diagnostic__trigger:focus-visible {
+    outline:2px solid #286663; outline-offset:-2px;
+  }
+
+  #services .service-row .service-row__title,
+  #services .service-row .service-row__title:is(:hover,:focus-visible) {
+    color:#163541; font-weight:760; font-size:max(18px,clamp(1.19rem,2.45vw,1.36rem));
+    letter-spacing:-.021em; line-height:1.24; overflow-wrap:anywhere;
+  }
+  #services .service-row p:not(.service-row__meta) { line-height:1.59; margin-block-start:.65rem }
+  #services .service-row .service-row__meta { line-height:1.56 }
+
+  /* Give every existing article a more legible, content-specific emblem, not a new thumbnail crop.
+     R9 already has unique shapes: ledger, QuickBooks check/lens, triage compass, IRS thresholds. */
+  #resources .resource-compact-card {
+    grid-template-columns:minmax(0,1fr) clamp(74px,13vw,104px);
+    gap:.48rem clamp(11px,2.5vw,21px);
+    padding-inline:clamp(5px,1.75vw,13px);
+  }
+  #resources .resource-compact-card h3 {
+    display:block; overflow:visible; overflow-wrap:anywhere; -webkit-line-clamp:unset;
+  }
+  #resources .resource-compact-card .resource-mini-doc {
+    width:100%; height:auto; aspect-ratio:1; border-radius:.55rem; padding:0;
+    background:var(--r9-art) center/91% auto no-repeat,
+      radial-gradient(ellipse at 50% 44%,#f9faf0 15%,#e4eee5 70%,#dce9e2 100%);
+    box-shadow:inset 0 0 0 1px #a3bfb4,inset 0 2px 0 #ffffffa6;
+  }
+  #resources .resource-featured-card .resource-doc-visual {
+    width:clamp(158px,59%,244px);
+  }
+
+  /* Quiet controls, not invisible controls: retain 44px targets, explicit Pause/Play,
+     prior/next and the dwell indicator. Existing strings and behavior are unchanged. */
+  [data-fs-r8="trust"] [data-r8-register][data-ready] .r8-trust-controls {
+    gap:.2rem; padding-inline:clamp(.65rem,3vw,1.4rem);
+  }
+  [data-fs-r8="trust"] [data-r8-register][data-ready] .r8-trust-controls :is([data-r8-prev],[data-r8-next]) {
+    border-color:transparent; background:#fffdf4a6; font-size:1.16rem;
+  }
+  [data-fs-r8="trust"] [data-r8-register][data-ready] .fs-r9-folio-pause {
+    border-radius:100px; min-width:44px; background:#fcfaf1!important; padding-inline:.64rem!important;
+  }
+  [data-fs-r8="trust"] [data-r8-register][data-ready] .r8-trust-controls button:focus-visible {
+    outline:2px solid #286663; outline-offset:1px;
+  }
+}
+@media screen and (max-width:420px) {
+  #services .service-row,#services .service-row+.service-row {
+    grid-template-columns:29px minmax(0,1fr) 22px; column-gap:8px;
+    padding-inline:clamp(10px,3.4vw,14px);
+  }
+  #services .service-row .r8-service-mark { width:29px }
+}
+@media screen and (max-width:980px) and (prefers-reduced-motion:no-preference),
+       screen and (max-height:500px) and (prefers-reduced-motion:no-preference) {
+  /* A folio tab indexes each record as a reader reaches it. Text starts legible and is
+     never set to opacity:0; changes are compositor transforms, no resizing/reflow. */
+  #reporting-filing .filing-record[data-r11-arrived="filing"][data-r9-seen] .filing-record__index {
+    animation:r13-index-tab .62s cubic-bezier(.22,.65,.3,1) both;
+  }
+  #reporting-filing .filing-record[data-r11-arrived="filing"][data-r9-seen] .filing-record__body {
+    animation:r13-register-line .62s cubic-bezier(.22,.65,.3,1) both;
+  }
+  #reporting-filing .filing-record[data-r11-arrived="filing"]:not(:last-child)::after {
+    transform-origin:left center; animation:r13-register-rule .67s cubic-bezier(.2,.55,.32,1) both;
+  }
+  @keyframes r13-index-tab {
+    0% { transform:translateX(-8px); box-shadow:0 0 0 0 #5a82744d }
+    48% { box-shadow:0 0 0 4px #5a827448 }
+    100% { transform:none; box-shadow:0 0 0 6px transparent }
+  }
+  @keyframes r13-register-line { from{opacity:.80;transform:translateX(-8px)} to{opacity:1;transform:none} }
+  @keyframes r13-register-rule { from{opacity:.45;transform:scaleX(.18)} to{opacity:1;transform:none} }
+}
+
+/* Desktop polish requested after mobile pass. Keep the existing card columns
+   and sizing available to headings; a deeper ink and stronger weight do the work. */
+@media screen and (min-width:981px) and (min-height:501px) {
+  #services .service-row .service-row__title,
+  #services .service-row .service-row__title:is(:hover,:focus-visible) {
+    color:#123744; font-weight:760; font-size:clamp(1.10rem,1.30vw,1.27rem);
+    letter-spacing:-.024em; line-height:1.24;
+  }
+  #services .service-row .r8-service-mark {
+    width:34px; height:39px; max-width:none; justify-self:center;
+    filter:drop-shadow(0 3px 2px #31566440);
+  }
+  #resources .resource-compact-card .resource-mini-doc {
+    aspect-ratio:1.08; border-radius:.56rem;
+    background:var(--r9-art) center/94% auto no-repeat,
+      radial-gradient(ellipse at 50% 44%,#f9faf0 9%,#e6eee5 72%,#dfe9e0 100%);
+    box-shadow:inset 0 0 0 1px #adc4b8,inset 0 2px 0 #ffffffae;
+  }
+}

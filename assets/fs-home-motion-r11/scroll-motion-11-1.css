@@ -1,0 +1,22 @@
+/* The changing numerals are visual only; the original values remain accessible. */
+.fs-r11-number-accessible {
+  position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;
+  overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important;
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-r11-proof-strip] [data-r11-proof-armed] {
+    opacity:.24;translate:0 16px;
+  }
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-r11-proof-strip] [data-r11-proof-play] {
+    animation:fs-r11-proof-in 620ms cubic-bezier(.19,.7,.27,1) both;
+  }
+  .fs-coherence-r1 .fs-home-r5 .proof-strip[data-r11-proof-strip] [data-r11-proof-play]::after {
+    animation:fs-r11-proof-line 610ms cubic-bezier(.19,.7,.27,1) both;
+  }
+  #services [data-r11-arrived="service"], #resources [data-r11-arrived="resource"] {
+    animation:fs-r11-editorial-in 580ms cubic-bezier(.19,.7,.27,1) both;
+  }
+  @keyframes fs-r11-proof-in {from{opacity:.24;translate:0 16px}to{opacity:1;translate:0 0}}
+  @keyframes fs-r11-proof-line {from{opacity:.15;transform:scaleX(.15)}to{opacity:1;transform:scaleX(1)}}
+  @keyframes fs-r11-editorial-in {from{opacity:.68;translate:0 9px}to{opacity:1;translate:0 0}}
+}

@@ -1,0 +1,172 @@
+/* FS R9 | three service families; each of the six entries has a full native link.
+   The headings, original service artwork and all actual copy stay in HTML. */
+#services .service-bucket--setup{--s-ink:#285570;--s-edge:#a4bdc8;--s-wash:#edf4f6}
+#services .service-bucket--books{--s-ink:#29615b;--s-edge:#a0bdb1;--s-wash:#eff5ee}
+#services .service-bucket--tax{--s-ink:#71572b;--s-edge:#ccbb95;--s-wash:#f6f3e8}
+#services .service-map.service-map--hybrid{overflow:visible}
+#services .service-bucket__rows{display:grid;gap:12px;margin:0;align-content:start}
+#services .service-bucket{padding-inline:clamp(12px,1.4vw,22px)}
+#services .service-bucket__head{padding-bottom:14px}
+#services .service-row,#services .service-row+.service-row{
+ position:relative;isolation:isolate;display:grid;grid-template-columns:32px minmax(0,1fr) 22px;
+ grid-template-areas:"mark title arrow" "desc desc desc" "tags tags tags";column-gap:9px;
+ align-content:start;align-items:start;margin:0;min-width:0;height:auto;padding:clamp(12px,1.3vw,19px);
+ border:1px solid var(--s-edge);border-radius:10px;cursor:pointer;
+ background:linear-gradient(135deg,#fffffc 15%,#fbfcf9 62%,var(--s-wash));
+ box-shadow:inset 0 1px #fff,0 2px 0 -1px var(--s-edge),0 8px 14px -14px #163a4e;
+ transition:transform .19s ease,box-shadow .19s ease,border-color .19s ease;
+}
+#services .service-row .r8-service-mark{
+ position:static;inset:auto;grid-area:mark;display:block;align-self:center;
+ width:32px;height:36px;max-width:100%;margin:0;object-fit:contain;
+ transform:none;filter:drop-shadow(0 2px 1px #4d737424);pointer-events:none;
+}
+#services .service-row .service-row__title,#services .service-row .service-row__title:hover{
+ position:static;display:flex;grid-area:title;align-items:center;align-self:center;
+ width:auto;min-height:44px;min-width:0;padding:0;margin:0;overflow-wrap:break-word;
+ line-height:1.2;letter-spacing:-.033em;font-size:clamp(1.06rem,1.25vw,1.23rem);
+ color:#193946;text-decoration:none;transform:none;filter:none;
+}
+/* Stretched *real* anchor; right click, middle click, touch and Enter are native. */
+#services .service-row .service-row__title::after{
+ content:"";display:block;position:absolute;z-index:3;inset:0;margin:0;width:auto;height:auto;
+ border:none;border-radius:inherit;background:none;box-shadow:none;transform:none;cursor:pointer;
+}
+#services .service-row::after{
+ content:"";position:static;grid-area:arrow;align-self:center;justify-self:end;width:24px;height:24px;
+ border:1px solid var(--s-edge);border-radius:50%;box-shadow:inset 0 1px #fff;
+ background:var(--s-wash) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23283f48' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12h12m-5-5 5 5-5 5'/%3E%3C/svg%3E") center/17px no-repeat;
+ pointer-events:none;transition:transform .2s ease;
+}
+#services .service-row p:not(.service-row__meta){
+ grid-area:desc;margin:9px 0 0;max-width:59ch;font-size:clamp(.965rem,1.05vw,1.025rem);
+ line-height:1.53;letter-spacing:-.012em;color:#304e5a;
+}
+#services .service-row .service-row__meta{
+ grid-area:tags;margin:12px 0 0;padding-top:9px;border-top:1px solid #acbcb65c;
+ color:var(--s-ink);font-size:.79rem;line-height:1.48;letter-spacing:0;font-weight:650;
+}
+#services .service-row:focus-within{outline:3px solid #18627a;outline-offset:3px}
+#services .service-row__title:focus-visible{outline:none}
+@media(hover:hover) and (pointer:fine){
+ #services .service-row:hover{transform:translateY(-2px);border-color:var(--s-ink);
+   background:linear-gradient(132deg,#fff 6%,#fbfdfa 52%,var(--s-wash));
+   box-shadow:inset 0 1px white,0 4px 0 -2px var(--s-edge),0 10px 19px -14px #2644518c}
+ #services .service-row:hover::after{transform:translateX(2px)}
+ #services .service-row:hover .r8-service-mark{transform:translateY(-1px);filter:drop-shadow(0 3px 2px #395b6533)}
+}
+@media(min-width:901px){
+ #services .service-bucket{display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:12px}
+ #services .service-bucket__rows{display:grid;grid-template-rows:subgrid;grid-row:span 2}
+}
+/* A low-wide screen should use its width for the two related entries in a
+   family instead of imitating three cramped desktop columns. */
+@media(min-width:640px) and (max-width:900px){
+ #services .service-bucket{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;gap:14px}
+ #services .service-bucket__head{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;gap:16px}
+ #services .service-bucket__head .service-map__motif{margin:0}
+ #services .service-bucket__head .service-map__motif::after{display:none}
+ #services .service-bucket__rows{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){
+ #services .service-bucket{padding:16px 10px}
+ #services .service-bucket__rows{gap:10px}
+ #services .service-row,#services .service-row+.service-row{padding:15px;grid-template-columns:35px minmax(0,1fr) 24px}
+ #services .service-row .service-row__title{font-size:1.12rem}
+}
+/* The process is an editorial time-line, not five matching link cards.
+   The new step picks up the ledger ink as its number reaches the reading band. */
+#how-we-work{background:radial-gradient(ellipse at 0% 42%,#cadcdb96,transparent 57%),linear-gradient(145deg,#f3f6ef,#e7efed 57%,#edf4ee)}
+#how-we-work::after{pointer-events:none}
+#how-we-work .process-heading{position:static;max-width:620px}
+#how-we-work .process-workflow,#how-we-work .process-stack{width:100%;max-width:none}
+#how-we-work .process-workflow{isolation:isolate;opacity:1;transform:none;margin:0}
+#how-we-work .process-workflow::after,#how-we-work .process-stack::before{content:none}
+#how-we-work .process-stack{display:block;position:relative;list-style:none;gap:0;margin:0;padding:0;border:0;background:transparent}
+#how-we-work .process-card:nth-child(n){
+ --r9-stop:#285f65;display:grid;grid-template-columns:47px minmax(0,1fr);
+ grid-template-areas:"number title" "number copy";gap:5px 17px;align-items:start;align-content:start;
+ position:relative;inset:auto;opacity:1;transform:none;overflow:visible;z-index:auto;
+ max-width:none;min-height:0;padding:20px 7px 25px 0;margin:0;border:0;border-radius:0;
+ background:none;box-shadow:none;transition:none;
+}
+#how-we-work .process-card::before{
+ content:"";position:absolute;inset:25px auto -23px 22px;width:2px;height:auto;border:0;
+ background:linear-gradient(90deg,#9eb9b6,#c9d8cd);z-index:0;pointer-events:none;
+}
+#how-we-work .process-card:last-child::before{content:none}
+#how-we-work .process-card::after{
+ content:"";position:absolute;inset:auto 3px 0 64px;height:1px;width:auto;border:0;
+ background:linear-gradient(90deg,#aac0bc,#b9ccc24d 82%,transparent);pointer-events:none;
+}
+#how-we-work .process-card:last-child::after{content:none}
+#how-we-work .process-card__number{
+ grid-area:number;z-index:1;display:grid;place-items:center;min-width:0;
+ width:46px;height:46px;position:relative;align-self:start;margin:0;border:1px solid #86a3a0;border-radius:50%;
+ background:linear-gradient(145deg,#fffef5,#e4ebe3);box-shadow:inset 0 1px #fff;
+ color:#345c61;font-family:inherit;font-weight:650;font-size:1rem;line-height:1;
+ letter-spacing:-.035em;font-variant-numeric:tabular-nums;
+}
+#how-we-work .process-card h3{grid-area:title;align-self:start;min-height:0;max-width:none;margin:0;
+ color:#183944;line-height:1.2;font-size:clamp(1.2rem,1.72vw,1.54rem);letter-spacing:-.035em}
+#how-we-work .process-card p{grid-area:copy;align-self:start;max-width:59ch;line-height:1.55;color:#38525a;font-size:1rem;margin:0}
+#how-we-work .process-card[data-r9-seen] .process-card__number{
+ color:#fff;border-color:#28545f;background:linear-gradient(135deg,#28666b,#204553);box-shadow:inset 0 1px #ffffff47,0 3px 9px -5px #2a565c;
+}
+@media(min-width:940px){
+ #how-we-work>.container{display:grid;grid-template-columns:minmax(240px,.83fr) minmax(360px,1.17fr);gap:clamp(34px,7vw,110px);align-items:start}
+ #how-we-work .process-heading{margin:14px 0 0;display:block}
+ #how-we-work .process-heading h2{max-width:14ch}
+ #how-we-work .process-heading .lead{max-width:38ch}
+ #how-we-work .process-card:first-child{padding-top:13px}
+}
+@media(max-width:939px){#how-we-work .process-heading{margin:0 0 1.6rem}#how-we-work .process-workflow{margin:0 auto}}
+@media(max-width:480px){
+ #how-we-work .process-card:nth-child(n){grid-template-columns:38px minmax(0,1fr);gap:5px 13px;padding:16px 0 21px}
+ #how-we-work .process-card__number{width:38px;height:38px}
+ #how-we-work .process-card::before{left:18px}
+ #how-we-work .process-card::after{left:51px}
+}
+/* Filing kit: a bound, staggered index. No service-style interaction affordances.
+   Privacy warning and all four source descriptions stay legible by default. */
+#reporting-filing .filing-layout{align-items:start}
+#reporting-filing .filing-dossier{
+ position:relative;opacity:1;transform:none;overflow:visible;isolation:isolate;
+ padding:clamp(18px,3.3vw,40px) clamp(15px,3vw,35px);border:1px solid #a6b8af;
+ border-radius:4px 15px 12px 4px;
+ background:linear-gradient(90deg,#afc6bf 0 3px,#e7eee4 3px 7px,#fffff6 8px,#fcfcf4 56%,#f1f3e9 100%);
+ box-shadow:inset 0 1px #fff,0 3px 0 -1px #dce3d7,0 4px 0 -1px #aebeb5,0 12px 30px -20px #315c5490;
+}
+#reporting-filing .filing-dossier::before,#reporting-filing .filing-dossier::after{content:none}
+#reporting-filing .filing-dossier__label{margin:0 0 .5rem;color:#3c5b54;letter-spacing:.14em;border:0}
+#reporting-filing .filing-record{
+ position:relative;display:grid;grid-template-columns:35px minmax(0,1fr);gap:12px;opacity:1;transform:none;
+ padding:clamp(15px,1.6vw,24px) 0;border:0;transition:none;
+}
+#reporting-filing .filing-record::after{animation:none;inset:auto 0 0;width:auto;height:1px;background:linear-gradient(90deg,#a6bcb2,#d4dfd4 78%,transparent)}
+#reporting-filing .filing-record:last-child::after{content:none}
+#reporting-filing .filing-record__index{
+ display:flex;align-items:center;justify-content:center;height:33px;width:29px;margin:0;
+ border-radius:2px 2px 6px 2px;border:1px solid #bac9bb;background:linear-gradient(155deg,#f8faf3,#e3e9da);
+ color:#4d655d;font-size:.81rem;line-height:1;font-weight:750;letter-spacing:0;
+}
+#reporting-filing .filing-record[data-r9-seen] .filing-record__index{
+ color:#385952;border-color:#96ad9e;background:linear-gradient(155deg,#f5faf1,#ceddce);
+}
+#reporting-filing .filing-record__body h3{font-size:clamp(1.13rem,1.56vw,1.36rem);line-height:1.23}
+#reporting-filing .filing-record__body p{font-size:.99rem;line-height:1.53;margin-top:.33rem}
+#reporting-filing .filing-markers{font-size:.78rem;letter-spacing:.026em;color:#4c675b;font-weight:650;margin-top:.55rem}
+@media(prefers-reduced-motion:no-preference){
+ #how-we-work .process-card[data-r9-seen] .process-card__number{animation:r9-transfer .44s cubic-bezier(.22,.65,.3,1) both}
+ #how-we-work .process-card[data-r9-seen] h3,#how-we-work .process-card[data-r9-seen] p{animation:r9-lines .48s ease-out both}
+ #reporting-filing .filing-record[data-r9-seen] .filing-record__index{animation:r9-filetab .42s ease-out both}
+ #reporting-filing .filing-record[data-r9-seen] .filing-record__body{animation:r9-lines .48s ease-out both}
+ @keyframes r9-transfer{0%{transform:scale(.95);box-shadow:0 0 0 0 #43837a4d}45%{box-shadow:0 0 0 5px #43837a23}100%{transform:none;box-shadow:0 0 0 8px transparent}}
+ @keyframes r9-lines{from{transform:translateY(5px)}to{transform:none}}
+ @keyframes r9-filetab{from{transform:translateX(-4px) rotate(-3deg)}to{transform:none}}
+}
+@media(prefers-reduced-motion:reduce){
+ #services .service-row,#services .service-row::after,#services .service-row .r8-service-mark{transition:none}
+ #services .service-row:hover,#services .service-row:hover::after,#services .service-row:hover .r8-service-mark{transform:none}
+}
+@media print{#services .service-row .service-row__title::after{display:none}#how-we-work .process-card{break-inside:avoid}}

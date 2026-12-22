@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 9 74 78"><defs>
+ <linearGradient id="glass" x2=".9" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffef6"/><stop offset=".49" stop-color="#dcebed"/><stop offset="1" stop-color="#83a7b1"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#c1d9d9"/><stop offset=".51" stop-color="#9ab9bf"/><stop offset="1" stop-color="#456774"/></linearGradient>
+ <radialGradient id="shadow"><stop stop-color="#2d5968" stop-opacity=".29"/><stop offset="1" stop-color="#2d5968" stop-opacity="0"/></radialGradient>
+ </defs><ellipse cx="53" cy="78" rx="35" ry="11" fill="url(#shadow)"/><path d="M24 63V28l31-15 24 11v39l-25 13z" fill="url(#glass)" stroke="#748f9d"/><path d="M24 28l30 13 25-17M54 41v35" fill="none" stroke="#b6cbd1" stroke-width="1.4"/><path d="M32 45l11 4m-11 4 11 4m-11 4 11 4m20-18 8-4m-8 12 8-4" fill="none" stroke="#446975" stroke-width="2" stroke-linecap="round"/></svg>
