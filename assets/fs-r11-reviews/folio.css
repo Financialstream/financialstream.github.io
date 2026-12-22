@@ -1,0 +1,94 @@
+/* Financial Stream home • review folio R9, scoped to the original testimonial section. */
+[data-r8-register][data-ready] .fs-r9-folio-pause{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;margin-inline-start:auto;padding-inline:.65rem!important;color:#28515b!important;border-color:#9bb0ad!important;background:transparent!important;font-size:.75rem!important;line-height:1.15;font-weight:650!important;letter-spacing:.004em}
+[data-r8-register] .fs-r9-transport-symbol{width:.67rem;height:.69rem;display:block;flex:none;position:relative}
+[data-r8-register] .fs-r9-transport-symbol::before{content:"";position:absolute;inset:0 .06rem;border-inline:2px solid currentColor}
+[data-r8-register] [data-stopped="true"] .fs-r9-transport-symbol::before{inset:0 0 0 .05rem;border:0;background:currentColor;clip-path:polygon(7% 0,100% 50%,7% 100%)}
+[data-r8-register] button:focus-visible{outline:2px solid #174d59;outline-offset:2px}
+[data-r8-register] .fs-r9-a11y{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;padding:0!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+[data-fs-r8="trust"] .fs-r9-experience-jump span:last-child{font-weight:700}
+[data-fs-r8="trust"] .fs-r9-experience-jump .r8-ordinal{color:#745730}
+[data-fs-r8="trust"] .fs-r9-experience-jump[aria-pressed="true"]{background:#f3eee0;border-inline-start-color:#8b704a;color:#4d493d}
+.fs-coherence-r1 .fs-home-r5 [data-r8-register][data-ready] .r8-attestation{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr);grid-column:auto;min-width:0;align-content:start;margin:0;padding:clamp(1.1rem,3.4vw,2.65rem);border-radius:0;border:none;background:linear-gradient(132deg,#fbf9ee 0%,#eae5d4 57%,#dee7dc 100%);box-shadow:inset 0 1px #fff9;gap:clamp(.5rem,1.25vw,1.05rem)}
+.fs-coherence-r1 .fs-home-r5 [data-r8-register][data-ready] .r8-attestation :is(h3,p,strong,span){color:#304d4c}
+.fs-coherence-r1 .fs-home-r5 [data-r8-register][data-ready] .r8-attestation .trust-tag{font-size:.74rem;color:#5b4b30;background:#f0e8d6;border:1px solid #b9a986}
+.fs-coherence-r1 .fs-home-r5 [data-r8-register][data-ready] .r8-attestation h3{font:normal clamp(1.32rem,2.2vw,2rem)/1.18 Georgia,serif;max-width:30ch;letter-spacing:-.018em;margin:0}
+.fs-coherence-r1 .fs-home-r5 [data-r8-register][data-ready] .r8-attestation .trust-metrics{margin:0;gap:.72rem 1.25rem}
+.fs-coherence-r1 .fs-home-r5 [data-r8-register][data-ready] .r8-attestation .trust-metrics p{background:none;border:none;border-top:1px solid #b4b9a8;border-radius:0;box-shadow:none;padding:.6rem 0 0;margin:0}
+.fs-coherence-r1 .fs-home-r5 [data-r8-register][data-ready] .r8-attestation .trust-metrics strong{color:#2b5153;line-height:1.15;font-weight:650}
+.fs-coherence-r1 .fs-home-r5 [data-r8-register][data-ready] .r8-attestation .trust-proof-copy{font-size:.86rem;line-height:1.5;color:#465c57;margin:0;max-width:63ch}
+[data-r8-register][data-proof="true"] .r8-trust-stage{background:#f5f1e5}
+@media(min-width:701px){[data-r8-register][data-ready] .r8-trust-folio{min-height:14.5rem}}
+@media(max-width:700px){[data-r8-register][data-ready] .r8-trust-controls{gap:.26rem}[data-r8-register][data-ready] .r8-trust-controls [data-r8-count]{min-width:4rem}[data-r8-register][data-ready] .r8-trust-folio{min-height:15.5rem}}
+@media(max-width:360px){[data-r8-register][data-ready] .r8-trust-controls [data-r8-count]{min-width:3.25rem}[data-r8-register][data-ready] .fs-r9-folio-pause{gap:.3rem;padding-inline:.4rem!important}}
+@media(prefers-reduced-motion:reduce){[data-r8-register][data-ready] *{animation:none!important;transition:none!important}}
+/* Superimpose the actual articles in one natural grid track. The tallest translation
+   sizes it at the current breakpoint/zoom. Thus auto-advance cannot shift the FAQ,
+   resources or a link under the user's finger. No fixed height or internal scroller. */
+[data-fs-r8="trust"] .r8-trust-register[data-ready] .r8-trust-folio{display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;gap:0}
+[data-fs-r8="trust"] .r8-trust-register[data-ready] .r8-trust-folio>article{grid-area:1 / 1;margin-block:0}
+[data-fs-r8="trust"] .r8-trust-register[data-ready] .r8-trust-folio>.trust-card--testimonial{display:flex!important;flex-direction:column;align-items:stretch}
+[data-fs-r8="trust"] .r8-trust-register[data-ready] .r8-trust-folio>.trust-card--testimonial .trust-author{margin-block-start:auto;padding-top:.5rem}
+[data-fs-r8="trust"] .r8-trust-register[data-ready] .r8-trust-folio>.r8-attestation[hidden]{display:grid!important;visibility:hidden!important}
+[data-fs-r8="trust"] .r8-trust-register[data-ready] .r8-trust-folio>article[hidden]{visibility:hidden!important;pointer-events:none!important}
+/* The legacy attestation has its own grid-column declaration. Pin BOTH axes for
+   every page, including that card, or it creates a second implicit column. */
+[data-fs-r8="trust"] [data-r8-register][data-ready] [data-r8-folio]{grid-template-columns:minmax(0,1fr)!important;grid-auto-columns:0;justify-items:stretch;inline-size:100%;min-inline-size:0}
+[data-fs-r8="trust"] [data-r8-register][data-ready] [data-r8-folio]>article{grid-column:1 / 2!important;grid-row:1 / 2!important;inline-size:100%!important;max-inline-size:100%!important;min-inline-size:0;justify-self:stretch;box-sizing:border-box}
+[data-fs-r8="trust"] [data-r8-register][data-ready] [data-r8-folio]>.trust-card--testimonial blockquote{inline-size:100%;max-inline-size:100%;min-inline-size:0;box-sizing:border-box}
+
+/* R11: warm editorial review spread, optically calmer menu, visible dwell progress. */
+[data-fs-r8="trust"] .r8-trust-register[data-ready]{
+  --review-ink:#193b3e;--review-line:#b9bba9;--review-bronze:#846338;
+  border-color:#b5b4a0;border-radius:1.1rem;
+  background:radial-gradient(ellipse at 16% 6%,#fffdf6 0%,#f6f3e8 50%,#e5ebe2 100%);
+  box-shadow:0 24px 62px -48px #38453c99,inset 0 1px #ffffffd9;
+}
+[data-fs-r8="trust"] .r8-trust-stage::before{
+  inset:.6rem;border:1px solid #bcb8a449;border-radius:.7rem;
+  background:linear-gradient(150deg,#ffffff52,#fff0 50%,#e4dfc647);
+}
+[data-fs-r8="trust"] .r8-trust-index{
+  background:linear-gradient(153deg,#ede8da,#e2e8de);
+  border-inline-start-color:#b5b7a6;
+}
+[data-fs-r8="trust"] .r8-review-jump{
+  grid-template-columns:1.65rem minmax(0,1fr);border-bottom-color:#bac2b29c;
+  border-radius:.45rem;padding-inline:.55rem;min-height:44px;
+}
+[data-fs-r8="trust"] .r8-review-jump:last-child{border-bottom-color:transparent}
+[data-fs-r8="trust"] .r8-review-jump:hover{background:#fffffb5c}
+[data-fs-r8="trust"] .r8-review-jump[aria-pressed="true"]{
+  background:#fcfaf0aa;color:var(--review-ink);
+  border-inline-start:2px solid var(--review-bronze);
+  font-weight:650;
+}
+[data-fs-r8="trust"] .r8-review-jump .r8-ordinal{color:#6e5a3a}
+[data-fs-r8="trust"] .r8-trust-controls button{
+  background:#fffcf2;border-color:#a3aca2;border-radius:.55rem;
+}
+[data-fs-r8="trust"] .r8-trust-controls button:hover{background:#fff}
+[data-fs-r8="trust"] .r8-trust-controls [data-r8-count]{color:#556357}
+[data-fs-r8="trust"] .r8-trust-folio .trust-tag{
+  border-color:#cabc9e;background:#f4eddd;color:#605232;
+}
+[data-fs-r8="trust"] .r8-trust-folio .trust-quote{color:#998259}
+.fs-coherence-r1 .fs-home-r5 [data-fs-r8="trust"] .r8-trust-folio blockquote{
+  color:var(--review-ink,#193b3e);max-width:49rem;text-wrap:pretty;
+}
+[data-fs-r8="trust"] .r8-trust-folio .trust-author{
+  align-self:stretch;border-top:1px solid #bcbba8;
+  padding-top:.78rem!important;color:#38554e;
+}
+[data-fs-r8="trust"] .fs-r11-review-meter{
+  height:3px;margin:0 clamp(1.15rem,4vw,3.15rem) .87rem;
+  overflow:hidden;border-radius:100px;background:#dcdacb;
+}
+[data-fs-r8="trust"] .fs-r11-review-meter span{
+  display:block;height:100%;transform:scaleX(0);transform-origin:left;
+  background:linear-gradient(90deg,#806744,#335c54);
+}
+[data-fs-r8="trust"] [data-motion="stopped"] .fs-r11-review-meter,
+[data-fs-r8="trust"] [data-motion="waiting"] .fs-r11-review-meter{opacity:.72}
+@media(max-width:430px){
+  [data-fs-r8="trust"] .r8-trust-controls [data-r8-count]{min-width:3rem}
+}
