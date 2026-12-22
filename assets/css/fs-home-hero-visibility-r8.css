@@ -1,0 +1,45 @@
+/* Optional R8 preview layer. Load after coherence and the R8 page layer.
+   No changes to scene shaders, camera, masks, or touch controls. */
+.fs-coherence-r1 .hero.fs-hero-r3 .fs-home-optic-slot{min-width:0}
+@media (max-width:680px) and (orientation:portrait){
+  .fs-coherence-r1 .hero.fs-hero-r3{padding-block:clamp(16px,4.8vw,30px) clamp(20px,5vw,36px)}
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-grid--premium{
+    display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "title" "actions" "optic" "copy";
+    gap:clamp(8px,2.5vw,14px);align-items:start;
+  }
+  /* Flatten only this non-semantic wrapper on compact portrait. Source reading
+     order and the link tab order remain unchanged. */
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy{display:contents}
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy .eyebrow{
+    grid-area:eyebrow;margin:0;font-size:clamp(.68rem,2.75vw,.8rem);line-height:1.4;
+  }
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy .hero-title-premium,
+  html[lang=ru] .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy .hero-title-premium{
+    grid-area:title;width:100%;max-inline-size:none;margin:0;font-size:clamp(23px,7.1vw,35px);
+    line-height:1.09;letter-spacing:-.042em;text-wrap:balance;
+  }
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions,
+  html[lang=ru] .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions{
+    grid-area:actions;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    margin:4px 0 0 !important;gap:8px;
+  }
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy .fs-hero-r3-actions .btn{
+    min-height:48px;padding-inline:6px;
+  }
+  .fs-coherence-r1 .hero.fs-hero-r3 .fs-home-optic-slot{
+    grid-area:optic;inline-size:min(100%,30rem);max-inline-size:none;margin:0 auto;
+  }
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-copy p.lead{
+    grid-area:copy;width:100%;max-inline-size:51ch;margin:0;
+  }
+}
+@media (orientation:landscape) and (max-height:510px) and (min-width:650px) and (max-width:1024px){
+  .fs-coherence-r1 .hero.fs-hero-r3 .hero-grid--premium{
+    grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+    gap:clamp(12px,2.25vw,22px);align-items:start;
+  }
+  .fs-coherence-r1 .hero.fs-hero-r3 .fs-home-optic-slot{
+    width:min(100%,max(193px,calc((100svh - 104px) * 1.155)),345px);
+    align-self:start;
+  }
+}
