@@ -1,0 +1,23 @@
+/* One measured rail; the underlying text, list order and contact link never move. */
+#how-we-work .fs-r12-process-rail{display:none}
+@media screen and (prefers-reduced-motion:no-preference) {
+  #how-we-work .process-workflow{position:relative;isolation:isolate}
+  #how-we-work .process-stack[data-r12-rail-ready] .process-card::before{content:none}
+  #how-we-work .process-stack[data-r12-rail-ready]~.fs-r12-process-rail{
+    display:block;position:absolute;z-index:0;width:2px;margin-left:-1px;
+    background:#a9bcb8;overflow:hidden;pointer-events:none;border-radius:2px;
+  }
+  #how-we-work .fs-r12-process-ink{
+    display:block;position:absolute;inset:0;transform:scaleY(0);transform-origin:50% 0;
+    background:#317773;border-radius:inherit;
+  }
+  #how-we-work .process-card__number::after{
+    content:"";position:absolute;inset:-4px;border:1px solid #549a92;border-radius:50%;
+    opacity:0;pointer-events:none;transition:opacity 190ms ease-out;
+  }
+  #how-we-work .process-card[data-r12-active] .process-card__number{
+    color:#fff;border-color:#24525b;background:linear-gradient(135deg,#28666b,#204553);
+    box-shadow:inset 0 1px #ffffff47,0 3px 9px -5px #2a565c;
+  }
+  #how-we-work .process-card[data-r12-active] .process-card__number::after{opacity:.7}
+}
