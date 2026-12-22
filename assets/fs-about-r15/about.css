@@ -1,0 +1,92 @@
+/* About R15 · The Founder's Ledger. About scoped: no production shell changes. */
+.fs-about-r15{--engrave:#a2bbc1;--sea:#1b4857;--paper:#f8f6ef;--r15-serif:FSAboutLora,Georgia,'Times New Roman',serif;--r15-ease:cubic-bezier(.16,.82,.27,1)}
+.fs-about-r15 footer.fs-shared-footer a.footer-contact-cta{border:0;border-radius:0;background:none;padding:0;box-shadow:none;min-height:44px;color:#e1eff4;text-align:left;white-space:normal;text-decoration:underline;text-underline-offset:.2em}
+.fs-about-r15 main#main.fs-about .fs-contact .fs-contact-inner a.fs-button,.fs-about-r15 main#main.fs-about .fs-intro .fs-actions a.fs-button{border:1px solid #113548;color:#fff;background:#113548;box-shadow:inset 0 1px rgb(255 255 255/.13);text-decoration:none}
+.fs-about-r15 main#main.fs-about .fs-contact .fs-contact-inner a.fs-button:hover,.fs-about-r15 main#main.fs-about .fs-intro .fs-actions a.fs-button:hover{color:#fff;background:#194b5e;border-color:#194b5e}
+.fs-about-r15 main#main.fs-about .fs-voice{background:linear-gradient(#f4f7f5 0,#faf9f4 24%,#faf9f4 77%,#fff 100%);padding-block:clamp(42px,6vw,85px)}
+.fs-about-r15 main#main.fs-about .fs-voice-grid{position:relative;isolation:isolate;overflow:hidden;align-items:center;grid-template-columns:minmax(0,.7fr) minmax(0,1.15fr);padding:clamp(21px,4.05vw,68px);gap:clamp(29px,6.6vw,98px);border:1px solid #bec7c0;border-radius:5px 26px 5px 5px;background:radial-gradient(ellipse at 9% 26%,#dae4dc 0,transparent 49%),linear-gradient(102deg,#f4f3eb 10%,#fffdf6 62%,#f1f0e6);box-shadow:0 24px 60px -48px #2c443e,inset 0 1px #fff}
+.fs-about-r15 main#main.fs-about .fs-voice-grid:before{content:'';position:absolute;inset:12px;border:1px solid #34564c28;border-radius:2px 16px 2px 2px;pointer-events:none;z-index:-1}
+.fs-about-r15 main#main.fs-about .fs-photo{width:100%;max-width:352px;margin-inline:0;justify-self:center}
+.fs-about-r15 main#main.fs-about .fs-photo img{display:block;box-sizing:border-box;border:5px solid #fffdf4;border-radius:3px;box-shadow:0 0 0 1px #b9c3b9,0 9px 21px -13px #435746;object-position:50% 29%}
+.fs-about-r15 main#main.fs-about .fs-photo figcaption{display:block;margin:15px 0 0;padding:0 2px}
+.fs-about-r15 main#main.fs-about .fs-photo figcaption b{display:block;color:#1d3b42;font:normal clamp(19px,1.7vw,26px)/1.23 var(--r15-serif);letter-spacing:-.035em}
+.fs-about-r15 main#main.fs-about .fs-photo figcaption small{display:block;margin:4px 0 0;font-size:.8rem;color:#435954}
+.fs-about-r15 main#main.fs-about .fs-letter{position:relative}
+.fs-about-r15 main#main.fs-about .fs-letter .fs-kicker:before,.fs-about-r15 main#main.fs-about :is(.fs-practice-head,.fs-process-grid>.fs-section-head) .fs-kicker:before{content:'';width:32px;height:1px;background:linear-gradient(90deg,#375d62,#b0a074);flex:none}
+.fs-about-r15 main#main.fs-about .fs-letter h2{font-size:clamp(29px,3.4vw,51px);margin-block:12px clamp(17px,2.2vw,27px);max-width:19ch}
+.fs-about-r15 main#main.fs-about .fs-letter blockquote{border:0;padding:0}
+.fs-about-r15 main#main.fs-about .fs-letter blockquote p{max-width:57ch;font:normal clamp(17px,1.58vw,23px)/1.53 var(--r15-serif);letter-spacing:-.021em;color:#26434a}
+.fs-about-r15 main#main.fs-about .fs-who{border:0;padding-top:clamp(20px,3vw,42px)}
+/* An open two-leaf ledger: genuine two-line brand print at left, legible dark proof field at right. */
+.fs-about-r15 main#main.fs-about .fs-proof{position:relative;clip-path:none;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(175px,.58fr) minmax(0,1.45fr);gap:0;padding:0;border-radius:5px 19px 5px 5px;border:1px solid #7f9b9e;background:radial-gradient(ellipse at 96% 2%,#41666d 0,transparent 59%),linear-gradient(109deg,#12313c,#173944 62%,#17383e);box-shadow:inset 0 1px #aac4be,0 15px 30px -26px #233c40;color:#f6faf8}
+.fs-about-r15 main#main.fs-about .fs-proof:after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(93deg,#f8f5de,#c4dacc 22%,#fff8db 33%,#acced1 55%,#759899);pointer-events:none;z-index:1}
+.fs-about-r15 main#main.fs-about .r15-imprint{align-self:stretch;min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:19px;padding:clamp(21px,3vw,42px);border-inline-end:1px solid #91a8a4;background:linear-gradient(133deg,#eef4ef,#e0e8df 49%,#c6d4cf 93%);box-shadow:inset -8px 0 14px -14px #404d3d}
+.fs-about-r15 main#main.fs-about .r15-word{display:block;width:min(100%,167px);height:auto;overflow:hidden}
+.fs-about-r15 main#main.fs-about .r15-proof-label{display:flex;align-items:center;gap:8px;font:750 .72rem/1.4 FSAboutManrope,Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:#31515a;white-space:nowrap}
+.fs-about-r15 main#main.fs-about .r15-proof-label:before{content:'';display:block;width:20px;height:1px;background:#708d89}
+.fs-about-r15 main#main.fs-about .fs-numbers{margin:0;padding:clamp(24px,3.35vw,48px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,46px);border:0;align-items:start}
+.fs-about-r15 main#main.fs-about .fs-numbers>div{min-width:0}
+.fs-about-r15 main#main.fs-about .fs-numbers dt{margin:0;padding:0;line-height:.98;color:#fbfaf3;font-variant-numeric:lining-nums tabular-nums;font-size:clamp(42px,4.85vw,71px);font-weight:500;letter-spacing:-.055em}
+.fs-about-r15 main#main.fs-about .fs-numbers dt .r15-value{color:inherit;font:inherit;font-variant-numeric:inherit;letter-spacing:inherit;vertical-align:baseline;margin:0}
+.fs-about-r15 main#main.fs-about .fs-numbers dt .r15-plus{color:#bddbd7;font-size:.45em;font-weight:500;vertical-align:.66em;margin-left:.07em}
+.fs-about-r15 main#main.fs-about .fs-numbers dd{color:#e2ece8;font-size:clamp(.86rem,1.08vw,1rem);line-height:1.43;margin:11px 0 0;max-width:27ch}
+.fs-about-r15 main#main.fs-about .fs-audiences{margin-top:clamp(38px,5.3vw,74px)}
+.fs-about-r15 main#main.fs-about .fs-audiences li{position:relative;border-top:1px solid #bdcdca;padding-top:16px}
+.fs-about-r15 main#main.fs-about .fs-audiences li:before{content:'';position:absolute;inset:-1px auto auto 0;width:42px;height:2px;background:linear-gradient(90deg,#436f70,#90a49c);transform-origin:left}
+.fs-about-r15 main#main.fs-about .fs-audiences li h4{margin-bottom:7px}
+.fs-about-r15 main#main.fs-about .fs-process{background:radial-gradient(at 92% 5%,#e2ece7,transparent 62%),linear-gradient(130deg,#f6f8f4 20%,#eaf1ed);border-top:1px solid #d8e2df;border-bottom:1px solid #cddad4}
+.fs-about-r15 main#main.fs-about .fs-steps{margin:0;border-top:0}
+.fs-about-r15 main#main.fs-about .fs-steps li{position:relative;min-width:0;display:grid;grid-template-columns:40px minmax(0,1fr);gap:clamp(13px,1.8vw,24px);padding:0 0 clamp(23px,2.7vw,42px);border:0}
+.fs-about-r15 main#main.fs-about .fs-steps li:last-child{padding-bottom:0}
+.fs-about-r15 main#main.fs-about .fs-steps li:not(:last-child):before,.fs-about-r15 main#main.fs-about .fs-steps li:not(:last-child):after{position:absolute;content:'';top:35px;bottom:0;left:18px;width:1px;background:#9cb2ac}
+.fs-about-r15 main#main.fs-about .fs-steps li:not(:last-child):after{z-index:1;background:#376868;transform-origin:top;transform:scaleY(0)}
+.fs-about-r15 main#main.fs-about .fs-steps .rank{display:grid;place-items:center;z-index:2;align-self:start;width:37px;height:37px;border:1px solid #94aba6;border-radius:50%;background:linear-gradient(145deg,#fffef7,#e3ece6);box-shadow:inset 0 1px #fff;color:#234f55;font:600 .83rem FSAboutManrope,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.fs-about-r15 main#main.fs-about .fs-steps li h3{margin:5px 0 0;font-weight:730}
+.fs-about-r15 main#main.fs-about .fs-services{background:linear-gradient(104deg,#fffefa 0,#f4f7f4 46%,#ebf2ef);border-radius:5px 19px 5px 5px;padding:1px clamp(10px,2.2vw,33px);column-gap:clamp(15px,3.3vw,50px)}
+.fs-about-r15 main#main.fs-about .fs-services li{position:relative}
+.fs-about-r15 main#main.fs-about .fs-services a{grid-template-columns:clamp(46px,4.8vw,69px) minmax(0,1fr);align-content:center;min-height:135px;row-gap:5px;padding-block:clamp(17px,2.1vw,29px);border-radius:3px}
+.fs-about-r15 main#main.fs-about .fs-r14-service-icon{align-self:center;will-change:auto}
+.fs-about-r15 main#main.fs-about .fs-services a h3{font-weight:750;color:#173a43;text-decoration:none}
+.fs-about-r15 main#main.fs-about .fs-services a:is(:hover,:focus-visible) h3{text-decoration:underline;text-underline-offset:.21em;text-decoration-color:#588788}
+.fs-about-r15 main#main.fs-about .fs-services a p{color:#3d565c}
+.fs-about-r15 main#main.fs-about .fs-contact{background:linear-gradient(166deg,#f3f7f5,#e4eeea);border-top:1px solid #b5ccc7}
+.fs-about-r15 main#main.fs-about .fs-contact-inner{align-items:center}
+@media(min-width:731px) and (max-width:1000px){.fs-about-r15 main#main.fs-about .fs-proof{grid-template-columns:minmax(150px,.5fr) minmax(0,1.35fr)}.fs-about-r15 main#main.fs-about .r15-imprint{padding:22px}}
+@media(max-width:730px){
+.fs-about-r15 main#main.fs-about .fs-voice-grid{grid-template-columns:minmax(0,1fr);gap:22px;padding:23px}
+.fs-about-r15 main#main.fs-about .fs-photo{max-width:100%;justify-self:start}
+.fs-about-r15 main#main.fs-about .fs-photo img{aspect-ratio:1.36;max-height:330px;object-position:50% 27%;border-width:4px}
+.fs-about-r15 main#main.fs-about .fs-photo figcaption{margin-top:11px}
+.fs-about-r15 main#main.fs-about .fs-proof{grid-template-columns:minmax(0,1fr)}
+.fs-about-r15 main#main.fs-about .r15-imprint{flex-direction:row;align-items:center;justify-content:space-between;gap:14px;padding:17px 22px;border-inline-end:0;border-bottom:1px solid #9bb3ab}
+.fs-about-r15 main#main.fs-about .r15-word{width:132px}
+.fs-about-r15 main#main.fs-about .fs-services a{min-height:94px}
+}
+@media(max-width:520px){
+.fs-about-r15 main#main.fs-about .fs-numbers{grid-template-columns:minmax(0,1fr);padding:3px 20px;gap:0}
+.fs-about-r15 main#main.fs-about .fs-numbers>div{display:grid;grid-template-columns:91px minmax(0,1fr);align-items:center;gap:12px;padding:20px 0}
+.fs-about-r15 main#main.fs-about .fs-numbers>div+div{border-top:1px solid #92b4af55}
+.fs-about-r15 main#main.fs-about .fs-numbers dt{font-size:clamp(36px,10vw,47px)}
+.fs-about-r15 main#main.fs-about .fs-numbers dd{margin:0;font-size:.91rem;line-height:1.43}
+.fs-about-r15 main#main.fs-about .fs-letter blockquote p{font-size:clamp(16px,4.35vw,19px);line-height:1.57}
+.fs-about-r15 main#main.fs-about .fs-audiences ul{gap:18px}
+.fs-about-r15 main#main.fs-about .fs-audiences li{padding-top:11px}
+.fs-about-r15 main#main.fs-about .fs-services a{grid-template-columns:44px minmax(0,1fr);gap:5px 12px}
+.fs-about-r15 main#main.fs-about .fs-steps li{grid-template-columns:36px minmax(0,1fr);gap:12px}
+}
+@media(max-width:360px){.fs-about-r15 main#main.fs-about .r15-imprint{padding-inline:15px}.fs-about-r15 main#main.fs-about .r15-word{width:112px}.fs-about-r15 main#main.fs-about .fs-numbers{padding-inline:15px}.fs-about-r15 main#main.fs-about .fs-numbers>div{grid-template-columns:76px minmax(0,1fr);gap:10px}.fs-about-r15 main#main.fs-about .r15-proof-label{font-size:.66rem}}
+@keyframes r15-place{from{opacity:.72;transform:translate3d(0,12px,0)}to{opacity:1;transform:none}}
+@keyframes r15-portrait{from{opacity:.8;transform:translate3d(-5px,8px,0) rotate(-.8deg)}to{opacity:1;transform:none}}
+@keyframes r15-rule{from{transform:scaleX(.2)}to{transform:scaleX(1)}}
+@keyframes r15-run{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes r15-seat{from{transform:translate3d(-5px,5px,0) rotate(-4deg);opacity:.7}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+.fs-about-r15 main#main.fs-about :is(.fs-letter,.fs-audiences li,.fs-steps li>div).r15-in{animation:r15-place .64s var(--r15-ease) both;animation-delay:var(--r15-seq,0ms)}
+.fs-about-r15 main#main.fs-about .fs-photo.r15-in img{animation:r15-portrait .83s var(--r15-ease) both}
+.fs-about-r15 main#main.fs-about .fs-audiences li.r15-in:before{animation:r15-rule .78s var(--r15-ease) both;animation-delay:var(--r15-seq,0ms)}
+.fs-about-r15 main#main.fs-about .fs-steps li.r15-in:not(:last-child):after{animation:r15-run .9s var(--r15-ease) forwards}
+.fs-about-r15 main#main.fs-about .fs-steps li.r15-in .rank{color:#f5faf5;background:#28535b;border-color:#28535b;transition:color .4s,background-color .4s}
+.fs-about-r15 main#main.fs-about .fs-steps li.r15-in>div{animation:r15-place .65s var(--r15-ease) both}
+.fs-about-r15 main#main.fs-about .fs-services li.r15-in .fs-r14-service-icon{animation:r15-seat .7s var(--r15-ease) both;animation-delay:var(--r15-seq,0ms)}
+}
+@media(prefers-reduced-motion:reduce){.fs-about-r15 main#main.fs-about .fs-steps li:not(:last-child):after{transform:none}}
