@@ -32,8 +32,20 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<script type="application/ld+json" data-fsa-service>{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://financialstreamllc.com/ru/services/company-formation.html#service","name":"Сопровождение регистрации бизнеса","url":"https://financialstreamllc.com/ru/services/company-formation.html","provider":{"@id":"https://financialstreamllc.com/#organization"},"serviceType":"Сопровождение регистрации бизнеса"},{"@type":"BreadcrumbList","@id":"https://financialstreamllc.com/ru/services/company-formation.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://financialstreamllc.com/ru/"},{"@type":"ListItem","position":2,"name":"Услуги","item":"https://financialstreamllc.com/ru/services/"},{"@type":"ListItem","position":3,"name":"Сопровождение регистрации бизнеса","item":"https://financialstreamllc.com/ru/services/company-formation.html"}]}]}</script>
+<link rel="stylesheet" href="/assets/css/fs-night-services-a.css?v=1">
+<script defer src="/assets/js/fs-night-services-a.js?v=1"></script>
+<link rel="stylesheet" href="/assets/css/fs-edition-shell.css">
+<link rel="stylesheet" href="/assets/css/fs-r4-a-scenes.css?v=4">
+<script defer src="/assets/js/fs-r4-a-scenes.js?v=4"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-hero.css">
+<link rel="stylesheet" href="/assets/css/fs-r5-service-motion.css">
+<script defer src="/assets/js/fs-r5-service-motion.js"></script>
 </head>
 <body class="proto-body proto-page service-page service-page--champagne service-page--registration-hero">
+<a class="fs-ed-skip" href="#fs-main-content">К основному содержанию</a>
 <div class="proto-bg" aria-hidden="true"></div>
 
 <header class="site-header" data-fs-shared-header>
@@ -42,9 +54,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Основная навигация RU">
-      <a href="/ru/services/" aria-current="location">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/" aria-current="location">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html" aria-current="page">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -55,9 +68,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav-ru">
     <nav class="site-nav" aria-label="Мобильная навигация RU">
-      <a href="/ru/services/" aria-current="location">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/" aria-current="location">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html" aria-current="page">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -67,311 +81,10 @@
   </div>
 </header>
 
-<main class="business-formation-service-main">
-  <section class="service-hero section">
-    <div class="container service-hero__grid">
-      <div class="service-hero__copy fade-in">
-        <div class="eyebrow">Регистрация бизнеса</div>
-        <h1>Регистрация бизнеса в США с понятной финансовой основой.</h1>
-        <p class="lead">Financial Stream помогает упорядочить контекст регистрации бизнеса, вопросы по LLC / структуре, EIN, регистрации в штате, лицензиям и первому учёту, чтобы с самого начала было понятнее, какие документы, записи и следующие отчётные шаги могут понадобиться.</p>
-        <div class="btn-group">
-          <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a>
-          <a class="btn btn-secondary" href="#what-to-prepare">Что подготовить</a>
-        </div>
-      </div>
-      <aside class="service-hero__visual service-hero__visual--image service-hero__visual--registration fade-in" aria-label="Визуал регистрации бизнеса">
-        <div class="service-hero-image-wrap service-hero-image-wrap--registration">
-          <picture class="service-hero-picture service-hero-picture--registration">
-            <source
-              srcset="/assets/hero/services/registration-business/01-registration-business-ru-web.webp"
-              type="image/webp"
-            >
-            <img
-              class="service-hero-image service-hero-image--registration"
-              src="/assets/hero/services/registration-business/01-registration-business-ru-web.webp"
-              width="2048"
-              height="1700"
-              alt="Визуал регистрации бизнеса с LLC, EIN, лицензиями и первыми шагами"
-              decoding="async"
-              fetchpriority="high"
-            >
-          </picture>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <section class="service-context-strip fade-in" aria-label="Контекст услуги">
-    <div class="container service-context-strip__inner">
-      <span>LLC / структура бизнеса</span>
-      <span>EIN и регистрация в штате</span>
-      <span>Первые документы</span>
-      <span>Учёт и налоговый контекст</span>
-    </div>
-  </section>
-
-  <section class="section service-detail-section quickbooks-state-section fade-in" aria-labelledby="formation-situation-title">
-    <div class="container quickbooks-control-grid">
-      <div class="section-heading quickbooks-section-heading">
-        <div class="eyebrow">Ситуация на старте</div>
-        <h2 id="formation-situation-title">Когда бизнес уже на старте, но путь регистрации и первых документов не до конца понятен.</h2>
-        <p>Вопросы по регистрации часто появляются ещё до того, как есть понятные первые записи: название, штат, владельцы, EIN, лицензии, банковская активность, учёт и будущая отчётность начинают связываться между собой.</p>
-      </div>
-      <div class="quickbooks-recognition-grid">
-        <article class="quickbooks-signal-card"><span>01</span><p>Хочу открыть бизнес в США, но не понимаю, с чего начать.</p></article>
-        <article class="quickbooks-signal-card"><span>02</span><p>Нужна LLC / структура бизнеса, но важно сразу понимать учёт и налоги.</p></article>
-        <article class="quickbooks-signal-card"><span>03</span><p>Нужен контекст по EIN, регистрации в штате, DOR или лицензиям.</p></article>
-        <article class="quickbooks-signal-card"><span>04</span><p>Неясно, как позже могут подключиться payroll, Sales Tax или налоги.</p></article>
-        <article class="quickbooks-signal-card"><span>05</span><p>LLC уже оформлена, но документы или записи выглядят непонятно.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft quickbooks-work-section fade-in" aria-labelledby="formation-entity-title">
-    <div class="container quickbooks-work-grid">
-      <article class="quickbooks-work-card quickbooks-work-card--cleanup">
-        <div class="eyebrow">LLC / структура бизнеса</div>
-        <h2 id="formation-entity-title">Сначала стоит упорядочить контекст бизнеса и документов.</h2>
-        <p>Financial Stream может помочь собрать контекст регистрации бизнеса и уточнить, какая информация может понадобиться для разбора: вопросы по LLC / структуре, данные владельцев или участников LLC, вид деятельности, штат работы и уже имеющиеся документы. Юридическая консультация или выбор конкретной правовой формы могут требовать профильного специалиста в зависимости от ситуации.</p>
-        <ul class="service-clean-list">
-          <li>Вопросы по LLC / структуре и имеющимся документам</li>
-          <li>Данные владельцев или участников LLC</li>
-          <li>Вид деятельности и штат, где бизнес будет работать</li>
-          <li>Финансовый и налоговый контекст, который нужно уточнить</li>
-        </ul>
-      </article>
-      <article class="quickbooks-work-card">
-        <div class="eyebrow">EIN / штат / лицензии</div>
-        <h2>Документы по EIN, регистрации в штате и лицензиям должны складываться в понятную картину.</h2>
-        <p>Запрос может включать статус EIN, контекст регистрации в штате, business license / лицензию бизнеса, DOR при необходимости, contractor license если применимо, а также письма, notices или другие документы, которые нужно понять перед следующим практическим шагом.</p>
-        <div class="quickbooks-rhythm-list" aria-label="Основа регистрации бизнеса">
-          <span>LLC</span>
-          <span>EIN</span>
-          <span>Лицензии</span>
-          <span>Учёт</span>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section quickbooks-reports-section fade-in" aria-labelledby="formation-records-title">
-    <div class="container service-detail-grid">
-      <article class="service-panel service-panel--wide">
-        <div class="eyebrow">Первые документы и учёт</div>
-        <h2 id="formation-records-title">Первые финансовые записи становятся основой первого налогового года бизнеса.</h2>
-        <p class="quickbooks-panel-copy">Новому бизнесу нужны не только регистрационные документы. Первые доходы и расходы, банковские операции, receipts, QuickBooks или другой учёт и структура документов помогают спокойнее готовиться к первому налоговому году и будущей отчётности.</p>
-      </article>
-      <article class="service-panel">
-        <div class="eyebrow">Основа учёта</div>
-        <h2>Что лучше организовать рано</h2>
-        <ul class="service-clean-list">
-          <li>Первые доходы и расходы</li>
-          <li>Контекст банковского счёта и транзакций</li>
-          <li>Структуру receipts и документов</li>
-          <li>Статус QuickBooks или другого учёта</li>
-        </ul>
-      </article>
-      <article class="service-panel">
-        <div class="eyebrow">Следующие обязанности</div>
-        <h2>С чем регистрация может связаться</h2>
-        <ul class="service-clean-list">
-          <li>Подготовка налоговой декларации</li>
-          <li>Payroll / L&amp;I, если есть сотрудники</li>
-          <li>Контекст W-2 / 1099</li>
-          <li>Sales Tax / DOR, если есть taxable sales</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section class="section section--soft quickbooks-work-section fade-in" aria-labelledby="formation-review-title">
-    <div class="container quickbooks-work-grid">
-      <article class="quickbooks-work-card">
-        <div class="eyebrow">Налоги / payroll / Sales Tax</div>
-        <h2>После регистрации появляются вопросы первого отчётного цикла.</h2>
-        <p>Следующие вопросы могут касаться первой налоговой декларации, payroll и L&amp;I при найме сотрудников, W-2 или 1099 при работе с сотрудниками или contractors, а также Sales Tax / DOR, если бизнес продаёт taxable goods или services. Financial Stream помогает упорядочить эти вопросы как контекст перед следующим шагом.</p>
-      </article>
-      <article class="quickbooks-work-card quickbooks-work-card--cleanup">
-        <div class="eyebrow">Уже оформленный бизнес / разбор документов</div>
-        <h2 id="formation-review-title">LLC уже есть, но документы не складываются в понятную картину?</h2>
-        <p>Если LLC или компания уже оформлена, запрос может начаться с того, что непонятно: EIN letters, регистрация в штате, business license, DOR, недостающие документы или записи, которые не совпадают. Если нужен более глубокий разбор, ситуация может перейти в финансовый разбор или разбор документов.</p>
-        <ul class="service-clean-list">
-          <li>Непонятные документы по EIN, штату или лицензиям</li>
-          <li>Недостающие или запутанные регистрационные записи</li>
-          <li>Документы уже оформленной LLC или компании</li>
-          <li>Вопросы до начала учёта или налоговой работы</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section class="section section--soft quickbooks-prepare-section fade-in" id="what-to-prepare" aria-labelledby="formation-prepare-title">
-    <div class="container service-detail-grid">
-      <article class="service-panel service-panel--wide">
-        <div class="eyebrow">Что подготовить</div>
-        <h2 id="formation-prepare-title">Что полезно подготовить перед запросом.</h2>
-        <ul class="service-check-grid">
-          <li>Желаемое название бизнеса, если уже есть</li>
-          <li>Штат, где бизнес будет работать</li>
-          <li>Вид деятельности / индустрия</li>
-          <li>Информация о владельцах или участниках LLC</li>
-          <li>Документы регистрации, если бизнес уже оформлен</li>
-          <li>Статус EIN, если известен</li>
-          <li>Документы по регистрации в штате, business license, DOR или contractor license, если есть</li>
-          <li>Есть ли уже доходы, расходы, сотрудники, contractors или Sales Tax activity</li>
-          <li>Используется ли QuickBooks или другой учёт</li>
-          <li>Вопросы по LLC, EIN, DOR, payroll, Sales Tax, учёту или налоговой подготовке</li>
-        </ul>
-      </article>
-      <article class="service-panel quickbooks-note-panel">
-        <div class="eyebrow">Чувствительные данные</div>
-        <h2>Начните с описания ситуации и типов документов.</h2>
-        <p>Не отправляйте полные SSN, копии паспортов, полные EIN letters, пароли, логины или чувствительные документы владельцев через незащищённые сообщения.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="section service-process-section fade-in" id="request-start">
-    <div class="container">
-      <div class="section-heading">
-        <div class="eyebrow">Как начинается запрос по регистрации бизнеса</div>
-        <h2>Как начинается запрос по регистрации бизнеса</h2>
-      </div>
-      <ol class="service-process-list">
-        <li><span>01</span><strong>Вы отправляете структурированный запрос с описанием ситуации</strong></li>
-        <li><span>02</span><strong>Financial Stream смотрит контекст LLC, EIN, штата, лицензий и первых документов</strong></li>
-        <li><span>03</span><strong>Недостающие документы или вопросы уточняются до продолжения работы</strong></li>
-        <li><span>04</span><strong>Определяется следующий шаг по регистрации, учёту, налогам или отчётности</strong></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section service-related-section fade-in">
-    <div class="container service-related-layout">
-      <div>
-        <div class="eyebrow">Связанные услуги</div>
-        <h2>Связанные услуги</h2>
-      </div>
-      <div class="service-related-grid">
-        <a class="service-related-card" href="/ru/services/quickbooks-bookkeeping.html">
-            <span>Основа учёта</span>
-            <strong>Бухгалтерия в QuickBooks</strong>
-            <small>Открыть услугу <span aria-hidden="true">→</span></small>
-          </a>
-<a class="service-related-card" href="/ru/services/tax-returns.html">
-            <span>Первый налоговый год</span>
-            <strong>Налоговая подготовка</strong>
-            <small>Открыть услугу <span aria-hidden="true">→</span></small>
-          </a>
-<a class="service-related-card" href="/ru/services/sales-tax-dor-reporting.html">
-            <span>Отчётность штата</span>
-            <strong>Sales Tax / DOR отчётность</strong>
-            <small>Открыть услугу <span aria-hidden="true">→</span></small>
-          </a>
-<a class="service-related-card" href="/ru/services/payroll-li-quarterly.html">
-            <span>Если есть сотрудники</span>
-            <strong>Payroll / L&amp;I отчётность</strong>
-            <small>Открыть услугу <span aria-hidden="true">→</span></small>
-          </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft service-related-section quickbooks-materials-section fade-in" aria-labelledby="formation-materials-title">
-    <div class="container service-related-layout">
-      <div>
-        <div class="eyebrow">Материалы по теме</div>
-        <h2 id="formation-materials-title">Материалы по теме</h2>
-      </div>
-      <div class="service-related-grid">
-        <a class="service-related-card" href="/ru/start-here/">
-          <span>С чего начать</span>
-          <strong>С чего начать работу с Financial Stream</strong>
-          <small>Открыть материал <span aria-hidden="true">→</span></small>
-        </a>
-        <a class="service-related-card" href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html">
-          <span>Контекст учёта</span>
-          <strong>Бухгалтерия малого бизнеса в США</strong>
-          <small>Открыть статью <span aria-hidden="true">→</span></small>
-        </a>
-        <a class="service-related-card" href="/ru/blog/quickbooks-uchet-ssha-ezhemesyachnyy-cheklist.html">
-          <span>QuickBooks записи</span>
-          <strong>QuickBooks в США: ежемесячный чек-лист учёта</strong>
-          <small>Открыть статью <span aria-hidden="true">→</span></small>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft service-faq-section fade-in" aria-labelledby="service-faq-title">
-    <div class="container service-faq-layout">
-      <div>
-        <div class="eyebrow">FAQ</div>
-        <h2 id="service-faq-title">Вопросы по регистрации бизнеса</h2>
-      </div>
-      <div class="faq-list" data-faq>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-company-formation-ru-1">
-            <span>Какая информация обычно нужна перед запросом по регистрации бизнеса?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-company-formation-ru-1" hidden>
-            <p>Полезно указать желаемое название бизнеса, штат работы, вид деятельности, данные владельцев или участников LLC, уже имеющиеся регистрационные документы, статус EIN, лицензии если есть, а также вопросы по учёту, налогам, payroll или Sales Tax / DOR.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-company-formation-ru-2">
-            <span>Можно начать, если LLC уже оформлена, но документы или учёт неясны?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-company-formation-ru-2" hidden>
-            <p>Да. Можно начать с имеющихся документов: EIN letters, регистрация в штате, лицензии, DOR документы, статус учёта и вопросы о том, что выглядит неполным или запутанным.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-company-formation-ru-3">
-            <span>Как регистрация бизнеса связана с учётом и налогами?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-company-formation-ru-3" hidden>
-            <p>Первые регистрационные документы часто связаны с доходами и расходами, банковскими операциями, QuickBooks или другим учётом, payroll или contractors, Sales Tax / DOR и подготовкой первого налогового года.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-company-formation-ru-4">
-            <span>Нужен ли QuickBooks или учёт с самого начала?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-company-formation-ru-4" hidden>
-            <p>Не всегда, но ранняя структура учёта помогает держать первые доходы, расходы, receipts и банковские операции в более понятном виде, когда бизнес начинает работать.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-company-formation-ru-5">
-            <span>Нужно ли отправлять SSN, паспорт или документы владельцев в первом сообщении?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-company-formation-ru-5" hidden>
-            <p>Нет. Начните с описания ситуации и типов документов. Не отправляйте полные SSN, копии паспортов, полные EIN letters, пароли, логины или чувствительные документы владельцев через незащищённые сообщения.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section service-final-cta-section fade-in">
-    <div class="container service-final-cta service-final-cta--navy quickbooks-final-cta">
-      <div>
-        <div class="eyebrow">Структурированный запрос</div>
-        <h2>Начните с контекста регистрации бизнеса.</h2>
-        <p>Опишите, на каком этапе вы сейчас, какие документы уже есть и что непонятно по LLC, EIN, регистрации в штате, лицензиям, учёту или следующим налоговым и отчётным шагам.</p>
-      </div>
-      <div class="service-final-actions">
-        <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a>
-      </div>
-    </div>
-  </section>
-</main>
+<main id="fs-main-content" class="fsa fsa-formation" tabindex="-1"><section class="fsa-hero"><div class="fsa-wrap fsa-hero-in"><div><span class="fsa-k">Начало бизнеса</span><h1>Регистрация бизнеса в США</h1><p>Открываете бизнес или уже зарегистрировали LLC? Поможем разобраться с регистрацией, EIN, лицензиями и первыми бухгалтерскими документами.</p><div class="fsa-actions"><a class="fsa-action" href="/ru/contact/#structured-request">Обсудить регистрацию</a><a class="fsa-inline" href="#what-to-prepare">Что подготовить</a></div></div><picture class="service-hero-picture service-hero-picture--registration">
+            <source srcset="/assets/hero/services/registration-business/01-registration-business-ru-web.webp" type="image/webp">
+            <img class="service-hero-image service-hero-image--registration" src="/assets/hero/services/registration-business/01-registration-business-ru-web.webp" width="2048" height="1700" alt="Визуал регистрации бизнеса с LLC, EIN, лицензиями и первыми шагами" decoding="async" fetchpriority="high">
+          </source></picture></div></section><section class="fsa-band fsa-film"><div class="fsa-wrap"><div class="fsa-two"><div class="fsa-intro"><span class="fsa-k">С чего начать</span><h2 id="formation-situation-title">До первой операции</h2><p>Мы проверяем регистрацию, EIN и лицензии в контексте вашего бизнеса: становится понятно, что уже есть и что нужно уточнить. Посмотрите два примера.</p><figure class="r4-register-map r4-scroll-scene" aria-label="Досье компании"><figcaption><small>Пример процесса</small><strong>Досье компании</strong></figcaption><ol><li class="r4-register-step" style="--i:0"><span class="r4-register-no">01</span><div class="r4-register-icon" aria-hidden="true"><span>LLC</span></div><div class="r4-register-text"><strong>Регистрация</strong><small>Уточняем статус регистрации</small></div></li><li class="r4-register-step" style="--i:1"><span class="r4-register-no">02</span><div class="r4-register-icon" aria-hidden="true"><span>EIN</span></div><div class="r4-register-text"><strong>Налоговый номер</strong><small>Проверяем, получен ли EIN</small></div></li><li class="r4-register-step" style="--i:2"><span class="r4-register-no">03</span><div class="r4-register-icon" aria-hidden="true"><span>LIC</span></div><div class="r4-register-text"><strong>Лицензии</strong><small>Учитываем вид деятельности и штат</small></div></li></ol><p class="r4-register-caption">Разные документы. Одна понятная исходная точка.</p></figure></div><figure class="fsa-sample r4-formation-register r4-scroll-scene"><fieldset class="fsa-switch"><legend>Показать пример досье</legend><label><input type="radio" class="fsa-opt-0" name="formation-file" value="0" checked >Ещё не зарегистрирован</label><label><input type="radio" class="fsa-opt-1" name="formation-file" value="1" >Уже есть компания</label></fieldset><div class="fsa-stage"><div class="fsa-plate" data-i="0"><div class="fsa-dossier"><i aria-hidden="true" class="fsa-paper"></i><i aria-hidden="true" class="fsa-rivet"></i><div class="r4-register-leaves" aria-hidden="true"><i>LLC</i><i>EIN</i><i>LIC</i></div><span class="fsa-doc-id">Пример досье · До регистрации</span><div class="fsa-dochead">Открытие компании</div><div class="fsa-file-tabs"><div class="fsa-tab-hint">Откройте вкладку, чтобы проверить документ</div><details class="fsa-tabbed-record" name="fsa-file-0" open><summary><span class="fsa-index-tab">Компания</span><b>Ещё не зарегистрирована</b><span class="fsa-foldmark" aria-hidden="true"></span></summary><p>Уточните название, состав владельцев и штат, в котором будет работать бизнес.</p></details><details class="fsa-tabbed-record" name="fsa-file-0"><summary><span class="fsa-index-tab">EIN</span><b>Ещё не запрашивали</b><span class="fsa-foldmark" aria-hidden="true"></span></summary><p>Проверьте, нет ли уже присвоенного EIN, прежде чем запрашивать новый номер.</p></details><details class="fsa-tabbed-record" name="fsa-file-0"><summary><span class="fsa-index-tab">Лицензии</span><b>Нужно уточнить</b><span class="fsa-foldmark" aria-hidden="true"></span></summary><p>Опишите деятельность и место работы: от этого зависит, какие лицензии могут потребоваться.</p></details></div><div class="fsa-note"><b>Следующий шаг</b>Опишите деятельность, укажите владельцев и штат, где планируете работать.</div></div></div><div class="fsa-plate" data-i="1"><div class="fsa-dossier"><i aria-hidden="true" class="fsa-paper"></i><i aria-hidden="true" class="fsa-rivet"></i><div class="r4-register-leaves" aria-hidden="true"><i>LLC</i><i>EIN</i><i>LIC</i></div><span class="fsa-doc-id">Пример досье · После регистрации</span><div class="fsa-dochead">Проверка документов</div><div class="fsa-file-tabs"><div class="fsa-tab-hint">Откройте вкладку, чтобы проверить документ</div><details class="fsa-tabbed-record" name="fsa-file-1" open><summary><span class="fsa-index-tab">Компания</span><b>Регистрация есть</b><span class="fsa-foldmark" aria-hidden="true"></span></summary><p>Сверьте название и штат в регистрационном документе с данными банковского счёта.</p></details><details class="fsa-tabbed-record" name="fsa-file-1"><summary><span class="fsa-index-tab">EIN</span><b>Письмо есть</b><span class="fsa-foldmark" aria-hidden="true"></span></summary><p>Сохраните подтверждение вместе с документами компании. Сам номер не отправляйте в первом сообщении.</p></details><details class="fsa-tabbed-record" name="fsa-file-1"><summary><span class="fsa-index-tab">Лицензии</span><b>Не подтверждены</b><span class="fsa-foldmark" aria-hidden="true"></span></summary><p>Соберите письма ведомств и уточните уже оформленные регистрации, прежде чем подавать новое заявление.</p></details></div><div class="fsa-note"><b>Следующий шаг</b>Уточните, какую лицензию или регистрацию нужно проверить, прежде чем подавать заявление повторно.</div></div></div></div><figcaption class="fsa-caption">Демонстрационные примеры. Мы не собираем здесь ваши данные.</figcaption></figure></div></div></section><section class="fsa-band r4-formation-proof r4-scroll-scene"><div class="fsa-wrap"><div class="fsa-ed"><div class="fsa-intro"><span class="fsa-k">Документы компании</span><h2 id="formation-entity-title">Что подтверждает каждый документ?</h2><p>Мы определяем, что подтверждает каждый документ и какие вопросы остались открытыми. Регистрация и налоговый номер не заменяют друг друга. Юридические вопросы и выбор формы компании могут потребовать консультации профильного специалиста.</p></div><figure class="r4-identity-board r4-scroll-scene" aria-label="Три документа. Одна компания.. Сопоставить имеющиеся документы. Выявить расхождения. Не подача и не одобрение."><figcaption><span>Что мы сопоставляем</span><b>Три документа. Одна компания.</b></figcaption><div class="r4-id-surface"><div class="r4-id-document r4-id-seal" style="--i:0"><small>ШТАТ</small><div class="r4-id-glyph" aria-hidden="true"><i></i><i></i><i></i></div><strong>Регистрация</strong><span>Название / штат</span></div><div class="r4-id-document r4-id-eid" style="--i:1"><small>IRS</small><div class="r4-id-glyph" aria-hidden="true"><i></i><i></i><i></i></div><strong>Подтверждение EIN</strong><span>Получен ли EIN</span></div><div class="r4-id-document r4-id-permit" style="--i:2"><small>ДЕЯТЕЛЬНОСТЬ</small><div class="r4-id-glyph" aria-hidden="true"><i></i><i></i><i></i></div><strong>Лицензии / DOR</strong><span>Вид деятельности / место</span></div><span class="r4-id-optic" aria-hidden="true"></span></div><div class="r4-id-bottom"><span class="r4-id-mark" aria-hidden="true"></span><span>Сопоставить имеющиеся документы. Выявить расхождения. Не подача и не одобрение.</span></div></figure><div class="fsa-entries"><div class="fsa-entry"><span class="fsa-index">КОМПАНИЯ</span><h3>Регистрация в штате</h3><p>Мы сопоставляем название компании и штат в доступных регистрационных сведениях и отмечаем расхождения.</p></div><div class="fsa-entry"><span class="fsa-index">EIN</span><h3>Подтверждение EIN</h3><p>Сообщите, есть ли у вас письмо от IRS. Не отправляйте сам номер или полную копию письма в первом сообщении.</p></div><div class="fsa-entry"><span class="fsa-index">ДЕЯТЕЛЬНОСТЬ</span><h3>Лицензии и учётные записи штата</h3><p>Мы уточняем, какие лицензии и записи ведомств уже оформлены. Требования штата, DOR и лицензирования подрядчиков зависят от деятельности и места работы.</p></div></div></div></div></section><section class="fsa-band fsa-routes"><div class="fsa-wrap"><div class="fsa-ed"><div><span class="fsa-k">От регистрации к работе</span><h2 id="formation-records-title">Как переход от регистрации связан с ежедневной работой</h2><figure class="fsm5-plate fsm5-plate--company-formation"><div class="fsm5-photo"><img class="fsm5-scene" alt="" aria-hidden="true" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/company-formation.webp"><span class="fsm5-light" aria-hidden="true"></span></div><figcaption><b>Первые операции</b><span>Платёж, найм или облагаемая продажа требуют разных записей.</span></figcaption></figure></div><div><details><summary>Поступила первая оплата</summary><p>Поможем связать счета, подтверждения оплаты и банковские операции — это создаст основу для <a href="/ru/services/quickbooks-bookkeeping.html">бухгалтерского учёта</a>.</p></details><details><summary>Вы нанимаете сотрудника</summary><p>При найме сотрудника появляется другой набор документов. Обсудим, как регистрация связана с <a href="/ru/services/payroll-li-quarterly.html">отчётности по зарплате и L&I</a>.</p></details><details><summary>Вы начинаете продажи, облагаемые налогом</summary><p>Уточним, какие вопросы отчётности штата связаны с вашей деятельностью. Сведения о продажах и уведомления штата станут основой для <a href="/ru/services/sales-tax-dor-reporting.html">проверки Sales Tax и отчётности DOR</a>.</p></details><details id="formation-review-title"><summary>Компания уже есть, но документа не хватает</summary><p>Для начала назовите ведомство и вид недостающего документа. Разберём, что именно нужно уточнить до следующего обращения или начала учёта.</p></details></div></div></div></section><section class="fsa-band fsa-dark" id="what-to-prepare"><div class="fsa-wrap fsa-ed"><div><span class="fsa-k">Первый разговор</span><h2 id="formation-prepare-title">Что у вас уже есть?</h2><p>Чтобы начать, достаточно краткого описания. В первом сообщении достаточно названия вида документа и его статуса. Не отправляйте паспорт, SSN, номер или письмо EIN, банковские реквизиты, документы и пароли.</p></div><div class="fsa-entries"><div class="fsa-entry"><h3>О компании</h3><p>Название, если выбрано, штат работы, владельцы, вид деятельности, а также были ли уже доходы или расходы.</p></div><div class="fsa-entry"><h3>О документах</h3><p>Статус регистрации и EIN, имеющиеся лицензии и уведомления. Открыт ли счёт и ведётся ли учёт?</p></div><div class="fsa-entry" id="request-start"><h3>О вашем вопросе</h3><p>Мы посмотрим, с какого этапа вы начинаете, уточним недостающую информацию и согласуем следующий шаг.</p></div></div></div></section><section class="fsa-band fsa-read"><div class="fsa-wrap"><div class="fsa-ed"><div><span class="fsa-k">Материалы по теме</span><h2 id="formation-materials-title">Что прочитать дальше</h2></div><div><a href="/ru/start-here/"><small>ПЕРВОЕ ОБРАЩЕНИЕ</small>Что указать в первом обращении в Financial Stream</a><a href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html"><small>ПЕРВЫЕ ЗАПИСИ</small>Бухгалтерия малого бизнеса в США</a><a href="/ru/services/tax-returns.html"><small>ПЕРВЫЙ НАЛОГОВЫЙ ГОД</small>Подготовка документов за первый налоговый год</a></div></div></div></section><section class="fsa-band fsa-faq"><div class="fsa-wrap"><div class="fsa-ed"><div><span class="fsa-k">Вопросы</span><h2 id="service-faq-title">Вопросы о регистрации</h2></div><div><details id="faq-company-formation-ru-1"><summary>Какая информация обычно нужна перед запросом по регистрации бизнеса?</summary><p>Полезно указать желаемое название бизнеса, штат работы, вид деятельности, данные владельцев или участников LLC, уже имеющиеся регистрационные документы, статус EIN, лицензии если есть, а также вопросы по учёту, налогам, payroll или Sales Tax / DOR.</p></details><details id="faq-company-formation-ru-2"><summary>Можно начать, если LLC уже оформлена, но документы или учёт неясны?</summary><p>Да. Можно начать с имеющихся документов: EIN letters, регистрация в штате, лицензии, DOR документы, статус учёта и вопросы о том, что выглядит неполным или запутанным.</p></details><details id="faq-company-formation-ru-3"><summary>Как регистрация бизнеса связана с учётом и налогами?</summary><p>Первые регистрационные документы часто связаны с доходами и расходами, банковскими операциями, QuickBooks или другим учётом, payroll или contractors, Sales Tax / DOR и подготовкой первого налогового года.</p></details><details id="faq-company-formation-ru-4"><summary>Нужен ли QuickBooks или учёт с самого начала?</summary><p>Не всегда, но ранняя структура учёта помогает держать первые доходы, расходы, receipts и банковские операции в более понятном виде, когда бизнес начинает работать.</p></details><details id="faq-company-formation-ru-5"><summary>Нужно ли отправлять SSN, паспорт или документы владельцев в первом сообщении?</summary><p>Нет. Начните с описания ситуации и типов документов. Не отправляйте полные SSN, копии паспортов, полные EIN letters, пароли, логины или чувствительные документы владельцев через незащищённые сообщения.</p></details></div></div></div></section><section class="fsa-end"><div class="fsa-wrap"><span class="fsa-k">Financial Stream LLC</span><h2>На каком этапе ваш бизнес?</h2><p>Расскажите, что уже оформлено и какой вопрос хотите решить.</p><div class="fsa-actions"><a class="fsa-action" href="/ru/contact/#structured-request">Обсудить регистрацию</a></div></div></section></main>
 
 <footer class="footer footer--premium fs-shared-footer" id="footer">
   <div class="container footer-shell">
@@ -379,7 +92,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Бухгалтерское и налоговое сопровождение малого бизнеса в США.</p></div>
       <nav aria-label="Услуги в футере"><h3 class="footer-title">Услуги</h3><ul class="footer-links"><li><a href="/ru/services/company-formation.html">Регистрация бизнеса</a></li><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж / Sales Tax и DOR</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul></nav>
-      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li></ul></nav>
+      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li><li><a href="/ru/start-here/">С чего начать?</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#structured-request">Оставить запрос</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. Все права защищены.</p><nav class="footer-legal" aria-label="Юридические ссылки"><a href="/ru/privacy-policy.html">Политика конфиденциальности</a><a href="/ru/terms-and-conditions.html">Условия использования</a><a href="/ru/sms-consent.html">Согласие на SMS</a><a href="/services/company-formation.html" hreflang="en" lang="en">EN</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/ru/" target="_blank" rel="noopener nofollow" aria-label="Сайт разработан ProAI Expert"><span class="fs-studio-label">Сайт разработан</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

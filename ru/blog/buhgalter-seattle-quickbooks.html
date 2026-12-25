@@ -80,8 +80,20 @@
 </script>
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/fs-night-editorial.css">
+<script defer src="/assets/fs-night-editorial.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-edition-shell.css">
+<link rel="stylesheet" href="/assets/fs-r4-editorial.css">
+<script defer src="/assets/fs-r4-editorial.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+
+<link rel="stylesheet" href="/assets/fs-r4-cover-integration.css">
+<link rel="stylesheet" href="/assets/css/r5-editorial.css">
+<script defer src="/assets/js/r5-editorial.js"></script>
 </head>
 <body class="proto-body proto-page article-page">
+<a class="fs-ed-skip" href="#fs-main-content">К основному содержанию</a>
 <div class="proto-bg" aria-hidden="true"></div>
 <header class="site-header" data-fs-shared-header>
   <div class="container site-header__inner">
@@ -89,9 +101,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Основная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/" aria-current="location">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -102,9 +115,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav-ru">
     <nav class="site-nav" aria-label="Мобильная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/" aria-current="location">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -113,25 +127,27 @@
     </div>
   </div>
 </header>
-<main>
+<main id="fs-main-content" class="fsx-journal" data-edition="ledger" tabindex="-1">
+<div class="fs-r4-progress" aria-hidden="true"><i></i></div>
 <section class="article-shell">
 <div class="container">
-<nav class="article-breadcrumbs fade-in" aria-label="Breadcrumbs"><a href="../../ru/">Главная</a><a href="/ru/blog/">Материалы</a><span>Бухгалтерия в Seattle и QuickBooks: что важно организовать бизнесу</span></nav>
+<nav class="article-breadcrumbs fade-in" aria-label="Breadcrumbs"><a href="../../ru/">Главная</a><a href="/ru/blog/">Материалы</a><span>Бухгалтерия в Сиэтле и QuickBooks: что важно организовать бизнесу</span></nav>
 <div class="article-hero">
-<div class="article-hero__copy fade-in"><div class="eyebrow">Гайд</div><h1>Бухгалтерия в Seattle и QuickBooks: что важно организовать бизнесу</h1><p class="lead">QuickBooks для бизнеса в Seattle полезен тогда, когда доходы, расходы, чеки, payroll, налог с продаж / Sales Tax и подготовка к налогам связаны в понятный учет.</p><div class="article-meta-row"><span>QuickBooks</span><span>Гайд</span><span>11 мин</span><span>Февраль 2026</span></div></div>
-<aside class="article-visual-card article-visual-card--image fade-in" aria-label="Бухгалтерия в Seattle и QuickBooks: что важно организовать бизнесу visual"><img src="/assets/img/blog/hero-seattle-quickbooks-bookkeeping.webp" alt="Бухгалтерия QuickBooks в Seattle, наведение порядка в учете и ежемесячная поддержка для малого бизнеса" width="1200" height="1200" loading="eager" decoding="async"></aside>
+<div class="article-hero__copy fade-in"><div class="eyebrow">FINANCIAL STREAM  /  БУХГАЛТЕРСКИЙ УЧЁТ</div><h1>Бухгалтерия в Сиэтле и QuickBooks: что важно организовать бизнесу</h1><p class="lead">Сумма, которую платёжная система перечислила в банк, не всегда равна сумме продаж. Разбираем, как связать в QuickBooks поступления, расходы и подтверждающие документы.</p><div class="fsx-byline"><span class="fsx-author-sign" aria-hidden="true">FS</span><span><small>Автор материала</small><strong>Financial Stream LLC</strong></span><span class="fsx-byline-rule" aria-hidden="true"></span><span>11 мин</span><span>Февраль 2026</span></div></div>
+<aside class="article-visual-card article-visual-card--image fade-in" aria-label="Бухгалтерия в Seattle и QuickBooks: что важно организовать бизнесу visual"><img src="/assets/fs-r4-covers/seattle-quickbooks-bookkeeping.webp" alt="Три источника записей сходятся в финансовый отчет; на заднем плане миниатюрная башня Space Needle." width="1200" height="675" loading="eager" decoding="async" class="fs-r4-landscape-cover"><span class="fsx-folio" aria-hidden="true">FS <i></i> Бухгалтерский учёт</span></aside>
 </div>
 <div class="article-layout">
 <article class="article-content fade-in">
-<section class="article-note-box" aria-labelledby="takeaways-seattle-quickbooks-ru"><h2 id="takeaways-seattle-quickbooks-ru">В этом материале</h2><ul><li>Почему бизнес в Seattle использует QuickBooks для бухгалтерии</li><li>Какие документы стоит подготовить перед cleanup / наведением порядка в учете или ежемесячным сопровождением</li><li>Как QuickBooks помогает держать учет готовым к налоговой подготовке</li><li>Как оставить структурированный запрос по бухгалтерии в QuickBooks</li></ul></section>
+<nav class="fsx-index" aria-label="Оглавление статьи" id="takeaways-seattle-quickbooks-ru"><div class="fsx-index-head"><span class="fsx-kicker">ПУТЕВОДИТЕЛЬ</span><span class="fsx-index-rule" aria-hidden="true"></span><span class="fsx-index-count" aria-hidden="true">01 — 05</span></div><p class="fsx-index-title">Ключевые разделы</p><ol><li><a href="#chapter-02"><span aria-hidden="true" class="fsx-ord">01</span><span>Проверка учёта</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li><li><a href="#chapter-03"><span aria-hidden="true" class="fsx-ord">02</span><span>Порядок в записях</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li><li><a href="#chapter-04"><span aria-hidden="true" class="fsx-ord">03</span><span>Как найти ошибки</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li><li><a href="#chapter-05"><span aria-hidden="true" class="fsx-ord">04</span><span>Исправление учёта</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li><li><a href="#chapter-06"><span aria-hidden="true" class="fsx-ord">05</span><span>Поддержка по месяцам</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li></ol><a href="#fsx-prep-list" class="fsx-prep-jump">Что подготовить<span aria-hidden="true">↓</span></a></nav>
 
-<p>QuickBooks часто кажется простым решением для бухгалтерии малого бизнеса: подключили банковские подключения / bank feeds, загрузились операции, появились отчёты &mdash; и кажется, что учет уже в порядке. Но QuickBooks не равен готовой бухгалтерии.</p>
-<p>Для бизнеса в Seattle QuickBooks может быть полезным центром учета: доходы, расходы, банковские поступления, платежи подрядчикам, чеки, зарплатные данные / payroll records, документы по налогу с продаж / Sales Tax и материалы для налоговой подготовки. Но если файл не проверяется регулярно, в нем быстро накапливаются ошибки.</p>
-<p>Например, операции могут оставаться без категорий, банковские счета могут быть не сверены, поступления из Stripe, Square, Shopify или PayPal могут быть записаны без валовых продаж и комиссий, платежи подрядчикам могут попасть в разные категории, а данные по Sales Tax или payroll могут храниться отдельно от QuickBooks.</p>
-<p>Проблемы обычно становятся видны позже: перед налоговой декларацией, во время cleanup / наведения порядка в учете, при попытке понять отчёты или когда нужно восстановить документы за прошлые месяцы.</p>
-<p>Эта статья объясняет, почему бизнес в Seattle использует QuickBooks, почему QuickBooks не заменяет проверку, какие документы и учетные данные важно организовать, когда нужен cleanup или восстановление учета за прошлые периоды, как ежемесячное сопровождение помогает держать учет в порядке и как Financial Stream LLC может помочь.</p>
-<p>Информация общая. Бухгалтерский учет, QuickBooks, налог с продаж / Sales Tax, payroll, Department of Revenue и подготовка налоговой декларации зависят от структуры бизнеса, документов, деятельности, работников и действующих правил. Актуальные требования нужно проверять через официальные источники IRS, Department of Revenue, L&I или профильного специалиста.</p>
-<h2>Почему бизнес в Seattle использует QuickBooks</h2>
+
+
+
+<p>Подключить банк к QuickBooks полезно, но одной загрузки операций недостаточно. Если магазин получил перевод от Stripe, Square, Shopify или PayPal, банковская выписка показывает итог. Для учёта могут понадобиться исходные продажи, возвраты и комиссии.</p>
+<p>Та же логика применима к платежам подрядчикам, чекам, выплатам сотрудникам и налогу с продаж. Когда эти документы хранятся отдельно, расхождение часто обнаруживают только перед подачей отчёта.</p>
+<p>Начните с конкретного месяца: найдите выписки, сопоставьте их с отчётами и отметьте операции, для которых пока нет объяснения.</p>
+<p>Материал даёт общие ориентиры, а не индивидуальную рекомендацию. Перечень документов и порядок действий зависят от структуры бизнеса, источников дохода, работников, штата и действующих правил. Требования к конкретной ситуации уточняйте по официальным источникам или у профильного специалиста.</p>
+<h2 id="chapter-01" data-fsx-chapter="01" tabindex="-1">Почему бизнес в Сиэтле использует QuickBooks</h2>
 <p>Многие владельцы малого бизнеса используют QuickBooks, потому что хотят видеть доходы, расходы, отчеты и подготовленные данные в одном месте.</p>
 <p>QuickBooks может быть полезен, если бизнесу нужны:</p>
 <ul>
@@ -140,28 +156,30 @@
 <li>сверка банковских и карточных счетов;</li>
 <li>документы по платежам подрядчикам;</li>
 <li>документы по payroll, если применимо;</li>
-<li>документы по налогу с продаж / Sales Tax, если применимо;</li>
-<li>cleanup / наведение порядка в учете или восстановление прошлых периодов;</li>
+<li>документы по налогу с продаж (Sales Tax), если применимо;</li>
+<li>исправление записей в учёте или восстановление прошлых периодов;</li>
 <li>подготовка к налоговой декларации;</li>
 <li>более понятные финансовые отчёты.</li>
 </ul>
-<p>Но ценность QuickBooks не в том, что он &ldquo;сам всё сделал&rdquo;. Ценность появляется тогда, когда данные внутри QuickBooks можно читать, проверять и использовать.</p>
+<p>Но ценность QuickBooks не в том, что он “сам всё сделал”. Ценность появляется тогда, когда данные внутри QuickBooks можно читать, проверять и использовать.</p>
 <p>Если владелец бизнеса видит отчёты, но не понимает, откуда взялись цифры, QuickBooks не выполняет свою функцию полностью.</p>
-<h2>QuickBooks помогает, но не заменяет проверку</h2>
+<h2 id="chapter-02" data-fsx-chapter="02" tabindex="-1">QuickBooks помогает, но не заменяет проверку</h2>
 <p>QuickBooks может импортировать операции, предлагать категории и создавать отчёты. Но система не знает контекст бизнеса так, как его понимает владелец, бухгалтер или специалист по налоговой подготовке.</p>
-<p>Например, QuickBooks может увидеть платеж и предложить категорию. Но это может быть расход бизнеса, вывод средств владельцем, платёж по займу, перевод между счетами, платёж подрядчику, payroll-расход или операция, связанная с Sales Tax.</p>
-<p>Подсказки банковских подключений / bank feeds тоже могут ошибаться. Если автоматическое правило однажды настроено неправильно, ошибка может повторяться каждый месяц.</p>
-<p>Еще одна проблема &mdash; отчёты без сверки. Profit and Loss может выглядеть готовым, но банковские счета могут не совпадать с выписками. В таком случае на такие отчёты нельзя опираться без сверки.</p>
-<p>Поэтому бухгалтерия в QuickBooks &mdash; это не просто загрузка операций. Это проверка, категоризация, сверка, подтверждающие документы и регулярный разбор файла.</p>
-<h2>Что важно организовать в QuickBooks</h2>
-<p>Точный список документов зависит от модели бизнеса, каналов продаж, payroll, отчетности штата и задач налоговой подготовки. Но большинству малых бизнесов в Seattle важно держать в порядке несколько основных категорий.</p>
+<p>Например, QuickBooks может увидеть платеж и предложить категорию. Но это может быть расход бизнеса, вывод средств владельцем, платёж по займу, перевод между счетами, платёж подрядчику, расход на зарплату или операция, связанная с Sales Tax.</p>
+<p>Подсказки банковских подключений тоже могут ошибаться. Если автоматическое правило однажды настроено неправильно, ошибка может повторяться каждый месяц.</p>
+<p>Еще одна проблема — отчёты без сверки. Profit and Loss может выглядеть готовым, но банковские счета могут не совпадать с выписками. В таком случае на такие отчёты нельзя опираться без сверки.</p>
+<p>Поэтому бухгалтерия в QuickBooks — это не просто загрузка операций. Это проверка, категоризация, сверка, подтверждающие документы и регулярный разбор файла.</p>
+<h2 id="chapter-03" data-fsx-chapter="03" tabindex="-1">Что важно организовать в QuickBooks</h2>
+<p>Точный перечень документов зависит от деятельности бизнеса, каналов продаж, зарплатных выплат, отчётности штата и задач налоговой подготовки. Но большинству малых предприятий в Сиэтле полезно поддерживать в порядке несколько основных групп записей.</p>
+<figure class="r5-illustration r5-flow" data-r5-appear><figcaption><span class="r5-edition">Заметки к статье <i aria-hidden="true"></i> <b>09</b></span><strong>Как проследить продажу по документам</strong></figcaption><div class="r5-drawing"><svg class="r5-plate" viewBox="0 0 450 104" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="r5-sheet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff"/><stop offset=".65" stop-color="#f5fafb"/><stop offset="1" stop-color="#d3e1e5"/></linearGradient><linearGradient id="r5-metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#deeff0"/><stop offset=".52" stop-color="#c4dadf"/><stop offset="1" stop-color="#99b6c0"/></linearGradient><radialGradient id="r5-shade"><stop stop-color="#547483" stop-opacity=".24"/><stop offset="1" stop-color="#547483" stop-opacity="0"/></radialGradient></defs><path d="M18 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M26 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M34 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M42 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M50 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M58 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M66 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M74 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M82 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M90 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M98 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M106 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M114 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M122 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M130 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M138 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M146 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M154 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M162 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M170 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M178 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M186 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M194 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M202 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M210 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M218 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M226 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M234 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M242 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M250 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M258 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M266 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M274 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M282 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M290 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M298 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M306 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M314 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M322 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M330 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M338 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M346 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M354 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M362 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M370 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M378 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M386 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M394 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M402 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M410 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M418 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M426 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M434 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M110 58h39m-6-4 6 4-6 4M272 58h39m-6-4 6 4-6 4" fill="none" stroke="#71939b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(13,13)"><ellipse cx="51" cy="72" rx="48" ry="9" fill="url(#r5-shade)"/><g class="r5-object r5-o0"><path d="M11 32h73v36H11Z" fill="url(#r5-sheet)" stroke="#74949d" stroke-width="1.4" stroke-linejoin="round"/><path d="M7 31l8-17h64l9 17q-4 9-10 1-5 8-11 0-5 7-11 0-5 8-11 0-6 8-11 0-5 8-11 0-6 8-12 0Z" fill="#c9dfe0" stroke="#74949d" stroke-width="1.4" stroke-linejoin="round"/><path d="M23 21h48" fill="none" stroke="#40898b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="19" y="41" width="32" height="16" rx="2" fill="#e9f0ef" stroke="#75939c" stroke-width="1.3"/><rect x="60" y="40" width="14" height="28" rx="1" fill="#c0d6db" stroke="#75939c" stroke-width="1.3"/></g></g><g transform="translate(175,13)"><ellipse cx="51" cy="72" rx="48" ry="9" fill="url(#r5-shade)"/><g class="r5-object r5-o1"><path d="M23 5h49v63l-4-3-5 3-5-3-5 3-5-3-5 3-5-3-6 3-4-3-5 3z" fill="url(#r5-sheet)" stroke="#74949d" stroke-width="1.4" stroke-linejoin="round"/><path d="M31 15h30M31 26h32M31 37h32" fill="none" stroke="#8aa5ae" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M29 47h36" fill="none" stroke="#315767" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M44 53h18" fill="none" stroke="#40898b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M9 33h8M79 50h9" fill="none" stroke="#b28a53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(337,13)"><ellipse cx="51" cy="72" rx="48" ry="9" fill="url(#r5-shade)"/><g class="r5-object r5-o2"><rect x="8" y="10" width="78" height="62" rx="3" fill="url(#r5-sheet)" stroke="#75939c" stroke-width="1.3"/><rect x="9" y="11" width="76" height="13" rx="2" fill="#d7e8ea" stroke="none" stroke-width="1.3"/><path d="M26 10v62M61 24v46" fill="none" stroke="#8aa5ae" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 33h68" fill="none" stroke="#8aa5ae" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 40h68" fill="none" stroke="#8aa5ae" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 47h43.52" fill="none" stroke="#8aa5ae" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 54h68" fill="none" stroke="#8aa5ae" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 61h68" fill="none" stroke="#8aa5ae" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M31 18h19" fill="none" stroke="#315767" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M68 37h8M68 51h8" fill="none" stroke="#40898b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g></g><g><circle cx="19" cy="87" r="8" fill="#3d717a" stroke="#fff" stroke-width="1.5"/><text x="19" y="90.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8.8" fill="#fff">A</text></g><g><circle cx="181" cy="87" r="8" fill="#3d717a" stroke="#fff" stroke-width="1.5"/><text x="181" y="90.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8.8" fill="#fff">B</text></g><g><circle cx="343" cy="87" r="8" fill="#3d717a" stroke="#fff" stroke-width="1.5"/><text x="343" y="90.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8.8" fill="#fff">C</text></g></svg></div><ul class="r5-legend" role="list"><li><span aria-hidden="true">A</span>Отчёт платформы</li><li><span aria-hidden="true">B</span>Поступление и комиссии</li><li><span aria-hidden="true">C</span>Запись в QuickBooks</li></ul></figure>
+
 <h3>Доходы и поступления</h3>
 <p>Документы по доходам должны показывать, откуда пришли деньги и как они попали на банковский счет бизнеса.</p>
 <p>Это могут быть счета клиентам, сводки продаж, отчёты платформ, отчёты платежных систем, данные по наличным продажам и банковские поступления.</p>
 <p>Частая проблема: поступление в банке не равно валовым продажам. Платформа может удержать комиссии, возвраты или chargebacks. Если в QuickBooks записано только чистое поступление, часть информации теряется.</p>
 <p>Хороший учет должен помогать проследить путь от продажи до отчёта платформы, банковского поступления, записи в QuickBooks и материалов для налоговой подготовки.</p>
 <h3>Расходы и чеки</h3>
-<p>Расходы нужно категоризировать последовательно. Это могут быть software, аренда, supplies, реклама, страхование, платежи подрядчикам, payroll-расходы, расходы на автомобиль, meals, лицензии, профессиональные услуги и другие расходы бизнеса.</p>
+<p>Расходы нужно категоризировать последовательно. Это могут быть программное обеспечение, аренда, материалы, реклама, страхование, платежи подрядчикам, расходы на зарплату, расходы на автомобиль, питание, лицензии, профессиональные услуги и другие расходы бизнеса.</p>
 <p>Чеки и подтверждающие документы важны, потому что QuickBooks показывает сумму, но не всегда объясняет, что это за операция и почему она относится к бизнесу.</p>
 <p>Лучше сохранять чеки в течение года, чем искать документы перед налоговым сезоном.</p>
 <h3>Банковские и карточные выписки</h3>
@@ -176,17 +194,17 @@
 <p>Платежи подрядчикам должны быть отражены понятно. Бизнесу стоит хранить имена подрядчиков, данные по платежам, счета, W-9, если это относится к ситуации, договоры при наличии и документы для проверки в конце года.</p>
 <p>Если платежи подрядчикам записаны в разные неясные категории, проверка перед концом года и налоговая подготовка становятся сложнее.</p>
 <p>Эта статья не дает юридических советов по классификации работников. Разделение employees и contractors зависит от конкретной ситуации и применимых правил. Такие вопросы нужно проверять через официальные источники или профильного специалиста.</p>
-<h3>Документы по payroll, если применимо</h3>
-<p>Если у бизнеса есть сотрудники, документы по payroll должны быть связаны с QuickBooks. Сводки по зарплате, данные о выплатах, расходы работодателя, подтверждения платежей, отчёты payroll-сервиса и документы штата, если они относятся к ситуации, должны храниться организованно.</p>
-<p>Payroll не должен жить полностью отдельно от бухгалтерского учета. Он влияет на расходы, обязательства, отчёты и налоговую подготовку.</p>
-<h3>Налог с продаж / Sales Tax и документы Department of Revenue, если применимо</h3>
-<p>Если бизнес собирает или подает отчетность по Sales Tax, такие документы нужно организовать рядом с бухгалтерским учетом. Для бизнеса в Washington это может быть связано с документами Department of Revenue, отчетами о продажах, подтверждениями taxable и non-taxable sales, поданными отчетами, подтверждениями платежей и уведомлениями.</p>
+<h3>Документы по зарплате, если применимо</h3>
+<p>Если у бизнеса есть сотрудники, документы по payroll должны быть связаны с QuickBooks. Сводки по зарплате, данные о выплатах, расходы работодателя, подтверждения платежей, отчёты сервиса расчёта зарплаты и документы штата, если они относятся к ситуации, должны храниться организованно.</p>
+<p>Зарплатные записи не стоит вести в отрыве от бухгалтерского учёта. Они влияют на расходы, обязательства, отчёты и налоговую подготовку.</p>
+<h3>Налог с продаж и документы налогового ведомства штата, если применимо</h3>
+<p>Если бизнес собирает налог с продаж или подаёт соответствующие отчёты, документы стоит хранить вместе с бухгалтерскими записями. В штате Вашингтон это могут быть отчёты о продажах, подтверждения облагаемых и необлагаемых продаж, документы DOR, поданные отчёты, подтверждения платежей и письма ведомства.</p>
 <p>В этой статье не указываются ставки Sales Tax, пороги, сроки, частота подачи, штрафы или юридические обязанности. Эти данные могут меняться и должны проверяться через официальные источники Washington Department of Revenue.</p>
-<h2>Частые проблемы в QuickBooks</h2>
+<h2 id="chapter-04" data-fsx-chapter="04" tabindex="-1">Частые проблемы в QuickBooks</h2>
 <p>Ошибки в QuickBooks обычно появляются постепенно.</p>
-<p>Одна частая проблема &mdash; много некатегоризированных операций. Владелец может откладывать проверку, и через несколько месяцев в QuickBooks уже сложно разобраться.</p>
-<p>Вторая проблема &mdash; неправильные автоматические правила. Если QuickBooks однажды &ldquo;научился&rdquo; неправильной категории, он может повторять ошибку.</p>
-<p>Третья проблема &mdash; несверенные счета. Операции могут быть распределены по категориям, но остаток по счету может не совпадать с банковской выпиской.</p>
+<p>Одна частая проблема — много некатегоризированных операций. Владелец может откладывать проверку, и через несколько месяцев в QuickBooks уже сложно разобраться.</p>
+<p>Вторая проблема — неправильные автоматические правила. Если QuickBooks однажды “научился” неправильной категории, он может повторять ошибку.</p>
+<p>Третья проблема — несверенные счета. Операции могут быть распределены по категориям, но остаток по счету может не совпадать с банковской выпиской.</p>
 <p>Также часто встречаются:</p>
 <ul>
 <li>дубли доходов;</li>
@@ -199,16 +217,15 @@
 <li>старые остатки на Balance Sheet;</li>
 <li>данные прошлых лет, которые не совпадают с текущим учетом.</li>
 </ul>
-<p>В результате отчёты могут выглядеть готовыми, но данные под ними требуют cleanup / наведения порядка в учете.</p>
-<h2>Когда нужен QuickBooks cleanup или catch-up</h2>
-<p>QuickBooks cleanup / наведение порядка в учете нужен, когда файл есть, но ему нельзя доверять. Данные могут быть неполными, неправильными, противоречивыми или неудобными для проверки.</p>
-<p>Catch-up / восстановление учета за прошлые периоды &mdash; это другая ситуация. Он нужен, когда учет не велся несколько месяцев или дольше, и нужно восстановить пропущенные периоды.</p>
+<p>В результате отчёты могут выглядеть готовыми, но лежащие в их основе записи ещё требуют проверки и исправления.</p>
+<h2 id="chapter-05" data-fsx-chapter="05" tabindex="-1">Когда в QuickBooks нужно исправить записи или восстановить пропущенные месяцы</h2>
+<div class="r5-versus" data-r5-appear><div><span class="r5-smallcap">Существующие записи</span><p>Исправление записей в QuickBooks требуется, когда файл уже есть, но данным нельзя доверять. Записи могут быть неполными, неточными или противоречивыми.</p></div><div><span class="r5-smallcap">Пропущенные периоды</span><p>Восстановление учёта за прошлые периоды — другая задача. Оно нужно, когда записи не велись несколько месяцев или дольше.</p></div></div>
 <p>Проще:</p>
 <ul>
-<li>cleanup &mdash; в QuickBooks есть данные, но они неполные, неаккуратные или ненадежные;</li>
-<li>catch-up &mdash; нужно восстановить учет за прошлые месяцы или годы.</li>
+<li>cleanup — в QuickBooks есть данные, но они неполные, неаккуратные или ненадежные;</li>
+<li>catch-up — нужно восстановить учет за прошлые месяцы или годы.</li>
 </ul>
-<p>Cleanup / наведение порядка в учете или catch-up / восстановление прошлых периодов может понадобиться, если:</p>
+<p>Исправление записей в учёте или восстановление прошлых периодов может понадобиться, если:</p>
 <ul>
 <li>в QuickBooks много некатегоризированных операций;</li>
 <li>счета не сверены;</li>
@@ -222,31 +239,31 @@
 <li>владелец бизнеса не доверяет цифрам.</li>
 </ul>
 <p>Cleanup обычно требует больше времени, чем ежемесячное ведение бухгалтерского учета, потому что нужно проверить прошлые периоды, сравнить выписки, исправить категории, уточнить остатки и связать учет с подтверждающими документами.</p>
-<p>Лучше начинать cleanup до налогового сезона, а не в последний момент.</p>
-<h2>Ежемесячная бухгалтерская поддержка для бизнеса в Seattle</h2>
+<p>Лучше исправлять записи до налогового сезона, когда ещё есть время собрать документы, задать вопросы и подготовить сведения без спешки.</p>
+<h2 id="chapter-06" data-fsx-chapter="06" tabindex="-1">Что проверять каждый месяц</h2>
 <p>Ежемесячная бухгалтерская поддержка помогает держать QuickBooks актуальным. Вместо того чтобы разбирать весь год перед налогами, данные проверяются регулярно.</p>
-<p>Процесс ежемесячного ведения бухгалтерского учета может включать проверку операций, категоризацию, сверку, организацию чеков, проверку payroll-данных и документов по Sales Tax, если они относятся к ситуации, а также ежемесячные отчёты.</p>
-<p>Цель &mdash; не усложнить процесс, а сделать его повторяемым. Каждый месяц понятно, что обработано, какие вопросы остались и готов ли учет к проверке.</p>
-<p>Для бизнеса в Seattle это особенно полезно, если есть платежные платформы, подрядчики, payroll, документы по Sales Tax или несколько счетов бизнеса.</p>
+<p>Процесс ежемесячного ведения бухгалтерского учета может включать проверку операций, категоризацию, сверку, организацию чеков, проверку данных по зарплате и документов по Sales Tax, если они относятся к ситуации, а также ежемесячные отчёты.</p>
+<p>Цель — не усложнить процесс, а сделать его повторяемым. Каждый месяц понятно, что обработано, какие вопросы остались и готов ли учет к проверке.</p>
+<p>Для бизнеса в Сиэтле это особенно полезно, если есть платежные платформы, подрядчики, payroll, документы по Sales Tax или несколько счетов бизнеса.</p>
 <p>Ежемесячное сопровождение также помогает заметить проблемы раньше. Если поступление не совпадает с отчётом платформы или категория выглядит неправильно, это лучше исправить сейчас, а не через год.</p>
-<p>Тогда QuickBooks становится рабочим инструментом, а не архивом операций, в котором сложно разобраться.</p>
-<h2>Как данные QuickBooks помогают при налоговой подготовке</h2>
+<p class="r5-marginal" data-r5-appear>Тогда QuickBooks становится рабочим инструментом, а не архивом операций, в котором сложно разобраться.</p>
+<h2 id="chapter-07" data-fsx-chapter="07" tabindex="-1">Как данные QuickBooks помогают при налоговой подготовке</h2>
 <p>QuickBooks не заменяет подготовку налоговой декларации, но может сильно помочь, если данные организованы и сверены.</p>
-<p>Аккуратный файл QuickBooks помогает показать доходы, расходы, платежи подрядчикам, payroll-операции, документы по Sales Tax, если они применимы, займы, операции владельца и подтверждающие документы.</p>
+<p>Аккуратный файл QuickBooks помогает показать доходы, расходы, платежи подрядчикам, операции по зарплате, документы по Sales Tax, если они применимы, займы, операции владельца и подтверждающие документы.</p>
 <p>Если учет актуален и подтвержден документами, налоговая подготовка обычно начинается с более понятной базы. Если QuickBooks в беспорядке, перед подачей декларации может понадобиться cleanup или восстановление учета за прошлые периоды.</p>
 <p>Учет, готовый к налоговой подготовке, не появляется за один день. Обычно он создается через регулярное ведение бухгалтерии, организацию документов и проверку в течение года.</p>
-<h2>Удалённая и локальная поддержка для бизнеса в Seattle</h2>
-<p>Бухгалтерскую поддержку в QuickBooks часто можно делать удаленно, если документы доступны. Владелец бизнеса может передать доступ к QuickBooks, банковские и карточные выписки, payroll-отчёты, отчёты продаж, чеки, invoices, уведомления и налоговые документы через защищённые онлайн-системы.</p>
-<p>Для бизнеса в Seattle удаленная поддержка может быть удобной, потому что многие бухгалтерские задачи не требуют личной встречи. Важнее другое: структура, понятный список документов, регулярная проверка и ясная коммуникация.</p>
-<p>Financial Stream LLC оказывает удалённую поддержку по США и понимает практический контекст бизнеса в Seattle, Federal Way и Washington State, когда он относится к ситуации.</p>
+<h2 id="chapter-08" data-fsx-chapter="08" tabindex="-1">Удалённая и локальная поддержка для бизнеса в Сиэтле</h2>
+<p>Бухгалтерские задачи в QuickBooks часто можно выполнять удалённо. После согласования защищённого способа обмена владелец может передать доступ к QuickBooks, выписки по счетам и картам, зарплатные и торговые отчёты, чеки, счета, письма ведомств и налоговые документы.</p>
+<p>Для бизнеса в Сиэтле удаленная поддержка может быть удобной, потому что многие бухгалтерские задачи не требуют личной встречи. Важнее другое: структура, понятный список документов, регулярная проверка и ясная коммуникация.</p>
+<p>Financial Stream LLC оказывает удалённую поддержку по США и понимает практический контекст бизнеса в Сиэтле, Федерал-Уэе и штате Вашингтон, когда он относится к ситуации.</p>
 <p>Удаленная поддержка не должна означать хаос. Она должна быть организованной, документированной и практичной.</p>
-<h2>Как Financial Stream LLC может помочь</h2>
-<p>Financial Stream LLC помогает владельцам малого бизнеса организовать данные QuickBooks, процесс ежемесячного ведения бухгалтерского учета, cleanup / catch-up и учет, готовый к налоговой подготовке.</p>
+<h2 id="chapter-09" data-fsx-chapter="09" tabindex="-1">Как Financial Stream LLC может помочь</h2>
+<p>Financial Stream LLC помогает проверить записи в QuickBooks, наладить ежемесячную сверку, исправить ошибки или восстановить пропущенные месяцы учёта перед налоговой подготовкой.</p>
 <p>В зависимости от ситуации, поддержка может включать:</p>
 <ul>
 <li>Бухгалтерию в QuickBooks;</li>
 <li>ежемесячное ведение бухгалтерского учета;</li>
-<li>QuickBooks cleanup / наведение порядка в учете;</li>
+<li>исправление записей в QuickBooks;</li>
 <li>catch-up / восстановление учета за прошлые периоды;</li>
 <li>организацию документов по платежам подрядчикам;</li>
 <li>поддержку по документам payroll, если применимо;</li>
@@ -254,46 +271,32 @@
 <li>подготовку налоговой декларации;</li>
 <li>финансовый разбор и проверку документов.</li>
 </ul>
-<p>Цель &mdash; помочь владельцу бизнеса перейти от разрозненных документов к более понятному файлу QuickBooks. Организованные данные QuickBooks помогают с ежемесячной проверкой, налоговой подготовкой, готовностью к отчетности и рабочими решениями владельца.</p>
+<p>Цель — помочь владельцу бизнеса перейти от разрозненных документов к более понятному файлу QuickBooks. Организованные данные QuickBooks помогают с ежемесячной проверкой, налоговой подготовкой, готовностью к отчетности и рабочими решениями владельца.</p>
 <p>Financial Stream LLC не обещает конкретный налоговый результат, результат подачи, compliance-результат или универсальный процесс. Правильный порядок работы зависит от структуры бизнеса, деятельности, документов, работников, требований штата и актуальных официальных источников.</p>
-<h2>FAQ</h2>
+<h2 id="chapter-10" data-fsx-chapter="10" tabindex="-1">Частые вопросы</h2>
 <div class="faq-list" data-faq>
-<article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-1"><span>QuickBooks заменяет бухгалтера?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-1" hidden><p>Нет. QuickBooks &mdash; это инструмент. Он может импортировать операции и создавать отчёты, но данные нужно проверять, категоризировать, сверять и подтверждать документами.</p></div></article>
-<article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-2"><span>Что такое QuickBooks cleanup?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-2" hidden><p>QuickBooks cleanup &mdash; это проверка и исправление неточных, неполных или неорганизованных данных. Это может включать некатегоризированные операции, несверенные счета, дубли доходов, старые остатки, неверные категории или недостающие подтверждения.</p></div></article>
-<article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-3"><span>Что такое catch-up / восстановление учета?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-3" hidden><p>Catch-up нужен, когда учет не велся несколько месяцев или дольше. Цель &mdash; восстановить данные и довести учет до текущего состояния.</p></div></article>
+<article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-1"><span>QuickBooks заменяет бухгалтера?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-1" hidden><p>Нет. QuickBooks — это инструмент. Он может импортировать операции и создавать отчёты, но данные нужно проверять, категоризировать, сверять и подтверждать документами.</p></div></article>
+<article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-2"><span>Что такое QuickBooks cleanup?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-2" hidden><p>QuickBooks cleanup — это проверка и исправление неточных, неполных или неорганизованных данных. Это может включать некатегоризированные операции, несверенные счета, дубли доходов, старые остатки, неверные категории или недостающие подтверждения.</p></div></article>
+<article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-3"><span>Что такое catch-up / восстановление учета?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-3" hidden><p>Catch-up нужен, когда учет не велся несколько месяцев или дольше. Цель — восстановить данные и довести учет до текущего состояния.</p></div></article>
 <article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-4"><span>Можно ли вести бухгалтерию в QuickBooks для бизнеса в Seattle удаленно?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-4" hidden><p>Да. Многие задачи можно делать удаленно через QuickBooks Online, защищенный обмен документами, банковские выписки, чеки, payroll-отчёты и организованную коммуникацию.</p></div></article>
 <article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-5"><span>Что подготовить перед началом работы в QuickBooks?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-5" hidden><p>Подготовьте доступ к QuickBooks, если он уже есть, банковские и карточные выписки, чеки, invoices, payroll-отчёты, если применимо, документы по подрядчикам, отчёты продаж, прошлые налоговые декларации и уведомления, если они есть.</p></div></article>
 <article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-6"><span>Как QuickBooks помогает при налоговой подготовке?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-6" hidden><p>QuickBooks помогает организовать доходы, расходы, payroll-операции, платежи подрядчикам, документы по Sales Tax и подтверждающие документы. Если учет актуален и сверен, налоговая подготовка обычно начинается с более чистых данных.</p></div></article>
 <article class="faq-item"><button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-seattle-quickbooks-bookkeeping-ru-7"><span>Когда стоит переходить на ежемесячное ведение учета?</span><span data-faq-icon aria-hidden="true">+</span></button><div class="faq-panel" id="faq-seattle-quickbooks-bookkeeping-ru-7" hidden><p>Ежемесячное ведение учета стоит рассмотреть, если объем операций растет, данные становятся неаккуратными, есть платежные платформы, подрядчики, payroll, документы по Sales Tax или владелец больше не понимает отчёты.</p></div></article>
 </div>
-<h2>Следующий шаг</h2>
-<p>Если нужно организовать данные QuickBooks для бизнеса в Seattle, оставьте структурированный запрос через форму и добавьте базовую информацию о бизнесе и документы, если это применимо. После запроса Financial Stream LLC сможет посмотреть ситуацию и подсказать следующий практический шаг.</p>
-<div class="article-contact-actions"><a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a><a class="btn btn-secondary" href="/ru/contact/#structured-request">Описать ситуацию</a></div>
-<h2>Связанные услуги</h2>
-<ul>
-<li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li>
-<li><a href="/ru/services/quickbooks-bookkeeping.html">Ежемесячная бухгалтерия</a></li>
-<li><a href="/ru/services/quickbooks-bookkeeping.html">Cleanup / catch-up в QuickBooks</a></li>
-<li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li>
-<li><a href="/ru/services/sales-tax-dor-reporting.html">Sales tax и отчётность</a></li>
-<li><a href="/ru/services/payroll-li-quarterly.html">Payroll и квартальные отчёты</a></li>
-<li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li>
-</ul>
-<h2>Похожие статьи</h2>
-<ul>
-<li><a href="/ru/blog/washington-bookkeeping-quickbooks.html">Бухгалтерия и QuickBooks в Washington State: что важно организовать бизнесу</a></li>
-<li><a href="/ru/blog/quickbooks-uchet-ssha-ezhemesyachnyy-cheklist.html">QuickBooks в США: ежемесячный чек-лист учёта для малого бизнеса</a></li>
-<li><a href="/ru/blog/seattle-area-accountant-bookkeeper.html">Бухгалтер в Seattle и Federal Way для малого бизнеса в США</a></li>
-<li><a href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html">Бухгалтерия малого бизнеса в США: что подготовить перед началом работы</a></li>
-<li><a href="/ru/blog/sales-tax-2026.html">Sales Tax в США: что подготовить перед отчётностью</a></li>
-</ul>
+<h2 id="chapter-11" data-fsx-chapter="11" tabindex="-1">Что важно уточнить</h2>
+<p>Запишите отчётный период, что уже известно и какие сведения пока требуют уточнения. Для первого обращения достаточно описания, а не самих документов.</p>
+
+<h2 id="chapter-12" data-fsx-chapter="12" tabindex="-1">Связанные услуги</h2>
+<ul class="fs-r4-service-links"><li><a href="/ru/services/quickbooks-bookkeeping.html">Учёт в QuickBooks, включая исправление и восстановление записей</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж и отчётность</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Зарплата и квартальные отчёты</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul>
+<section class="fs-r4-reading" aria-label="Связанные редакционные материалы"><h2 id="chapter-13" data-fsx-chapter="13" tabindex="-1">Продолжить чтение</h2><ul class="fs-r4-reading-list"><li><a href="/ru/blog/washington-bookkeeping-quickbooks.html"><span class="fs-r4-reading-no" aria-hidden="true">01</span><span>Бухгалтерия и QuickBooks в Washington State: что важно организовать бизнесу</span><span class="fs-r4-reading-arrow" aria-hidden="true">↗</span></a></li><li><a href="/ru/blog/quickbooks-uchet-ssha-ezhemesyachnyy-cheklist.html"><span class="fs-r4-reading-no" aria-hidden="true">02</span><span>QuickBooks в США: ежемесячный чек-лист учёта для малого бизнеса</span><span class="fs-r4-reading-arrow" aria-hidden="true">↗</span></a></li><li><a href="/ru/blog/seattle-area-accountant-bookkeeper.html"><span class="fs-r4-reading-no" aria-hidden="true">03</span><span>Бухгалтер, bookkeeper или tax preparer в Seattle area: с чего начать</span><span class="fs-r4-reading-arrow" aria-hidden="true">↗</span></a></li><li><a href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html"><span class="fs-r4-reading-no" aria-hidden="true">04</span><span>Бухгалтерия малого бизнеса в США: как выстроить систему учёта, которой можно доверять</span><span class="fs-r4-reading-arrow" aria-hidden="true">↗</span></a></li><li><a href="/ru/blog/sales-tax-2026.html"><span class="fs-r4-reading-no" aria-hidden="true">05</span><span>Налог с продаж / Sales Tax в США: что подготовить малому бизнесу перед отчётностью</span><span class="fs-r4-reading-arrow" aria-hidden="true">↗</span></a></li></ul></section>
 </article>
 <aside class="article-sidebar fade-in">
-<section class="article-checklist-box"><h2>Обычно полезно подготовить</h2><ul><li>Доступ к QuickBooks</li><li>Банковские и карточные выписки</li><li>Документы по продажам и поступлениям</li><li>Документы по payroll или подрядчикам</li><li>Документы по Sales Tax, если применимо</li><li>Вопросы по cleanup или catch-up</li></ul></section>
-<section class="article-related-box"><h2>Похожие материалы</h2><div class="article-related-grid"><a class="article-related-card" href="/ru/blog/washington-bookkeeping-quickbooks.html"><span>Бухгалтерия &middot; Гайд &middot; Февраль 2026</span><strong>Бухгалтерия и QuickBooks в Washington State: что важно организовать бизнесу</strong></a><a class="article-related-card" href="/ru/blog/quickbooks-uchet-ssha-ezhemesyachnyy-cheklist.html"><span>QuickBooks &middot; Чек-лист &middot; Март 2026</span><strong>QuickBooks в США: ежемесячный чек-лист учета</strong></a><a class="article-related-card" href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html"><span>Бухгалтерия &middot; Гайд &middot; Март 2026</span><strong>Бухгалтерия малого бизнеса в США: что подготовить перед началом работы</strong></a></div></section>
+<section class="article-checklist-box" data-fsx-check="" id="fsx-prep-list"><h2>Обычно полезно подготовить</h2><ul><li><label><input type="checkbox"><span>Доступ к QuickBooks</span></label></li><li><label><input type="checkbox"><span>Выписки по банковским счетам и картам</span></label></li><li><label><input type="checkbox"><span>Отчёты о продажах и поступлениях</span></label></li><li><label><input type="checkbox"><span>Документы по выплатам сотрудникам и подрядчикам</span></label></li><li><label><input type="checkbox"><span>Документы по налогу с продаж, если он применим</span></label></li><li><label><input type="checkbox"><span>Вопросы о пропущенных периодах и ошибках</span></label></li></ul><div class="fsx-check-status"><span>Подготовлено</span><output aria-live="polite">0 / 6</output><progress max="6" value="0" aria-label="Подготовлено"></progress></div></section>
+
+<div class="fs-r4-privacy"><span class="fs-r4-privacy-mark" aria-hidden="true">✓</span><div><strong>Сначала — только описание</strong><p>В первом обращении достаточно описать ситуацию и виды документов. Не указывайте SSN, ITIN, EIN, банковские реквизиты и пароли; сами документы передаются только согласованным защищённым способом.</p></div></div>
 </aside>
 </div>
-<section class="article-contact-strip fade-in"><div><h2>Нужно организовать данные QuickBooks для бизнеса в Seattle?</h2><p>Сначала оставьте структурированный запрос с базовой информацией о бизнесе и доступными документами. Дальнейший разбор можно согласовать после запроса.</p></div><div class="article-contact-actions"><a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a><a class="btn btn-secondary" href="/ru/contact/#structured-request">Описать ситуацию</a></div></section>
+<section class="article-contact-strip fade-in"><div><h2>Нужна помощь с QuickBooks в Сиэтле?</h2><p>Опишите, как поступления и платежи попадают в QuickBooks, какие месяцы уже проверены и где есть расхождения. Поможем упорядочить записи для дальнейшей работы.</p><small class="fs-r4-intake-note">В первом сообщении не присылайте конфиденциальные данные и документы.</small></div><div class="article-contact-actions"><a class="btn btn-primary" href="/ru/contact/#structured-request">Описать задачу</a><a class="btn btn-secondary" href="/ru/services/quickbooks-bookkeeping.html">Учёт в QuickBooks</a></div></section>
 </div>
 </section>
 </main>
@@ -303,7 +306,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Бухгалтерское и налоговое сопровождение малого бизнеса в США.</p></div>
       <nav aria-label="Услуги в футере"><h3 class="footer-title">Услуги</h3><ul class="footer-links"><li><a href="/ru/services/company-formation.html">Регистрация бизнеса</a></li><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж / Sales Tax и DOR</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul></nav>
-      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li></ul></nav>
+      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li><li><a href="/ru/start-here/">С чего начать?</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#structured-request">Оставить запрос</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. Все права защищены.</p><nav class="footer-legal" aria-label="Юридические ссылки"><a href="/ru/privacy-policy.html">Политика конфиденциальности</a><a href="/ru/terms-and-conditions.html">Условия использования</a><a href="/ru/sms-consent.html">Согласие на SMS</a><a href="/blog/seattle-quickbooks-bookkeeping.html" hreflang="en" lang="en">EN</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/ru/" target="_blank" rel="noopener nofollow" aria-label="Сайт разработан ProAI Expert"><span class="fs-studio-label">Сайт разработан</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

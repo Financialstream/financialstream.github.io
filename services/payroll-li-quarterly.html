@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -32,8 +32,19 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-night-services-b.css">
+<link rel="stylesheet" href="/assets/css/fs-r4-b-scenes.css">
+<script defer src="/assets/js/fs-r4-b-scenes.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://financialstreamllc.com/services/payroll-li-quarterly.html#service","name":"Payroll / L&I records","description":"Connect payroll reports, payment records and Washington L&I correspondence before the next quarterly review.","url":"https://financialstreamllc.com/services/payroll-li-quarterly.html","provider":{"@type":"Organization","name":"Financial Stream LLC","url":"https://financialstreamllc.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://financialstreamllc.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://financialstreamllc.com/services/"},{"@type":"ListItem","position":3,"name":"Payroll / L&I records","item":"https://financialstreamllc.com/services/payroll-li-quarterly.html"}]}]}</script>
+<link rel="stylesheet" href="/assets/css/fs-edition-shell.css">
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-hero.css">
+<link rel="stylesheet" href="/assets/css/fs-r5-service-motion.css">
+<script defer src="/assets/js/fs-r5-service-motion.js"></script>
 </head>
-<body class="proto-body proto-page service-page service-page--deep service-page--payroll-hero">
+<body class="sb-page sb-type-pay proto-body proto-page service-page service-page--deep service-page--payroll-hero">
+<a class="fs-ed-skip" href="#fs-main-content">Skip to main content</a>
 <div class="proto-bg" aria-hidden="true"></div>
 
 <header class="site-header" data-fs-shared-header>
@@ -42,9 +53,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="/services/" aria-current="location">Services</a>
+      <div class="fs-r4-nav-service"><a href="/services/" aria-current="location">Services</a><details><summary aria-label="Show all services"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/services/company-formation.html">Business setup</a><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a><a href="/services/tax-returns.html">Tax return preparation</a><a href="/services/payroll-li-quarterly.html" aria-current="page">Payroll / L&amp;I reporting</a><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a><a href="/services/financial-consulting.html">Financial consulting</a></div></details></div>
       <a href="/about/">About</a>
       <a href="/blog/">Materials</a>
+      <a href="/start-here/">Start here</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="header-actions">
@@ -55,9 +67,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav">
     <nav class="site-nav" aria-label="Mobile navigation">
-      <a href="/services/" aria-current="location">Services</a>
+      <div class="fs-r4-nav-service"><a href="/services/" aria-current="location">Services</a><details><summary aria-label="Show all services"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/services/company-formation.html">Business setup</a><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a><a href="/services/tax-returns.html">Tax return preparation</a><a href="/services/payroll-li-quarterly.html" aria-current="page">Payroll / L&amp;I reporting</a><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a><a href="/services/financial-consulting.html">Financial consulting</a></div></details></div>
       <a href="/about/">About</a>
       <a href="/blog/">Materials</a>
+      <a href="/start-here/">Start here</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="header-actions">
@@ -67,15 +80,15 @@
   </div>
 </header>
 
-<main class="payroll-service-main">
+<main id="fs-main-content" class="payroll-service-main" tabindex="-1">
   <section class="service-hero section">
     <div class="container service-hero__grid">
       <div class="service-hero__copy fade-in">
         <div class="eyebrow">Payroll / L&amp;I reporting</div>
-        <h1>Payroll and L&amp;I records prepared for clearer quarterly reporting.</h1>
-        <p class="lead">Financial Stream helps small businesses organize payroll records, quarterly report details, state account context, and bookkeeping connections so the next filing or review step is easier to understand.</p>
+        <h1>Payroll and quarterly reporting in Washington.</h1>
+        <p class="lead">We compare payroll registers, payment records and L&amp;I correspondence to clarify what is ready for review and which records are missing.</p>
         <div class="btn-group">
-          <a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a>
+          <a class="btn btn-primary" href="/contact/#structured-request">Discuss payroll records</a>
           <a class="btn btn-secondary" href="#what-to-prepare">What to prepare</a>
         </div>
       </div>
@@ -101,238 +114,27 @@
     </div>
   </section>
 
-  <section class="service-context-strip fade-in" aria-label="Service context">
-    <div class="container service-context-strip__inner">
-      <span>Remote across the U.S.</span>
-      <span>QuickBooks Online</span>
-      <span>Washington State</span>
-      <span>Clear next steps</span>
-    </div>
-  </section>
-
-  <section class="section service-detail-section quickbooks-state-section fade-in" aria-labelledby="payroll-state-title">
-    <div class="container quickbooks-control-grid">
-      <div class="section-heading quickbooks-section-heading">
-        <div class="eyebrow">Payroll situation</div>
-        <h2 id="payroll-state-title">When payroll records exist, but the reporting picture is not fully clear.</h2>
-        <p>Payroll questions usually start with scattered records: provider reports, prior quarters, state account notices, payment confirmations, and QuickBooks data that needs to line up before the next review step.</p>
+  <nav class="sb-index" aria-label="On this page"><div class="sb-inner"><span>Service guide</span><a href="#quarter-ledger">Working example</a><a href="#what-to-prepare">What to prepare</a><a href="#service-faq-title">Questions</a></div></nav><section class="sb-lab sb-cal br4-lab br4-pay" id="quarter-ledger" data-br4-step="0">
+    <span id="payroll-state-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner">
+       <header class="sb-head br4-chapter"><div class="sb-kicker">Quarter close · live illustration</div><h2>From three months to one quarter.</h2><p>Follow a sample quarter to see how records accumulate and where L&amp;I review fits. On desktop, stages change as you scroll; use the controls on any screen. No payroll calculation or filing is performed.</p></header>
+       <div class="br4-track" data-br4-track>
+          <div class="br4-stage"><div class="br4-stage-frame">
+          <div class="br4-art br4-cal-art" aria-hidden="true">
+      <div class="br4-grid-floor"></div><div class="br4-calendar"><div class="br4-register-meta"><span>REGISTER · SAMPLE</span><b>Q1</b></div><div class="br4-months"><div class="br4-month" data-lit="0"><small>01</small><b>JAN</b><div class="br4-reg-row"><span>Register</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Payment</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Books</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div></div><div class="br4-month" data-lit="1"><small>02</small><b>FEB</b><div class="br4-reg-row"><span>Register</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Payment</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Books</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div></div><div class="br4-month" data-lit="2"><small>03</small><b>MAR</b><div class="br4-reg-row"><span>Register</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Payment</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Books</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div></div></div><div class="br4-rail"><i></i><i></i><i></i><b></b></div></div>
+      <div class="br4-quarter-sum"><span>QUARTER SUMMARY</span><strong>01 — 03</strong><div class="br4-rail-marks"><i></i><i></i><i></i></div><div class="br4-checkpoint"><i>✓</i><div><b>L&amp;I / ESD</b><small>Separate from IRS</small></div></div></div>
       </div>
-      <div class="quickbooks-recognition-grid">
-        <article class="quickbooks-signal-card"><span>01</span><p>Payroll reports exist, but the quarter is hard to verify.</p></article>
-        <article class="quickbooks-signal-card"><span>02</span><p>L&amp;I, ESD, DOR, or IRS correspondence needs context.</p></article>
-        <article class="quickbooks-signal-card"><span>03</span><p>Employee or contractor records need a clearer document trail.</p></article>
-        <article class="quickbooks-signal-card"><span>04</span><p>Payroll activity needs to connect with QuickBooks bookkeeping.</p></article>
-        <article class="quickbooks-signal-card"><span>05</span><p>Year-end W-2, 1099, or tax preparation context would benefit from cleaner records.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft quickbooks-work-section fade-in" aria-labelledby="payroll-records-title">
-    <div class="container quickbooks-work-grid">
-      <article class="quickbooks-work-card quickbooks-work-card--cleanup">
-        <div class="eyebrow">Payroll records review</div>
-        <h2 id="payroll-records-title">Start with the records behind the quarter.</h2>
-        <p>Payroll support begins by understanding what records already exist and which periods need attention. That may include provider reports, wage and tax summaries, payment confirmations, employee or contractor context, and prior-quarter questions.</p>
-        <ul class="service-clean-list">
-          <li>Payroll provider reports and summaries</li>
-          <li>Wage, tax, W-2, or 1099 context</li>
-          <li>Payment confirmations and prior reports</li>
-          <li>Periods that need review or clarification</li>
-        </ul>
-      </article>
-      <article class="quickbooks-work-card">
-        <div class="eyebrow">Quarterly reporting support</div>
-        <h2>Organize the details before the next reporting step.</h2>
-        <p>Quarterly payroll work is easier to review when wages, payroll taxes, payments, state account information, and prior correspondence are organized in one practical path.</p>
-        <div class="quickbooks-rhythm-list" aria-label="Payroll quarterly reporting rhythm">
-          <span>Records</span>
-          <span>Quarter</span>
-          <span>L&amp;I</span>
-          <span>Books</span>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section quickbooks-reports-section fade-in" aria-labelledby="payroll-context-title">
-    <div class="container service-detail-grid">
-      <article class="service-panel service-panel--wide">
-        <div class="eyebrow">L&amp;I / state context</div>
-        <h2 id="payroll-context-title">Payroll records often need state-account context.</h2>
-        <p class="quickbooks-panel-copy">For Washington businesses, L&amp;I or ESD details may affect how payroll records are reviewed. Financial Stream can help organize the notices, account information, prior correspondence, and document trail needed to understand the next step.</p>
-      </article>
-      <article class="service-panel">
-        <div class="eyebrow">Connected accounts</div>
-        <h2>State and agency records</h2>
-        <ul class="service-clean-list">
-          <li>L&amp;I notices or account information</li>
-          <li>ESD, DOR, or IRS correspondence</li>
-          <li>Prior quarterly forms or summaries</li>
-          <li>Payment records and confirmations</li>
-        </ul>
-      </article>
-      <article class="service-panel">
-        <div class="eyebrow">Books and tax records</div>
-        <h2>Where payroll connects</h2>
-        <ul class="service-clean-list">
-          <li>QuickBooks payroll data, if used</li>
-          <li>P&amp;L and payroll expense review</li>
-          <li>W-2 and 1099 year-end context</li>
-          <li>Records before tax preparation</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section class="section section--soft quickbooks-prepare-section fade-in" id="what-to-prepare" aria-labelledby="payroll-prepare-title">
-    <div class="container service-detail-grid">
-      <article class="service-panel service-panel--wide">
-        <div class="eyebrow">What to prepare</div>
-        <h2 id="payroll-prepare-title">Useful payroll and L&amp;I documents before the request.</h2>
-        <ul class="service-check-grid">
-          <li>Payroll provider reports</li>
-          <li>Quarterly payroll summaries</li>
-          <li>Wage and tax reports</li>
-          <li>L&amp;I or state account notices</li>
-          <li>Payment confirmations</li>
-          <li>QuickBooks payroll data, if used</li>
-          <li>Periods needing review</li>
-          <li>Prior correspondence from IRS, DOR, ESD, or L&amp;I</li>
-        </ul>
-      </article>
-      <article class="service-panel quickbooks-note-panel">
-        <div class="eyebrow">Sensitive data</div>
-        <h2>Start with the situation, not private details.</h2>
-        <p>Do not send full SSNs, passwords, payroll logins, or highly sensitive payroll details through unsecured messages. Start with the situation and document types.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="section service-process-section fade-in" id="request-start">
-    <div class="container">
-      <div class="section-heading">
-        <div class="eyebrow">How the Payroll / L&amp;I request starts</div>
-        <h2>How the Payroll / L&amp;I request starts</h2>
-      </div>
-      <ol class="service-process-list">
-        <li><span>01</span><strong>Send a structured request with the payroll situation</strong></li>
-        <li><span>02</span><strong>Financial Stream reviews the periods and document types</strong></li>
-        <li><span>03</span><strong>Missing payroll, L&amp;I, state, or QuickBooks context is clarified</strong></li>
-        <li><span>04</span><strong>The next reporting, bookkeeping, or tax-record step is defined</strong></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section service-related-section fade-in">
-    <div class="container service-related-layout">
-      <div>
-        <div class="eyebrow">Related services</div>
-        <h2>Related services</h2>
-      </div>
-      <div class="service-related-grid">
-        <a class="service-related-card" href="/services/quickbooks-bookkeeping.html">
-            <span>QuickBooks bookkeeping</span>
-            <strong>QuickBooks bookkeeping</strong>
-            <small>Open service <span aria-hidden="true">&rarr;</span></small>
-          </a>
-<a class="service-related-card" href="/services/tax-returns.html">
-            <span>Tax return preparation</span>
-            <strong>Tax return preparation</strong>
-            <small>Open service <span aria-hidden="true">&rarr;</span></small>
-          </a>
-<a class="service-related-card" href="/services/financial-consulting.html">
-            <span>Financial consulting</span>
-            <strong>Financial consulting / document review</strong>
-            <small>Open service <span aria-hidden="true">&rarr;</span></small>
-          </a>
-<a class="service-related-card" href="/services/sales-tax-dor-reporting.html">
-            <span>State reporting context</span>
-            <strong>Sales Tax / DOR reporting</strong>
-            <small>Open service <span aria-hidden="true">&rarr;</span></small>
-          </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft service-related-section quickbooks-materials-section fade-in" aria-labelledby="payroll-materials-title">
-    <div class="container service-related-layout">
-      <div>
-        <div class="eyebrow">Related materials</div>
-        <h2 id="payroll-materials-title">Related materials</h2>
-      </div>
-      <div class="service-related-grid">
-        <a class="service-related-card" href="/blog/payroll-2026.html">
-          <span>Payroll records</span>
-          <strong>Payroll in 2026: what small businesses should organize</strong>
-          <small>Open article <span aria-hidden="true">&rarr;</span></small>
-        </a>
-        <a class="service-related-card" href="/blog/quickbooks-online-bookkeeping-monthly-close.html">
-          <span>QuickBooks checklist</span>
-          <strong>QuickBooks Online bookkeeping: monthly close checklist</strong>
-          <small>Open article <span aria-hidden="true">&rarr;</span></small>
-        </a>
-        <a class="service-related-card" href="/blog/us-bookkeeping-small-business.html">
-          <span>Bookkeeping records</span>
-          <strong>Small business bookkeeping services</strong>
-          <small>Open article <span aria-hidden="true">&rarr;</span></small>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft service-faq-section fade-in" aria-labelledby="service-faq-title">
+          <div class="br4-controls" aria-label="Illustrative stages"><button type="button" data-br4-choice="0" aria-pressed="true" aria-controls="pay-step-0"><span>01</span> January</button><button type="button" data-br4-choice="1" aria-pressed="false" aria-controls="pay-step-1"><span>02</span> February</button><button type="button" data-br4-choice="2" aria-pressed="false" aria-controls="pay-step-2"><span>03</span> March</button></div>
+          <p class="br4-stage-caption">Illustration only. No calculations or data submission.</p>
+          </div></div>
+          <div class="br4-notes" id="sb-pay-read"><article class="br4-note" id="pay-step-0" data-br4-note="0"><span class="br4-note-num">01 / 03</span><h3>Begin with a reliable period.</h3><p>We identify the provider register and its dates. A bank debit alone does not tell us which wages and taxes sit behind it.</p></article><article class="br4-note" id="pay-step-1" data-br4-note="1"><span class="br4-note-num">02 / 03</span><h3>Follow the payment.</h3><p>We compare the register, payment confirmation and entry in the books. An unexplained difference stays open for review.</p></article><article class="br4-note" id="pay-step-2" data-br4-note="2"><span class="br4-note-num">03 / 03</span><h3>Read the quarter together.</h3><p>The three periods connect to a quarterly summary. Washington L&amp;I and ESD correspondence stays with state records; IRS letters remain separate.</p></article></div>
+       </div>
+    </div></section><section class="sb-atlas"><span id="payroll-context-title" class="sb-anchor" aria-hidden="true"></span><span id="payroll-records-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner"><div class="sb-kicker">Field notes</div><h2>Three sets of records, kept in order.</h2><div class="br4-second br4-second-pay" data-br4-second-step="0"><div class="br4-second-art br4-folio-art" aria-hidden="true"><div class="br4-desk-glow"></div><div class="br4-dossier"><div class="br4-dossier-back"><div class="br4-dossier-rings"><i></i><i></i><i></i></div></div><div class="br4-folio-sheet br4-folio-0" data-br4-folio="0"><div class="br4-folio-tab">01</div><div class="br4-sheet-stamp">01 / 03</div><strong>Quarter registers</strong><div class="br4-sheet-grid"><div class="br4-ink-row"><span>Register</span><i style="--line:82%"></i></div><div class="br4-ink-row"><span>Summary</span><i style="--line:58%"></i></div><div class="br4-ink-row"><span>Payment</span><i style="--line:70%"></i></div></div><span class="br4-file-date">Q1 · 01—03</span></div><div class="br4-folio-sheet br4-folio-1" data-br4-folio="1"><div class="br4-folio-tab">02</div><div class="br4-sheet-stamp">WA / L&amp;I</div><strong>State correspondence</strong><div class="br4-sheet-grid"><div class="br4-ink-row"><span>L&amp;I</span><i style="--line:80%"></i></div><div class="br4-ink-row"><span>ESD</span><i style="--line:62%"></i></div><div class="br4-ink-row"><span>Period</span><i style="--line:72%"></i></div></div><span class="br4-file-date">Q1 · 01—03</span></div><div class="br4-folio-sheet br4-folio-2" data-br4-folio="2"><div class="br4-folio-tab">03</div><div class="br4-sheet-stamp">IRS / QB</div><strong>IRS &amp; books</strong><div class="br4-sheet-grid"><div class="br4-ink-row"><span>IRS</span><i style="--line:75%"></i></div><div class="br4-ink-row"><span>W‑2 / 1099</span><i style="--line:62%"></i></div><div class="br4-ink-row"><span>QuickBooks</span><i style="--line:81%"></i></div></div><span class="br4-file-date">Q1 · 01—03</span></div><div class="br4-dossier-cover"><span class="br4-foil-seal">FS</span><small>QUARTER FILE</small><b>Q1</b><div class="br4-foil-rule"></div><span>01—03</span><div class="br4-dossier-spine"></div><div class="br4-cover-clasp"></div></div></div><div class="br4-dossier-caption"><span>01—03</span><b>Three sections. One file.</b></div></div><div class="br4-second-bottom"><div class="br4-second-controls" aria-label="Choose a sample section"><button type="button" data-br4-second-choice="0" aria-pressed="true"><span>01</span>Registers</button><button type="button" data-br4-second-choice="1" aria-pressed="false"><span>02</span>Washington</button><button type="button" data-br4-second-choice="2" aria-pressed="false"><span>03</span>IRS &amp; books</button></div><div class="br4-second-reading" aria-live="polite"><div data-br4-second-panel="0"><h3>Pay periods</h3><p>Registers, summaries and payment evidence stay together by date.</p></div><div data-br4-second-panel="1" hidden><h3>State records</h3><p>L&amp;I and ESD correspondence stays indexed by agency and quarter.</p></div><div data-br4-second-panel="2" hidden><h3>Federal records &amp; books</h3><p>IRS and QuickBooks records connect to the period without mixing with state correspondence.</p></div></div></div><noscript><p>Read more about each area below.</p></noscript></div><div class="sb-atlas-list sb-period-files"><article><span>01</span><h3>Pay periods</h3><p>Provider registers, wage and tax summaries, and payment confirmations. Note which periods are missing or do not match.</p></article><article><span>02</span><h3>Washington records</h3><p>Keep L&I and ESD letters and prior state records by agency and quarter; note which account a letter names.</p></article><article><span>03</span><h3>Federal records and bookkeeping</h3><p>Keep IRS correspondence separate from state records. Connect payroll entries, year-end W-2 or 1099 records when relevant, and QuickBooks if used.</p></article></div><div class="sb-carry"><span>Quarter handoff</span><p>A complete working file keeps the period, agency correspondence and bookkeeping entries together.</p></div></div></section><section id="what-to-prepare" class="sb-guide"><span id="request-start" class="sb-anchor" aria-hidden="true"></span><span id="payroll-prepare-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner"><div class="sb-guide-copy"><div class="sb-head"><div class="sb-kicker">Before you get in touch</div><h2>What to have on hand.</h2><p>Tell us which period needs attention and what types of records you have.</p></div><figure class="fsm5-plate fsm5-plate--payroll-li-quarterly"><div class="fsm5-photo"><img class="fsm5-scene" alt="" aria-hidden="true" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/payroll-li-quarterly.webp"><span class="fsm5-light" aria-hidden="true"></span></div><figcaption><b>Period file</b><span>Three months form the quarter. Keep the source records by period.</span></figcaption></figure><aside><b>Keep your information private</b><p>Describe the records without attaching them. Do not send EIN, SSN or ITIN numbers, bank details, credentials or the documents themselves.</p></aside></div><dl><div><dt>Period</dt><dd>Quarter and any months needing review.</dd></div><div><dt>Reports</dt><dd>Provider register, wage and tax summaries, previous quarterly reports.</dd></div><div><dt>Supporting records</dt><dd>Payment confirmations, relevant L&I or state notices and QuickBooks entries if used.</dd></div></dl></div></section><section class="sb-links"><span id="payroll-materials-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner"><div class="sb-kicker">Reference shelf</div><h2>More ways we can help</h2><div class="sb-link-grid"><div><h3>Related services</h3><a href="/services/quickbooks-bookkeeping.html"><span>QuickBooks bookkeeping</span></a><a href="/services/tax-returns.html"><span>Tax return preparation</span></a><a href="/services/financial-consulting.html"><span>Financial consulting / document review</span></a><a href="/services/sales-tax-dor-reporting.html"><span>Sales Tax / DOR reporting</span></a></div><div><h3>Further reading</h3><a href="/blog/payroll-2026.html"><span>Payroll in 2026: what small businesses should organize</span></a><a href="/blog/quickbooks-online-bookkeeping-monthly-close.html"><span>QuickBooks Online bookkeeping: monthly close checklist</span></a><a href="/blog/us-bookkeeping-small-business.html"><span>Small business bookkeeping services</span></a></div></div></div></section><section class="section section--soft service-faq-section fade-in" aria-labelledby="service-faq-title">
     <div class="container service-faq-layout">
       <div>
         <div class="eyebrow">FAQ</div>
         <h2 id="service-faq-title">Payroll / L&amp;I questions</h2>
       </div>
-      <div class="faq-list" data-faq>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-en-1">
-            <span>What payroll information is usually needed before review?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-en-1" hidden>
-            <p>Payroll provider reports, quarterly summaries, wage and tax reports, payment confirmations, and periods needing review are usually helpful. If L&amp;I, ESD, DOR, or IRS correspondence exists, mention the document type in the request.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-en-2">
-            <span>Can you help if prior quarters are unclear?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-en-2" hidden>
-            <p>Prior-quarter records can be reviewed to understand what appears missing, what needs clarification, and which documents may be needed before the next reporting or bookkeeping step.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-en-3">
-            <span>How does payroll connect with QuickBooks bookkeeping?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-en-3" hidden>
-            <p>Payroll activity often affects wage expenses, payroll taxes, reimbursements, contractor payments, and year-end records. Cleaner payroll data can make QuickBooks and tax preparation easier to review.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-en-4">
-            <span>Can L&amp;I or state notices be reviewed as part of the request?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-en-4" hidden>
-            <p>Yes, notices or account letters can be part of the initial context. Financial Stream can review the document type and clarify what supporting records may be needed.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-en-5">
-            <span>Should I send employee SSNs or payroll login details in the first message?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-en-5" hidden>
-            <p>No. Do not send full SSNs, passwords, payroll logins, or highly sensitive payroll details through unsecured messages. Start with the situation, document types, and periods involved.</p>
-          </div>
-        </article>
-      </div>
+      <div class="sb-questions"><details class="sb-question"><summary>What payroll information is usually needed before review?</summary><div id="faq-payroll-li-quarterly-en-1"><p>Payroll provider reports, quarterly summaries, wage and tax reports, payment confirmations, and periods needing review are usually helpful. If L&amp;I, ESD, DOR, or IRS correspondence exists, mention the document type in the request.</p></div></details><details class="sb-question"><summary>Can you help if prior quarters are unclear?</summary><div id="faq-payroll-li-quarterly-en-2"><p>Prior-quarter records can be reviewed to understand what appears missing, what needs clarification, and which documents may be needed before the next reporting or bookkeeping step.</p></div></details><details class="sb-question"><summary>How does payroll connect with QuickBooks bookkeeping?</summary><div id="faq-payroll-li-quarterly-en-3"><p>Payroll activity often affects wage expenses, payroll taxes, reimbursements, contractor payments, and year-end records. Cleaner payroll data can make QuickBooks and tax preparation easier to review.</p></div></details><details class="sb-question"><summary>Can L&amp;I or state notices be reviewed as part of the request?</summary><div id="faq-payroll-li-quarterly-en-4"><p>Yes, notices or account letters can be part of the initial context. Financial Stream can review the document type and clarify what supporting records may be needed.</p></div></details><details class="sb-question"><summary>Should I send employee SSNs or payroll login details in the first message?</summary><div id="faq-payroll-li-quarterly-en-5"><p>No. Do not send full SSNs, passwords, payroll logins, or highly sensitive payroll details through unsecured messages. Start with the situation, document types, and periods involved.</p></div></details></div>
     </div>
   </section>
 
@@ -340,11 +142,11 @@
     <div class="container service-final-cta service-final-cta--navy quickbooks-final-cta">
       <div>
         <div class="eyebrow">Structured request</div>
-        <h2>Start with your Payroll / L&amp;I context.</h2>
+        <h2>Which payroll period needs a closer look?</h2>
         <p>Share which payroll periods need review, what reports or notices you have, and whether the work needs to connect with QuickBooks, quarterly reporting, or tax-ready records.</p>
       </div>
       <div class="service-final-actions">
-        <a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a>
+        <a class="btn btn-primary" href="/contact/#structured-request">Discuss payroll records</a>
       </div>
     </div>
   </section>
@@ -356,7 +158,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Accounting, bookkeeping, payroll, and tax support for small businesses in the U.S.</p></div>
       <nav aria-label="Footer services"><h3 class="footer-title">Services</h3><ul class="footer-links"><li><a href="/services/company-formation.html">Business setup</a></li><li><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a></li><li><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a></li><li><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a></li><li><a href="/services/tax-returns.html">Tax return preparation</a></li><li><a href="/services/financial-consulting.html">Financial consulting</a></li></ul></nav>
-      <nav aria-label="Footer navigation"><h3 class="footer-title">Navigation</h3><ul class="footer-links"><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/blog/">Materials</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+      <nav aria-label="Footer navigation"><h3 class="footer-title">Navigation</h3><ul class="footer-links"><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/blog/">Materials</a></li><li><a href="/contact/">Contact</a></li><li><a href="/start-here/">Start here</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Contact</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/contact/#structured-request">Start a request</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. All rights reserved.</p><nav class="footer-legal" aria-label="Legal links"><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-conditions.html">Terms of Use</a><a href="/sms-consent.html">SMS Consent</a><a href="/ru/services/payroll-li-quarterly.html" hreflang="ru" lang="ru">RU</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/" target="_blank" rel="noopener nofollow" aria-label="Website by ProAI Expert"><span class="fs-studio-label">Website by</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

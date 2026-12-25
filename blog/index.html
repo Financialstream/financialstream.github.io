@@ -33,8 +33,18 @@
 <link rel="stylesheet" href="../assets/css/materials-index-fix.css">
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/fs-night-editorial.css">
+<script defer src="/assets/fs-night-editorial.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-edition-shell.css">
+<link rel="stylesheet" href="/assets/fs-r4-editorial.css">
+<script defer src="/assets/fs-r4-editorial.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+
+<link rel="stylesheet" href="/assets/fs-r4-cover-integration.css">
 </head>
 <body class="proto-body proto-page blog-page blog-materials-page materials-index-page">
+<a class="fs-ed-skip" href="#fs-main-content">Skip to main content</a>
 <div class="proto-bg" aria-hidden="true"></div>
 
 <header class="site-header" data-fs-shared-header>
@@ -43,9 +53,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="/services/">Services</a>
+      <div class="fs-r4-nav-service"><a href="/services/">Services</a><details><summary aria-label="Show all services"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/services/company-formation.html">Business setup</a><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a><a href="/services/tax-returns.html">Tax return preparation</a><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a><a href="/services/financial-consulting.html">Financial consulting</a></div></details></div>
       <a href="/about/">About</a>
       <a href="/blog/" aria-current="page">Materials</a>
+      <a href="/start-here/">Start here</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="header-actions">
@@ -56,9 +67,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav">
     <nav class="site-nav" aria-label="Mobile navigation">
-      <a href="/services/">Services</a>
+      <div class="fs-r4-nav-service"><a href="/services/">Services</a><details><summary aria-label="Show all services"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/services/company-formation.html">Business setup</a><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a><a href="/services/tax-returns.html">Tax return preparation</a><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a><a href="/services/financial-consulting.html">Financial consulting</a></div></details></div>
       <a href="/about/">About</a>
       <a href="/blog/" aria-current="page">Materials</a>
+      <a href="/start-here/">Start here</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="header-actions">
@@ -68,30 +80,19 @@
   </div>
 </header>
 
-<main class="blog-materials-main">
+<main id="fs-main-content" class="blog-materials-main fsx-hub" tabindex="-1">
   <section class="blog-hero section">
     <div class="container blog-hero__grid">
       <div class="blog-hero__copy fade-in">
-        <h1>Materials for clearer bookkeeping, tax, and reporting decisions.</h1>
-        <p class="lead">Practical guides and checklists from Financial Stream to help you understand U.S. bookkeeping, tax preparation, QuickBooks, Sales Tax / DOR, payroll, business setup, and document-readiness topics before you choose the next step.</p>
+        <div class="fsx-masthead">The Financial Stream Journal</div><h1>The working guide to small business finances</h1>
+        <p class="lead">Practical reading for U.S. business owners: reconcile your books, gather the right records, and spot discrepancies before your next filing.</p>
         <div class="blog-hero__actions">
-          <a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a>
+          <a class="btn btn-primary" href="/contact/#structured-request">Describe your situation</a>
           <a class="btn btn-secondary" href="/services/">Compare services</a>
           <a class="blog-hero__text-link" href="/start-here/">Start here</a>
         </div>
       </div>
-      <aside class="blog-hero-card blog-knowledge-visual fade-in" aria-label="Materials index visual">
-        <div class="blog-knowledge-visual__shelf" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="blog-knowledge-visual__panel">
-          <span>Knowledge hub</span>
-          <strong>Guides, checklists, and document-readiness notes</strong>
-          <p>Organized by topic and month so each article remains easy to scan and open.</p>
-        </div>
-      </aside>
+      <a href="/blog/year-end-tax-planning-small-business.html" class="fsx-issue-cover fs-r4-cover" aria-label="Open the guide: How to prepare your small business for the 2027 tax season"><img src="/assets/fs-r4-covers/year-end-tax-planning-small-business.webp" alt="" width="1200" height="675" decoding="async" srcset="/assets/fs-r4-covers/year-end-tax-planning-small-business.webp 1200w" sizes="(max-width: 760px) 94vw, 39vw" class="fs-r4-landscape-cover"><span class="fsx-cover-copy"><span class="fsx-cover-label">On the cover</span><strong>From year-end close to tax season</strong><span class="fsx-cover-link">Read the guide ↗</span></span></a>
     </div>
   </section>
 
@@ -103,14 +104,14 @@
           <p>Use these clusters as a reading map, then browse the full article index below.</p>
         </div>
         <div class="blog-topic-clusters" aria-label="Materials topics">
-          <a href="#article-library-title">Tax preparation</a>
-          <a href="#article-library-title">Bookkeeping</a>
-          <a href="#article-library-title">QuickBooks</a>
-          <a href="#article-library-title">Sales Tax / DOR</a>
-          <a href="#article-library-title">Payroll</a>
-          <a href="#article-library-title">Business setup</a>
-          <a href="#article-library-title">Notices and document readiness</a>
-          <a href="#article-library-title">Updates</a>
+          <a href="#topic-tax-preparation" data-fsx-topic="tax-preparation">Tax preparation</a>
+          <a href="#topic-bookkeeping" data-fsx-topic="bookkeeping">Bookkeeping</a>
+          <a href="#topic-quickbooks" data-fsx-topic="quickbooks">QuickBooks</a>
+          <a href="#topic-sales-tax" data-fsx-topic="sales-tax">Sales Tax / DOR</a>
+          <a href="#topic-payroll" data-fsx-topic="payroll">Payroll</a>
+          <a href="#topic-business-setup" data-fsx-topic="business-setup">Business setup</a>
+          <a href="#topic-notices" data-fsx-topic="notices">Notices and document readiness</a>
+          <a href="#topic-updates" data-fsx-topic="updates">Updates</a>
         </div>
       </div>
     </div>
@@ -120,43 +121,43 @@
     <div class="container">
       <div class="section-heading blog-section-heading">
         <div>
-          <div class="eyebrow">Priority resources</div>
-          <h2 id="featured-guides-title">Featured materials for common first questions.</h2>
+          <div class="eyebrow">Editor’s selection</div>
+          <h2 id="featured-guides-title">From the editors’ desk</h2>
         </div>
       </div>
-      <div class="blog-featured-grid">
-        <a class="blog-article-card blog-article-card--featured" href="/blog/year-end-tax-planning-small-business.html" data-topic="tax-preparation bookkeeping checklists payroll sales-tax" data-category="Tax preparation" data-type="Practical guide" data-language="en" data-featured="true" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Tax preparation &middot; Practical guide &middot; 2026 tax year</span>
-          <h3>How to prepare your small business for the 2027 tax season</h3>
-          <p>Check upcoming deadlines, reconcile your sales and expenses, and gather the documents your tax preparer will need.</p>
-          <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="blog-article-card blog-article-card--featured" href="/blog/us-bookkeeping-small-business.html" data-topic="bookkeeping quickbooks business-setup checklists" data-category="Bookkeeping" data-type="Expert guide" data-read-time="27 min" data-date="2026-08" data-month="August 2026" data-language="en" data-featured="true" data-visual="ledger">
-          <span class="blog-doc-visual blog-doc-visual--ledger" aria-hidden="true"></span>
-          <span class="blog-card-meta">Bookkeeping &middot; Expert guide &middot; 27 min &middot; August 2026</span>
+      <div class="blog-featured-grid fsx-digest">
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-lead" href="/blog/us-bookkeeping-small-business.html" data-topic="bookkeeping quickbooks business-setup checklists" data-category="Bookkeeping" data-type="Expert guide" data-read-time="27 min" data-date="2026-08" data-month="August 2026" data-language="en" data-featured="true" data-visual="ledger">
+          
+          <img src="/assets/fs-r4-covers/us-bookkeeping-small-business.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" class="fsx-entry-photo fs-r4-landscape-cover"><span aria-hidden="true" class="fsx-entry-no">01</span><span class="blog-card-meta">Bookkeeping · Expert guide · 27 min · August 2026</span>
           <h3>Small Business Bookkeeping in the U.S.: How to Build Books You Can Trust</h3>
           <p>A practical owner framework connecting source records, accounting treatment, reconciliations, reports, tax readiness, and decisions.</p>
           <span class="blog-card-cta">Read flagship guide <span aria-hidden="true">→</span></span>
         </a>
-        <a class="blog-article-card blog-article-card--featured" href="/blog/washington-tax-preparation-checklist-2026.html" data-topic="tax-preparation checklists" data-category="Tax preparation" data-type="Checklist" data-read-time="10 min" data-date="2026-03" data-month="March 2026" data-language="en" data-featured="true" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Tax preparation &middot; Checklist &middot; 10 min &middot; March 2026</span>
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-brief" href="/blog/year-end-tax-planning-small-business.html" data-topic="tax-preparation bookkeeping checklists payroll sales-tax" data-category="Tax preparation" data-type="Practical guide" data-language="en" data-featured="true" data-visual="tax">
+          
+          <span aria-hidden="true" class="fsx-entry-no">02</span><span class="blog-card-meta">Tax preparation · Practical guide · 2026 tax year</span>
+          <h3>How to prepare your small business for the 2027 tax season</h3>
+          <p>Check upcoming deadlines, reconcile your sales and expenses, and gather the documents your tax preparer will need.</p>
+          <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-brief" href="/blog/washington-tax-preparation-checklist-2026.html" data-topic="tax-preparation checklists" data-category="Tax preparation" data-type="Checklist" data-read-time="10 min" data-date="2026-03" data-month="March 2026" data-language="en" data-featured="true" data-visual="tax">
+          
+          <span aria-hidden="true" class="fsx-entry-no">03</span><span class="blog-card-meta">Tax preparation · Checklist · 10 min · March 2026</span>
           <h3>Washington Tax Preparation Checklist for Filing</h3>
           <p>Organize tax preparation documents before filing: income records, expenses, QuickBooks reports, payroll, contractors, DOR records, notices, and prior returns.</p>
           <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
         </a>
-        <a class="blog-article-card blog-article-card--featured" href="/blog/seattle-small-business-bookkeeper-services.html" data-topic="bookkeeping quickbooks" data-category="Bookkeeping" data-type="Guide" data-read-time="8 min" data-date="2026-04" data-month="April 2026" data-language="en" data-featured="true" data-visual="bookkeeping">
-          <span class="blog-doc-visual blog-doc-visual--bookkeeping" aria-hidden="true"></span>
-          <span class="blog-card-meta">Bookkeeping &middot; Guide &middot; 8 min &middot; April 2026</span>
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-brief" href="/blog/seattle-small-business-bookkeeper-services.html" data-topic="bookkeeping quickbooks" data-category="Bookkeeping" data-type="Guide" data-read-time="8 min" data-date="2026-04" data-month="April 2026" data-language="en" data-featured="true" data-visual="bookkeeping">
+          
+          <span aria-hidden="true" class="fsx-entry-no">04</span><span class="blog-card-meta">Bookkeeping · Guide · 8 min · April 2026</span>
           <h3>Seattle &amp; Federal Way Bookkeeping Services</h3>
           <p>Bookkeeping support for Seattle, Federal Way, and Washington small businesses, including QuickBooks, cleanup, monthly records, sales tax, payroll, and tax-ready reports.</p>
           <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
         </a>
 
-        <a class="blog-article-card blog-article-card--featured" href="/blog/quickbooks-online-bookkeeping-monthly-close.html" data-topic="quickbooks checklists" data-category="QuickBooks" data-type="Checklist" data-read-time="12 min" data-date="2026-03" data-month="March 2026" data-language="en" data-featured="true" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">QuickBooks &middot; Checklist &middot; 12 min &middot; March 2026</span>
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-brief" href="/blog/quickbooks-online-bookkeeping-monthly-close.html" data-topic="quickbooks checklists" data-category="QuickBooks" data-type="Checklist" data-read-time="12 min" data-date="2026-03" data-month="March 2026" data-language="en" data-featured="true" data-visual="quickbooks">
+          
+          <span aria-hidden="true" class="fsx-entry-no">05</span><span class="blog-card-meta">QuickBooks · Checklist · 12 min · March 2026</span>
           <h3>QuickBooks Online bookkeeping: monthly close checklist (U.S.)</h3>
           <p>A monthly close checklist for bank feeds, reconciliations, categories, reports, and review habits.</p>
           <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
@@ -173,25 +174,25 @@
           <h2 id="article-library-title">Browse practical materials by topic or month.</h2>
         </div>
         <div class="blog-filter-bar" role="toolbar" aria-label="Filter materials by topic">
-          <button type="button" class="blog-filter is-active" data-blog-filter="all" aria-pressed="true">All</button>
-          <button type="button" class="blog-filter" data-blog-filter="bookkeeping" aria-pressed="false">Bookkeeping</button>
-          <button type="button" class="blog-filter" data-blog-filter="quickbooks" aria-pressed="false">QuickBooks</button>
-          <button type="button" class="blog-filter" data-blog-filter="tax-preparation" aria-pressed="false">Tax preparation</button>
-          <button type="button" class="blog-filter" data-blog-filter="sales-tax" aria-pressed="false">Sales tax</button>
-          <button type="button" class="blog-filter" data-blog-filter="payroll" aria-pressed="false">Payroll</button>
-          <button type="button" class="blog-filter" data-blog-filter="business-setup" aria-pressed="false">Business setup</button>
-          <button type="button" class="blog-filter" data-blog-filter="financial-consulting" aria-pressed="false">Financial consulting</button>
-          <button type="button" class="blog-filter" data-blog-filter="updates" aria-pressed="false">Updates</button>
-          <button type="button" class="blog-filter" data-blog-filter="checklists" aria-pressed="false">Checklists</button>
-        </div>
-      </div>
+          <button type="button" class="blog-filter is-active" data-blog-filter="all" aria-pressed="true" id="topic-all">All</button>
+          <button type="button" class="blog-filter" data-blog-filter="bookkeeping" aria-pressed="false" id="topic-bookkeeping">Bookkeeping</button>
+          <button type="button" class="blog-filter" data-blog-filter="quickbooks" aria-pressed="false" id="topic-quickbooks">QuickBooks</button>
+          <button type="button" class="blog-filter" data-blog-filter="tax-preparation" aria-pressed="false" id="topic-tax-preparation">Tax preparation</button>
+          <button type="button" class="blog-filter" data-blog-filter="sales-tax" aria-pressed="false" id="topic-sales-tax">Sales tax</button>
+          <button type="button" class="blog-filter" data-blog-filter="payroll" aria-pressed="false" id="topic-payroll">Payroll</button>
+          <button type="button" class="blog-filter" data-blog-filter="business-setup" aria-pressed="false" id="topic-business-setup">Business setup</button>
+          <button type="button" class="blog-filter" data-blog-filter="financial-consulting" aria-pressed="false" id="topic-financial-consulting">Financial consulting</button>
+          <button type="button" class="blog-filter" data-blog-filter="updates" aria-pressed="false" id="topic-updates">Updates</button>
+          <button type="button" class="blog-filter" data-blog-filter="checklists" aria-pressed="false" id="topic-checklists">Checklists</button>
+        <button type="button" class="blog-filter" data-blog-filter="notices" aria-pressed="false" id="topic-notices">Notices</button></div>
+      <p class="fsx-result" data-fsx-results aria-live="polite"></p></div>
 
       <div class="blog-month-section" data-blog-month>
         <h3>2026 year-end tax planning</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/blog/year-end-tax-planning-small-business.html" data-topic="tax-preparation bookkeeping checklists payroll sales-tax" data-category="Tax preparation" data-type="Practical guide" data-language="en" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Tax preparation &middot; Practical guide &middot; 2026 tax year</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/year-end-tax-planning-small-business.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Tax preparation · Practical guide · 2026 tax year</span>
           <h4>How to prepare your small business for the 2027 tax season</h4>
           <p>Check upcoming deadlines, reconcile your sales and expenses, and gather the documents your tax preparer will need.</p>
           <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
@@ -203,8 +204,8 @@
         <h3>August 2026</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/blog/us-bookkeeping-small-business.html" data-topic="bookkeeping quickbooks business-setup checklists" data-category="Bookkeeping" data-type="Expert guide" data-read-time="27 min" data-date="2026-08" data-month="August 2026" data-language="en" data-featured="true" data-visual="ledger">
-            <span class="blog-doc-visual blog-doc-visual--ledger" aria-hidden="true"></span>
-            <span class="blog-card-meta">Bookkeeping &middot; Expert guide &middot; 27 min &middot; August 2026</span>
+            <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/us-bookkeeping-small-business.webp" width="1200" height="675" loading="lazy" decoding="async">
+            <span class="blog-card-meta">Bookkeeping · Expert guide · 27 min · August 2026</span>
             <h4>Small Business Bookkeeping in the U.S.: How to Build Books You Can Trust</h4>
             <p>A practical control model for checking source records, accounting treatment, reconciliations, reports, tax readiness, and owner decisions.</p>
             <span class="blog-card-cta">Read flagship guide <span aria-hidden="true">→</span></span>
@@ -215,9 +216,9 @@
       <div class="blog-month-section" data-blog-month>
         <h3>June 2026</h3>
         <div class="blog-article-grid">
-          <a class="blog-article-card" href="/blog/irs-notice-missed-tax-deadline-2026.html" data-topic="tax-preparation updates quickbooks checklists" data-category="IRS notice" data-type="Guide" data-read-time="12 min" data-date="2026-06" data-month="June 2026" data-language="en" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">IRS notice &middot; Guide &middot; 12 min &middot; June 2026</span>
+          <a class="blog-article-card" href="/blog/irs-notice-missed-tax-deadline-2026.html" data-topic="tax-preparation updates quickbooks checklists notices" data-category="IRS notice" data-type="Guide" data-read-time="12 min" data-date="2026-06" data-month="June 2026" data-language="en" data-featured="false" data-visual="tax">
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/irs-notice-missed-tax-deadline-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">IRS notice · Guide · 12 min · June 2026</span>
             <h4>IRS Notice or Missed Tax Deadline in 2026: What to Do and What Documents to Prepare</h4>
             <p>What to check in an IRS notice, what to do after a missed filing deadline, and what documents to prepare before the next step.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
@@ -229,8 +230,8 @@
         <h3>May 2026</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/blog/seattle-bo-tax-changes-2026.html" data-topic="sales-tax tax-preparation updates bookkeeping quickbooks" data-category="Seattle B&amp;O" data-type="Update" data-read-time="8 min" data-date="2026-05" data-month="May 2026" data-language="en" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Seattle B&amp;O &middot; Update &middot; 8 min &middot; May 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-bo-tax-changes-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Seattle B&amp;O · Update · 8 min · May 2026</span>
             <h4>Seattle B&amp;O Tax 2026: $2 Million Threshold, Standard Deduction, and Filing Prep</h4>
             <p>What the new Seattle B&amp;O threshold and standard deduction mean for filing awareness, classifications, and bookkeeping preparation.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
@@ -242,22 +243,22 @@
         <h3>April 2026</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/blog/seattle-small-business-bookkeeper-services.html" data-topic="bookkeeping quickbooks" data-category="Bookkeeping" data-type="Guide" data-read-time="8 min" data-date="2026-04" data-month="April 2026" data-language="en" data-featured="false" data-visual="bookkeeping">
-          <span class="blog-doc-visual blog-doc-visual--bookkeeping" aria-hidden="true"></span>
-          <span class="blog-card-meta">Bookkeeping &middot; Guide &middot; 8 min &middot; April 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-small-business-bookkeeper-services.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Bookkeeping · Guide · 8 min · April 2026</span>
             <h4>Seattle &amp; Federal Way Bookkeeping Services</h4>
             <p>Bookkeeping support for Seattle, Federal Way, and Washington small businesses, including QuickBooks, cleanup, monthly records, sales tax, payroll, and tax-ready reports.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/blog/seattle-tax-return-guide.html" data-topic="tax-preparation" data-category="Tax preparation" data-type="Guide" data-read-time="8 min" data-date="2026-04" data-month="April 2026" data-language="en" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Tax preparation &middot; Guide &middot; 8 min &middot; April 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-tax-return-guide.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Tax preparation · Guide · 8 min · April 2026</span>
             <h4>Seattle Tax Return Preparation</h4>
             <p>Tax preparation support for Seattle, Federal Way, and Washington clients: documents, QuickBooks cleanup, payroll, sales tax records, and filing readiness.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/blog/sales-tax-2026.html" data-topic="sales-tax" data-category="Sales tax" data-type="Guide" data-read-time="8 min" data-date="2026-04" data-month="April 2026" data-language="en" data-featured="false" data-visual="sales-tax">
-          <span class="blog-doc-visual blog-doc-visual--sales-tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Sales tax &middot; Guide &middot; 8 min &middot; April 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/sales-tax-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Sales tax · Guide · 8 min · April 2026</span>
             <h4>Sales Tax Reporting for Small Businesses</h4>
             <p>Organize sales reports, taxable sales, QuickBooks records, DOR filings, payment confirmations, and cleanup support before sales tax reporting.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
@@ -269,22 +270,22 @@
         <h3>March 2026</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/blog/us-tax-return-preparation.html" data-topic="tax-preparation checklists" data-category="Tax preparation" data-type="Guide" data-read-time="12 min" data-date="2026-03" data-month="March 2026" data-language="en" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Tax preparation &middot; Guide &middot; 12 min &middot; March 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/us-tax-return-preparation.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Tax preparation · Guide · 12 min · March 2026</span>
             <h4>U.S. Tax Return Preparation</h4>
             <p>What documents to organize before filing, including income, expenses, payroll, QuickBooks records, prior returns, and cleanup needs.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/blog/quickbooks-online-bookkeeping-monthly-close.html" data-topic="quickbooks checklists" data-category="QuickBooks" data-type="Checklist" data-read-time="12 min" data-date="2026-03" data-month="March 2026" data-language="en" data-featured="false" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">QuickBooks &middot; Checklist &middot; 12 min &middot; March 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/quickbooks-online-bookkeeping-monthly-close.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">QuickBooks · Checklist · 12 min · March 2026</span>
             <h4>QuickBooks Online bookkeeping: monthly close checklist (U.S.)</h4>
             <p>A calm monthly workflow for reconciliations, categories, reports, and review questions.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/blog/washington-tax-preparation-checklist-2026.html" data-topic="tax-preparation checklists" data-category="Tax preparation" data-type="Checklist" data-read-time="10 min" data-date="2026-03" data-month="March 2026" data-language="en" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Tax preparation &middot; Checklist &middot; 10 min &middot; March 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/washington-tax-preparation-checklist-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Tax preparation · Checklist · 10 min · March 2026</span>
             <h4>Washington Tax Preparation Checklist for Filing</h4>
             <p>Organize tax preparation documents before filing: income records, expenses, QuickBooks reports, payroll, contractors, DOR records, notices, and prior returns.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
@@ -296,29 +297,29 @@
         <h3>February 2026</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/blog/seattle-quickbooks-bookkeeping.html" data-topic="quickbooks guides" data-category="Guide" data-type="Guide" data-read-time="10 min" data-date="2026-02" data-month="February 2026" data-language="en" data-featured="false" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">QuickBooks &middot; Guide &middot; 10 min &middot; February 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-quickbooks-bookkeeping.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">QuickBooks · Guide · 10 min · February 2026</span>
             <h4>Seattle QuickBooks Bookkeeping</h4>
             <p>QuickBooks bookkeeping for Seattle small businesses: organize income, expenses, cleanup, monthly records, sales tax, payroll, and tax-ready books.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/blog/washington-bookkeeping-quickbooks.html" data-topic="washington bookkeeping quickbooks" data-category="Bookkeeping" data-type="Guide" data-read-time="12 min" data-date="2026-02" data-month="February 2026" data-language="en" data-featured="false" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">Bookkeeping &middot; Guide &middot; 12 min &middot; February 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/washington-bookkeeping-quickbooks.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Bookkeeping · Guide · 12 min · February 2026</span>
             <h4>Washington Bookkeeping and QuickBooks Records</h4>
             <p>Organize Washington bookkeeping records in QuickBooks, including income, expenses, DOR records, sales tax, payroll, contractor payments, cleanup, and tax-ready books.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/blog/payroll-2026.html" data-topic="payroll checklists" data-category="Payroll" data-type="Guide" data-read-time="11 min" data-date="2026-02" data-month="February 2026" data-language="en" data-featured="false" data-visual="payroll">
-          <span class="blog-doc-visual blog-doc-visual--payroll" aria-hidden="true"></span>
-          <span class="blog-card-meta">Payroll &middot; Guide &middot; 11 min &middot; February 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/payroll-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Payroll · Guide · 11 min · February 2026</span>
             <h4>Payroll Records and Quarterly Filing</h4>
             <p>Organize employee records, contractor records, payroll summaries, payment confirmations, quarterly filing support, and bookkeeping review.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
           </a>
-          <a class="blog-article-card" href="/blog/us-tax-return-prep-remote-checklist.html" data-topic="tax-preparation" data-category="Tax preparation" data-type="Guide" data-read-time="11 min" data-date="2026-02" data-month="February 2026" data-language="en" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Tax preparation &middot; Guide &middot; 11 min &middot; February 2026</span>
+          <a class="blog-article-card" href="/blog/us-tax-return-prep-remote-checklist.html" data-topic="tax-preparation notices" data-category="Tax preparation" data-type="Guide" data-read-time="11 min" data-date="2026-02" data-month="February 2026" data-language="en" data-featured="false" data-visual="tax">
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/us-tax-return-prep-remote-checklist.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Tax preparation · Guide · 11 min · February 2026</span>
             <h4>Remote Tax Return Preparation Checklist</h4>
             <p>Prepare for remote tax return preparation with organized income records, expenses, QuickBooks reports, payroll, notices, and prior returns.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
@@ -331,28 +332,28 @@
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/start-here/" data-topic="business-setup bookkeeping tax-preparation payroll sales-tax checklists" data-category="Start here" data-type="Guide" data-read-time="4 min" data-date="2026-01" data-month="January 2026" data-language="en" data-featured="false" data-visual="consulting">
           <span class="blog-doc-visual blog-doc-visual--consulting" aria-hidden="true"></span>
-          <span class="blog-card-meta">Start here &middot; Guide &middot; 4 min &middot; January 2026</span>
+          <span class="blog-card-meta">Start here · Guide · 4 min · January 2026</span>
             <h4>Start here with Financial Stream</h4>
             <p>Choose the closest situation, see what to prepare, and get a clear first step.</p>
             <span class="blog-card-cta">Open material <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/blog/irs-2026-inflation-adjustments.html" data-topic="tax-preparation financial-consulting updates" data-category="Tax preparation" data-type="IRS update" data-read-time="6 min" data-date="2026-01" data-month="January 2026" data-language="en" data-featured="false" data-visual="consulting">
-          <span class="blog-doc-visual blog-doc-visual--consulting" aria-hidden="true"></span>
-          <span class="blog-card-meta">Tax preparation &middot; IRS update &middot; 6 min &middot; January 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/irs-2026-inflation-adjustments.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Tax preparation · IRS update · 6 min · January 2026</span>
             <h4>IRS 2026 Inflation Adjustments: What to Review Before Tax Filing</h4>
             <p>IRS 2026 inflation adjustments may affect tax brackets, standard deduction amounts, credits, and planning assumptions. Learn what to review before filing.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/blog/quickbooks-healthy-books.html" data-topic="quickbooks" data-category="Guide" data-type="Guide" data-read-time="10 min" data-date="2026-01" data-month="January 2026" data-language="en" data-featured="false" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">QuickBooks &middot; Guide &middot; 10 min &middot; January 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/quickbooks-healthy-books.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">QuickBooks · Guide · 10 min · January 2026</span>
             <h4>QuickBooks Healthy Books</h4>
             <p>Keep QuickBooks records clean with practical habits for bank feeds, categories, receipts, old balances, cleanup signs, and tax-ready books.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/blog/seattle-area-accountant-bookkeeper.html" data-topic="bookkeeping tax-preparation payroll sales-tax" data-category="Bookkeeping" data-type="Guide" data-read-time="9 min" data-date="2026-01" data-month="January 2026" data-language="en" data-featured="false" data-visual="bookkeeping">
-          <span class="blog-doc-visual blog-doc-visual--bookkeeping" aria-hidden="true"></span>
-          <span class="blog-card-meta">Bookkeeping &middot; Guide &middot; 9 min &middot; January 2026</span>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-area-accountant-bookkeeper.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Bookkeeping · Guide · 9 min · January 2026</span>
             <h4>Seattle Area Bookkeeper or Accountant</h4>
             <p>Not sure whether you need a bookkeeper, accountant, tax preparer, payroll, sales tax, or cleanup support? Learn how to choose the right first step.</p>
             <span class="blog-card-cta">Read material <span aria-hidden="true">→</span></span>
@@ -366,11 +367,11 @@
   <section class="blog-contact-section fade-in" aria-labelledby="blog-contact-title">
     <div class="container blog-contact-strip blog-contact-strip--dark">
       <div>
-        <h2 id="blog-contact-title">Need help applying this to your situation?</h2>
-        <p>Share the context, service area, year or period, and what feels unclear. Financial Stream can help route the next practical step.</p>
+        <h2 id="blog-contact-title">Have a question about your own business?</h2>
+        <p>Tell us the question, the period and what you already know. Financial Stream can help identify the next step. Please leave sensitive data and actual documents out of the first message.</p>
       </div>
       <div class="blog-contact-actions">
-        <a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a>
+        <a class="btn btn-primary" href="/contact/#structured-request">Describe your situation</a>
         <a class="btn btn-secondary" href="/services/">Compare services</a>
       </div>
     </div>
@@ -383,7 +384,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Accounting, bookkeeping, payroll, and tax support for small businesses in the U.S.</p></div>
       <nav aria-label="Footer services"><h3 class="footer-title">Services</h3><ul class="footer-links"><li><a href="/services/company-formation.html">Business setup</a></li><li><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a></li><li><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a></li><li><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a></li><li><a href="/services/tax-returns.html">Tax return preparation</a></li><li><a href="/services/financial-consulting.html">Financial consulting</a></li></ul></nav>
-      <nav aria-label="Footer navigation"><h3 class="footer-title">Navigation</h3><ul class="footer-links"><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/blog/">Materials</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+      <nav aria-label="Footer navigation"><h3 class="footer-title">Navigation</h3><ul class="footer-links"><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/blog/">Materials</a></li><li><a href="/contact/">Contact</a></li><li><a href="/start-here/">Start here</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Contact</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/contact/#structured-request">Start a request</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. All rights reserved.</p><nav class="footer-legal" aria-label="Legal links"><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-conditions.html">Terms of Use</a><a href="/sms-consent.html">SMS Consent</a><a href="/ru/blog/" hreflang="ru" lang="ru">RU</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/" target="_blank" rel="noopener nofollow" aria-label="Website by ProAI Expert"><span class="fs-studio-label">Website by</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

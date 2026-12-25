@@ -1,0 +1,86 @@
+/* Company-first Contact, R5.1 only. Real contact routes and original form fields. */
+.r4-contact-page .r4-contact-hero .r4-layout{align-items:center;grid-template-columns:minmax(0,.95fr) minmax(0,1.12fr)}
+.r4-contact-page .r4-contact-hero{padding-block:clamp(35px,5.4vw,75px)}
+.r4-contact-page .r4-contact-hero .r4-layout>div:first-child{padding-top:0;min-width:0}
+.r4-contact-page figure.r51-contact-visual{min-width:0;display:grid;width:100%;margin:0;gap:0}
+.r51-optical-stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1100/820;background:#ecf0f2;border:1px solid #d3dfe4;border-radius:12px 12px 0 0;box-shadow:0 20px 50px -32px #183e5b44}
+.r51-optical-stage img{display:block;width:100%;height:100%;object-fit:cover}
+.r51-optical-stage:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 1px 1px #fff,inset 0 -1px 1px #8ca9b32e}
+.r51-optical-light{position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,transparent 20%,#fff1 37%,#fff5 49%,transparent 66%);opacity:0}
+.r51-contact-visual figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;border-top:1px solid #87adb9;padding:.9rem 1px 0}
+.r51-contact-visual figcaption strong{font:750 .79rem/1.35 Inter,Arial,sans-serif;letter-spacing:.105em;color:#33596c}
+.r51-contact-visual figcaption span{font:450 .9rem/1.4 Inter,Arial,sans-serif;color:#526c78}
+.r51-choice-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:end;gap:clamp(20px,4vw,64px);margin-bottom:clamp(28px,4vw,45px)}
+.r51-choice-intro h2{max-width:18ch}
+.r51-choice-intro .r51-choice-deck{font-size:clamp(1rem,1.4vw,1.15rem);line-height:1.55;max-width:47ch}
+.r51-channels{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1.13fr);grid-template-areas:"message request" "message calendar";gap:0;background:#f9fcfc;border:1px solid #cedde1;border-radius:12px;overflow:hidden;min-width:0}
+.r51-channel{min-width:0;display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px 14px;padding:clamp(22px,3.4vw,46px);align-items:start}
+.r51-channel-head{display:flex;flex-direction:column;gap:12px;color:#4c7387}
+.r51-channel-head>span{font:650 .69rem/1.4 Inter,Arial,sans-serif;letter-spacing:.07em;color:inherit;overflow-wrap:break-word}
+.r51-channel-head .r51-glyph{width:44px;height:44px;max-width:100%;margin-bottom:5px}
+.r51-channel-content{min-width:0}
+.r4-contact-page .r51-channel h3{font-size:clamp(1.45rem,2.2vw,2.2rem);letter-spacing:-.038em;line-height:1.11;text-wrap:balance}
+.r51-channel p{margin-top:.8rem!important;font-size:1rem;line-height:1.58}
+.r51-channel :is(.r4-primary,.r4-secondary){margin-top:1.15rem;max-width:100%;overflow-wrap:break-word;text-align:center}
+.r51-channel--message{grid-area:message;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;align-content:center;background:radial-gradient(ellipse at 15% 8%,#fff,transparent 58%),linear-gradient(146deg,#e2edf2,#edf5f5 56%,#dcebef);border-right:1px solid #b9cfd9}
+.r51-channel--message .r51-channel-head{display:grid;grid-template-columns:minmax(60px,auto) 1fr;align-items:center;gap:14px}
+.r51-channel--message .r51-channel-head .r51-glyph{width:76px;height:76px;margin-bottom:0;color:#27697c;padding:13px;background:linear-gradient(140deg,#fff8,#eaf3f6);border:1px solid #91b8c70f;border-radius:50%;box-shadow:0 12px 28px -14px #28546a55}
+.r51-channel--message .r51-channel-head>span{max-width:none;font-size:.76rem}
+.r51-channel--message .r51-channel-content{padding:1.1rem 0 .5rem;max-width:46ch}
+.r4-contact-page .r51-channel--message h3{font-size:clamp(2rem,3.1vw,3.05rem)}
+.r51-channel--message .r51-channel-sub{font-size:.88rem;color:#406674!important}
+.r51-channel--request{grid-area:request;background:#fbfdfd;border-bottom:1px solid #c4d5dd}
+.r51-channel--request .r51-channel-head{color:#456b83}
+.r51-channel--calendar{grid-area:calendar;background:linear-gradient(130deg,#fff,#f1f6f4)}
+.r51-channel--calendar .r51-channel-head{color:#456f66}
+.r51-records{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(14px,4vw,54px);align-items:start;margin-top:clamp(21px,3vw,39px);padding:clamp(18px,2.4vw,30px) 0;border-top:1px solid #c6d4d7;border-bottom:1px solid #c6d4d7}
+.r51-records-lead{display:grid;grid-template-columns:42px minmax(0,1fr);gap:15px;align-items:start}
+.r51-records .r51-glyph{width:42px;height:42px;color:#52717b}
+.r51-records h3{font-size:clamp(1.1rem,1.6vw,1.4rem)}
+.r51-records p{margin-top:.45rem;font-size:.94rem;line-height:1.55;max-width:52ch}
+.r51-records>div:last-child>p{margin-top:0;color:#425b61}
+.r51-records>div:last-child>a{margin-top:.45rem;font-size:.92rem;text-align:left}
+.r51-direct{display:flex;flex-wrap:wrap;align-items:center;gap:6px clamp(16px,3.4vw,36px);margin-top:1.2rem}
+.r51-direct strong{font:700 .84rem/1.4 Inter,Arial,sans-serif;text-transform:uppercase;color:#526e7c;letter-spacing:.05em}
+.r51-direct a{display:inline-flex;align-items:center;min-height:44px;color:#1f566b;text-decoration:underline;text-underline-offset:.24em;font:650 .95rem/1.4 Inter,Arial,sans-serif;overflow-wrap:anywhere}
+.r4-contact-page .r4-form-layout .contact-form-card{gap:14px 16px;padding:clamp(18px,2.7vw,35px);min-width:0}
+.r4-contact-page .r4-form-layout .contact-field{min-width:0;gap:6px}
+.r4-contact-page .r4-form-layout .field-error:empty{display:none}
+.r4-contact-page .r4-form-layout .contact-field :is(input:not(.hp-field),select,textarea),.r4-contact-page .r4-form-layout :is(.contact-checkbox,.contact-legal-note,.contact-submit){max-width:100%}
+.r4-contact-page .contact-form-card .contact-checkbox span{text-wrap:pretty}
+.r4-contact-page .r4-form-layout .contact-field #r4-phone-hint{line-height:1.45;font-size:.8rem;color:#4c6876}
+.r4-contact-page .r4-form-layout .contact-checkbox{font-weight:450;gap:9px}
+.r4-contact-page .r4-form-layout .contact-submit{min-width:0}
+.r4-contact-page .r4-form-layout .r4-form-intro h2{max-width:17ch}
+@media(prefers-reduced-motion:no-preference){
+ .r51-optical-stage img{animation:r51-photo .75s cubic-bezier(.18,.76,.22,1) both}
+ .r51-optical-light{animation:r51-sheen 1.3s ease-out .17s both}
+ .r51-channels.revealed .r51-channel-head{animation:r51-head .58s cubic-bezier(.18,.8,.2,1) both}
+ .r51-channels.revealed .r51-channel--request .r51-channel-head{animation-delay:.13s}
+ .r51-channels.revealed .r51-channel--calendar .r51-channel-head{animation-delay:.26s}
+ @keyframes r51-photo{from{opacity:.7;transform:translateY(15px) scale(1.045)}to{opacity:1;transform:none}}
+ @keyframes r51-sheen{0%{opacity:0;transform:translateX(-100%)}40%{opacity:.7}to{opacity:0;transform:translateX(100%)}}
+ @keyframes r51-head{from{opacity:.55;transform:translateY(15px)}to{opacity:1;transform:none}}
+}
+@media(max-width:860px){
+ .r4-contact-page .r4-contact-hero .r4-layout{grid-template-columns:minmax(0,1fr);gap:1.6rem}
+ .r4-contact-page figure.r51-contact-visual{max-width:640px;margin-inline:auto}
+ .r51-choice-intro,.r51-records{grid-template-columns:minmax(0,1fr)}
+ .r51-channels{grid-template-columns:minmax(0,1fr);grid-template-areas:"message" "request" "calendar"}
+ .r51-channel--message{border-right:0;border-bottom:1px solid #c4d5dd}
+ .r51-channel--message .r51-channel-content{padding-top:.25rem;max-width:none}
+}
+@media(max-width:560px){
+ .r4-contact-page .r4-contact-hero{padding-block:27px 32px}
+ .r4-contact-page .r51-contact-visual figcaption{gap:4px}
+ .r51-contact-visual figcaption span{font-size:.82rem}
+ .r51-channel{grid-template-columns:minmax(0,1fr);gap:12px;padding:20px}
+ .r51-channel-head,.r51-channel--message .r51-channel-head{display:flex;flex-direction:row;align-items:center;gap:12px}
+ .r51-channel-head .r51-glyph,.r51-channel--message .r51-channel-head .r51-glyph{width:43px;height:43px;margin-bottom:0;padding:0;border:0;background:none;box-shadow:none;border-radius:0}
+ .r4-contact-page .r51-channel--message h3{font-size:1.9rem}
+ .r51-records-lead{grid-template-columns:36px minmax(0,1fr);gap:10px}
+ .r51-records .r51-glyph{width:36px;height:36px}
+ .r51-direct{display:grid;gap:6px}
+ .r4-contact-page .r4-form-layout .contact-form-card{grid-template-columns:minmax(0,1fr);padding:16px;gap:13px}
+ .r4-contact-page .r4-form-layout .contact-field select{min-width:0;text-overflow:ellipsis}
+}

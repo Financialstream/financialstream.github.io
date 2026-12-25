@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
@@ -32,8 +32,19 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-night-services-b.css">
+<link rel="stylesheet" href="/assets/css/fs-r4-b-scenes.css">
+<script defer src="/assets/js/fs-r4-b-scenes.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://financialstreamllc.com/ru/services/payroll-li-quarterly.html#service","name":"Зарплатные документы и L&I","description":"Соберите ведомости, подтверждения платежей и письма L&I штата Вашингтон для квартальной сверки.","url":"https://financialstreamllc.com/ru/services/payroll-li-quarterly.html","provider":{"@type":"Organization","name":"Financial Stream LLC","url":"https://financialstreamllc.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://financialstreamllc.com/ru/"},{"@type":"ListItem","position":2,"name":"Услуги","item":"https://financialstreamllc.com/ru/services/"},{"@type":"ListItem","position":3,"name":"Зарплатные документы и L&I","item":"https://financialstreamllc.com/ru/services/payroll-li-quarterly.html"}]}]}</script>
+<link rel="stylesheet" href="/assets/css/fs-edition-shell.css">
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-hero.css">
+<link rel="stylesheet" href="/assets/css/fs-r5-service-motion.css">
+<script defer src="/assets/js/fs-r5-service-motion.js"></script>
 </head>
-<body class="proto-body proto-page service-page service-page--deep service-page--payroll-hero">
+<body class="sb-page sb-type-pay proto-body proto-page service-page service-page--deep service-page--payroll-hero">
+<a class="fs-ed-skip" href="#fs-main-content">К основному содержанию</a>
 <div class="proto-bg" aria-hidden="true"></div>
 
 <header class="site-header" data-fs-shared-header>
@@ -42,9 +53,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Основная навигация RU">
-      <a href="/ru/services/" aria-current="location">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/" aria-current="location">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html" aria-current="page">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -55,9 +67,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav-ru">
     <nav class="site-nav" aria-label="Мобильная навигация RU">
-      <a href="/ru/services/" aria-current="location">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/" aria-current="location">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html" aria-current="page">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -67,15 +80,15 @@
   </div>
 </header>
 
-<main class="payroll-service-main">
+<main id="fs-main-content" class="payroll-service-main" tabindex="-1">
   <section class="service-hero section">
     <div class="container service-hero__grid">
       <div class="service-hero__copy fade-in">
-        <div class="eyebrow">Payroll / L&amp;I отчётность</div>
-        <h1>Payroll и L&amp;I: порядок в данных для квартальной отчётности.</h1>
-        <p class="lead">Financial Stream помогает малому бизнесу упорядочить payroll-данные, квартальные отчёты, информацию по L&amp;I и связь с учётом, чтобы следующий шаг был понятнее.</p>
+        <div class="eyebrow">Зарплатные документы · Вашингтон</div>
+        <h1>Зарплатная и квартальная отчётность в Вашингтоне.</h1>
+        <p class="lead">Сопоставим зарплатные ведомости, платежи и документы L&amp;I, чтобы выяснить, что готово к проверке и чего не хватает.</p>
         <div class="btn-group">
-          <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a>
+          <a class="btn btn-primary" href="/ru/contact/#structured-request">Обсудить отчётность</a>
           <a class="btn btn-secondary" href="#what-to-prepare">Что подготовить</a>
         </div>
       </div>
@@ -101,238 +114,27 @@
     </div>
   </section>
 
-  <section class="service-context-strip fade-in" aria-label="Контекст услуги">
-    <div class="container service-context-strip__inner">
-      <span>Онлайн по США</span>
-      <span>QuickBooks Online</span>
-      <span>Русский / English</span>
-      <span>Понятные следующие шаги</span>
-    </div>
-  </section>
-
-  <section class="section service-detail-section quickbooks-state-section fade-in" aria-labelledby="payroll-state-title">
-    <div class="container quickbooks-control-grid">
-      <div class="section-heading quickbooks-section-heading">
-        <div class="eyebrow">Payroll-ситуация</div>
-        <h2 id="payroll-state-title">Когда payroll-данные есть, но картина по отчётности не до конца понятна.</h2>
-        <p>Вопросы по payroll часто начинаются с разрозненных документов: отчёты провайдера, прошлые кварталы, уведомления по L&amp;I или state, подтверждения платежей и данные QuickBooks, которые нужно связать перед следующим шагом.</p>
+  <nav class="sb-index" aria-label="На этой странице"><div class="sb-inner"><span>Об услуге</span><a href="#quarter-ledger">Пример</a><a href="#what-to-prepare">Что подготовить</a><a href="#service-faq-title">Вопросы</a></div></nav><section class="sb-lab sb-cal br4-lab br4-pay" id="quarter-ledger" data-br4-step="0">
+    <span id="payroll-state-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner">
+       <header class="sb-head br4-chapter"><div class="sb-kicker">Квартальная сверка · наглядный пример</div><h2>Три месяца складываются в квартал.</h2><p>На примере регистра видно, как накапливаются записи и где нужна проверка L&amp;I. На компьютере этапы меняются при прокрутке, переключатели доступны на любом экране. Это не расчёт зарплаты и не подача отчётов.</p></header>
+       <div class="br4-track" data-br4-track>
+          <div class="br4-stage"><div class="br4-stage-frame">
+          <div class="br4-art br4-cal-art" aria-hidden="true">
+      <div class="br4-grid-floor"></div><div class="br4-calendar"><div class="br4-register-meta"><span>РЕГИСТР · УЧЕБНЫЙ ПРИМЕР</span><b>Q1</b></div><div class="br4-months"><div class="br4-month" data-lit="0"><small>01</small><b>Янв</b><div class="br4-reg-row"><span>Ведомость</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Платёж</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Учёт</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div></div><div class="br4-month" data-lit="1"><small>02</small><b>Фев</b><div class="br4-reg-row"><span>Ведомость</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Платёж</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Учёт</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div></div><div class="br4-month" data-lit="2"><small>03</small><b>Мар</b><div class="br4-reg-row"><span>Ведомость</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Платёж</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div><div class="br4-reg-row"><span>Учёт</span><div class="br4-reg-bars"><i></i><i></i><i></i></div></div></div></div><div class="br4-rail"><i></i><i></i><i></i><b></b></div></div>
+      <div class="br4-quarter-sum"><span>СВОДКА КВАРТАЛА</span><strong>01 — 03</strong><div class="br4-rail-marks"><i></i><i></i><i></i></div><div class="br4-checkpoint"><i>✓</i><div><b>L&amp;I / ESD</b><small>Отдельно от IRS</small></div></div></div>
       </div>
-      <div class="quickbooks-recognition-grid">
-        <article class="quickbooks-signal-card"><span>01</span><p>Payroll-отчёты есть, но квартал сложно проверить.</p></article>
-        <article class="quickbooks-signal-card"><span>02</span><p>Нужно понять контекст писем от L&amp;I, ESD, DOR или IRS.</p></article>
-        <article class="quickbooks-signal-card"><span>03</span><p>Данные по сотрудникам или contractors требуют более понятной документальной базы.</p></article>
-        <article class="quickbooks-signal-card"><span>04</span><p>Payroll нужно связать с учётом в QuickBooks.</p></article>
-        <article class="quickbooks-signal-card"><span>05</span><p>Перед W-2, 1099 или налоговой подготовкой нужны более аккуратные payroll-документы.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft quickbooks-work-section fade-in" aria-labelledby="payroll-records-title">
-    <div class="container quickbooks-work-grid">
-      <article class="quickbooks-work-card quickbooks-work-card--cleanup">
-        <div class="eyebrow">Review payroll-документов</div>
-        <h2 id="payroll-records-title">Начинаем с документов, которые стоят за кварталом.</h2>
-        <p>Поддержка по payroll начинается с понимания, какие данные уже есть и какие периоды требуют внимания. Это могут быть отчёты payroll-провайдера, wage/tax summaries, подтверждения платежей, данные по сотрудникам или contractors и вопросы по прошлым кварталам.</p>
-        <ul class="service-clean-list">
-          <li>Отчёты payroll-провайдера и summaries</li>
-          <li>Wage, tax, W-2 или 1099 контекст</li>
-          <li>Подтверждения платежей и прошлые отчёты</li>
-          <li>Периоды, которые нужно проверить или уточнить</li>
-        </ul>
-      </article>
-      <article class="quickbooks-work-card">
-        <div class="eyebrow">Квартальная отчётность</div>
-        <h2>Данные лучше собрать до следующего отчётного шага.</h2>
-        <p>Квартальную payroll-отчётность проще разбирать, когда wages, payroll taxes, платежи, информация по state-аккаунтам и предыдущая переписка собраны в понятную рабочую последовательность.</p>
-        <div class="quickbooks-rhythm-list" aria-label="Ритм квартальной payroll-отчётности">
-          <span>Данные</span>
-          <span>Квартал</span>
-          <span>L&amp;I</span>
-          <span>Учёт</span>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section quickbooks-reports-section fade-in" aria-labelledby="payroll-context-title">
-    <div class="container service-detail-grid">
-      <article class="service-panel service-panel--wide">
-        <div class="eyebrow">L&amp;I / state контекст</div>
-        <h2 id="payroll-context-title">Payroll-документы часто нужно связать с state-контекстом.</h2>
-        <p class="quickbooks-panel-copy">Для бизнеса в Washington данные L&amp;I или ESD могут влиять на review payroll-документов. Financial Stream помогает упорядочить уведомления, информацию по аккаунтам, прошлую переписку и документальную базу, чтобы следующий шаг был понятнее.</p>
-      </article>
-      <article class="service-panel">
-        <div class="eyebrow">Связанные аккаунты</div>
-        <h2>State и agency records</h2>
-        <ul class="service-clean-list">
-          <li>Уведомления или информация по L&amp;I</li>
-          <li>Письма от ESD, DOR или IRS</li>
-          <li>Прошлые квартальные формы или summaries</li>
-          <li>Платёжные данные и подтверждения</li>
-        </ul>
-      </article>
-      <article class="service-panel">
-        <div class="eyebrow">Учёт и налоговые документы</div>
-        <h2>Где payroll соединяется с учётом</h2>
-        <ul class="service-clean-list">
-          <li>Payroll-данные в QuickBooks, если используется</li>
-          <li>Review payroll expenses в P&amp;L</li>
-          <li>Годовой контекст W-2 и 1099</li>
-          <li>Документы перед налоговой подготовкой</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section class="section section--soft quickbooks-prepare-section fade-in" id="what-to-prepare" aria-labelledby="payroll-prepare-title">
-    <div class="container service-detail-grid">
-      <article class="service-panel service-panel--wide">
-        <div class="eyebrow">Что подготовить</div>
-        <h2 id="payroll-prepare-title">Полезные документы по Payroll и L&amp;I перед запросом.</h2>
-        <ul class="service-check-grid">
-          <li>Отчёты payroll-провайдера</li>
-          <li>Квартальные payroll summaries</li>
-          <li>Wage и tax reports</li>
-          <li>Уведомления L&amp;I или state account notices</li>
-          <li>Подтверждения платежей</li>
-          <li>Payroll-данные в QuickBooks, если используется</li>
-          <li>Периоды, которые нужно проверить</li>
-          <li>Предыдущая переписка от IRS, DOR, ESD или L&amp;I</li>
-        </ul>
-      </article>
-      <article class="service-panel quickbooks-note-panel">
-        <div class="eyebrow">Чувствительные данные</div>
-        <h2>Начните с ситуации, а не с приватных данных.</h2>
-        <p>Не отправляйте полные SSN, пароли, payroll logins или чувствительные payroll-данные через незащищённые сообщения. Начните с описания ситуации и типов документов.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="section service-process-section fade-in" id="request-start">
-    <div class="container">
-      <div class="section-heading">
-        <div class="eyebrow">Как начинается запрос по Payroll / L&amp;I</div>
-        <h2>Как начинается запрос по Payroll / L&amp;I</h2>
-      </div>
-      <ol class="service-process-list">
-        <li><span>01</span><strong>Вы отправляете структурированный запрос с payroll-ситуацией</strong></li>
-        <li><span>02</span><strong>Financial Stream смотрит периоды и типы документов</strong></li>
-        <li><span>03</span><strong>Уточняется недостающий payroll, L&amp;I, state или QuickBooks контекст</strong></li>
-        <li><span>04</span><strong>Определяется следующий шаг по отчётности, учёту или налоговым документам</strong></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section service-related-section fade-in">
-    <div class="container service-related-layout">
-      <div>
-        <div class="eyebrow">Связанные услуги</div>
-        <h2>Связанные услуги</h2>
-      </div>
-      <div class="service-related-grid">
-        <a class="service-related-card" href="/ru/services/quickbooks-bookkeeping.html">
-            <span>QuickBooks</span>
-            <strong>Бухгалтерия в QuickBooks</strong>
-            <small>Открыть услугу <span aria-hidden="true">→</span></small>
-          </a>
-<a class="service-related-card" href="/ru/services/tax-returns.html">
-            <span>Налоговая подготовка</span>
-            <strong>Налоговая подготовка</strong>
-            <small>Открыть услугу <span aria-hidden="true">→</span></small>
-          </a>
-<a class="service-related-card" href="/ru/services/financial-consulting.html">
-            <span>Финансовый разбор</span>
-            <strong>Финансовый разбор и review документов</strong>
-            <small>Открыть услугу <span aria-hidden="true">→</span></small>
-          </a>
-<a class="service-related-card" href="/ru/services/sales-tax-dor-reporting.html">
-            <span>State reporting контекст</span>
-            <strong>Sales Tax / DOR отчётность</strong>
-            <small>Открыть услугу <span aria-hidden="true">→</span></small>
-          </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft service-related-section quickbooks-materials-section fade-in" aria-labelledby="payroll-materials-title">
-    <div class="container service-related-layout">
-      <div>
-        <div class="eyebrow">Материалы по теме</div>
-        <h2 id="payroll-materials-title">Материалы по теме</h2>
-      </div>
-      <div class="service-related-grid">
-        <a class="service-related-card" href="/ru/blog/payroll-2026.html">
-          <span>Payroll документы</span>
-          <strong>Payroll в 2026: что малому бизнесу стоит держать в порядке</strong>
-          <small>Открыть материал <span aria-hidden="true">→</span></small>
-        </a>
-        <a class="service-related-card" href="/ru/blog/quickbooks-uchet-ssha-ezhemesyachnyy-cheklist.html">
-          <span>QuickBooks чек-лист</span>
-          <strong>QuickBooks в США: ежемесячный чек-лист учета</strong>
-          <small>Открыть материал <span aria-hidden="true">→</span></small>
-        </a>
-        <a class="service-related-card" href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html">
-          <span>Бухгалтерские документы</span>
-          <strong>Бухгалтерия в США для малого бизнеса</strong>
-          <small>Открыть материал <span aria-hidden="true">→</span></small>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft service-faq-section fade-in" aria-labelledby="service-faq-title">
+          <div class="br4-controls" aria-label="Этапы демонстрации"><button type="button" data-br4-choice="0" aria-pressed="true" aria-controls="pay-step-0"><span>01</span> Январь</button><button type="button" data-br4-choice="1" aria-pressed="false" aria-controls="pay-step-1"><span>02</span> Февраль</button><button type="button" data-br4-choice="2" aria-pressed="false" aria-controls="pay-step-2"><span>03</span> Март</button></div>
+          <p class="br4-stage-caption">Пример, не расчёт и не отправка данных.</p>
+          </div></div>
+          <div class="br4-notes" id="sb-pay-read"><article class="br4-note" id="pay-step-0" data-br4-note="0"><span class="br4-note-num">01 / 03</span><h3>Начинаем с точного периода.</h3><p>Определим даты и ведомость зарплатного сервиса. По одному списанию из банка нельзя восстановить состав зарплаты и налогов.</p></article><article class="br4-note" id="pay-step-1" data-br4-note="1"><span class="br4-note-num">02 / 03</span><h3>Проверяем подтверждение платежа.</h3><p>Сопоставим ведомость с подтверждением платежа и записью в учёте. Невыясненное расхождение оставим открытым для проверки.</p></article><article class="br4-note" id="pay-step-2" data-br4-note="2"><span class="br4-note-num">03 / 03</span><h3>Сводим квартал воедино.</h3><p>Три периода связываются с квартальной сводкой. Письма L&amp;I и ESD остаются с документами штата, переписка IRS — отдельно.</p></article></div>
+       </div>
+    </div></section><section class="sb-atlas"><span id="payroll-context-title" class="sb-anchor" aria-hidden="true"></span><span id="payroll-records-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner"><div class="sb-kicker">На практике</div><h2>Связываем документы, не смешивая их.</h2><div class="br4-second br4-second-pay" data-br4-second-step="0"><div class="br4-second-art br4-folio-art" aria-hidden="true"><div class="br4-desk-glow"></div><div class="br4-dossier"><div class="br4-dossier-back"><div class="br4-dossier-rings"><i></i><i></i><i></i></div></div><div class="br4-folio-sheet br4-folio-0" data-br4-folio="0"><div class="br4-folio-tab">01</div><div class="br4-sheet-stamp">01 / 03</div><strong>Ведомости квартала</strong><div class="br4-sheet-grid"><div class="br4-ink-row"><span>Ведомость</span><i style="--line:82%"></i></div><div class="br4-ink-row"><span>Сводка</span><i style="--line:58%"></i></div><div class="br4-ink-row"><span>Платёж</span><i style="--line:70%"></i></div></div><span class="br4-file-date">Q1 · 01—03</span></div><div class="br4-folio-sheet br4-folio-1" data-br4-folio="1"><div class="br4-folio-tab">02</div><div class="br4-sheet-stamp">WA / L&amp;I</div><strong>Документы штата</strong><div class="br4-sheet-grid"><div class="br4-ink-row"><span>L&amp;I</span><i style="--line:80%"></i></div><div class="br4-ink-row"><span>ESD</span><i style="--line:62%"></i></div><div class="br4-ink-row"><span>Период</span><i style="--line:72%"></i></div></div><span class="br4-file-date">Q1 · 01—03</span></div><div class="br4-folio-sheet br4-folio-2" data-br4-folio="2"><div class="br4-folio-tab">03</div><div class="br4-sheet-stamp">IRS / QB</div><strong>IRS и учёт</strong><div class="br4-sheet-grid"><div class="br4-ink-row"><span>IRS</span><i style="--line:75%"></i></div><div class="br4-ink-row"><span>W‑2 / 1099</span><i style="--line:62%"></i></div><div class="br4-ink-row"><span>QuickBooks</span><i style="--line:81%"></i></div></div><span class="br4-file-date">Q1 · 01—03</span></div><div class="br4-dossier-cover"><span class="br4-foil-seal">FS</span><small>КВАРТАЛЬНЫЙ КОМПЛЕКТ</small><b>Q1</b><div class="br4-foil-rule"></div><span>01—03</span><div class="br4-dossier-spine"></div><div class="br4-cover-clasp"></div></div></div><div class="br4-dossier-caption"><span>01—03</span><b>Три раздела. Одна папка.</b></div></div><div class="br4-second-bottom"><div class="br4-second-controls" aria-label="Выберите раздел примера"><button type="button" data-br4-second-choice="0" aria-pressed="true"><span>01</span>Ведомости</button><button type="button" data-br4-second-choice="1" aria-pressed="false"><span>02</span>Штат</button><button type="button" data-br4-second-choice="2" aria-pressed="false"><span>03</span>IRS и учёт</button></div><div class="br4-second-reading" aria-live="polite"><div data-br4-second-panel="0"><h3>Расчётные периоды</h3><p>Ведомости, сводки и подтверждения платежей складываются по датам.</p></div><div data-br4-second-panel="1" hidden><h3>Отдельное досье штата</h3><p>Письма L&amp;I и ESD хранятся по ведомству и кварталу.</p></div><div data-br4-second-panel="2" hidden><h3>Федеральные документы и учёт</h3><p>IRS и записи QuickBooks связываются с периодом, но не смешиваются с письмами штата.</p></div></div></div><noscript><p>Подробнее о каждом виде документов — ниже.</p></noscript></div><div class="sb-atlas-list sb-period-files"><article><span>01</span><h3>Расчётные периоды</h3><p>Ведомости сервиса, сводки зарплаты и налогов, подтверждения платежей. Отметьте, за какой период не хватает данных.</p></article><article><span>02</span><h3>Документы Вашингтона</h3><p>Разделите письма L&I и ESD по ведомству и кварталу. Отметьте, какой счёт указан в письме.</p></article><article><span>03</span><h3>Федеральные документы и учёт</h3><p>Храните переписку IRS отдельно от документов штата. При необходимости сопоставьте записи QuickBooks и годовые формы W-2 или 1099.</p></article></div><div class="sb-carry"><span>Итог квартала</span><p>В итоговой папке видна связь периода, писем ведомств и записей в учёте.</p></div></div></section><section id="what-to-prepare" class="sb-guide"><span id="request-start" class="sb-anchor" aria-hidden="true"></span><span id="payroll-prepare-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner"><div class="sb-guide-copy"><div class="sb-head"><div class="sb-kicker">Перед обращением</div><h2>Что подготовить.</h2><p>Расскажите, за какой период нужна помощь и какие документы у вас есть.</p></div><figure class="fsm5-plate fsm5-plate--payroll-li-quarterly"><div class="fsm5-photo"><img class="fsm5-scene" alt="" aria-hidden="true" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/payroll-li-quarterly.webp"><span class="fsm5-light" aria-hidden="true"></span></div><figcaption><b>Папка за период</b><span>Три месяца составляют квартал. Исходные записи сохраняют по периодам.</span></figcaption></figure><aside><b>Безопасное обращение</b><p>Опишите типы документов, не прикладывая их. Не отправляйте номера EIN, SSN или ITIN, банковские реквизиты, пароли и сами документы.</p></aside></div><dl><div><dt>Период</dt><dd>Квартал и месяцы, которые нужно проверить.</dd></div><div><dt>Отчёты</dt><dd>Ведомость зарплатного сервиса, сводки зарплаты и налогов, прежние квартальные отчёты.</dd></div><div><dt>Подтверждения</dt><dd>Подтверждения платежей, письма L&I и других ведомств штата, а также записи QuickBooks, если они есть.</dd></div></dl></div></section><section class="sb-links"><span id="payroll-materials-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner"><div class="sb-kicker">Путеводитель</div><h2>Подробнее по теме.</h2><div class="sb-link-grid"><div><h3>Смежные услуги</h3><a href="/ru/services/quickbooks-bookkeeping.html"><span>Бухгалтерия в QuickBooks</span></a><a href="/ru/services/tax-returns.html"><span>Подготовка налоговых деклараций</span></a><a href="/ru/services/financial-consulting.html"><span>Разбор финансовых документов</span></a><a href="/ru/services/sales-tax-dor-reporting.html"><span>Налог с продаж и отчётность DOR</span></a></div><div><h3>Полезные материалы</h3><a href="/ru/blog/payroll-2026.html"><span>Payroll в 2026: что малому бизнесу стоит держать в порядке</span></a><a href="/ru/blog/quickbooks-uchet-ssha-ezhemesyachnyy-cheklist.html"><span>QuickBooks в США: ежемесячный чек-лист учета</span></a><a href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html"><span>Бухгалтерия в США для малого бизнеса</span></a></div></div></div></section><section class="section section--soft service-faq-section fade-in" aria-labelledby="service-faq-title">
     <div class="container service-faq-layout">
       <div>
         <div class="eyebrow">FAQ</div>
         <h2 id="service-faq-title">Вопросы по Payroll / L&amp;I</h2>
       </div>
-      <div class="faq-list" data-faq>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-ru-1">
-            <span>Какая payroll-информация обычно нужна перед review?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-ru-1" hidden>
-            <p>Обычно помогают отчёты payroll-провайдера, quarterly summaries, wage/tax reports, подтверждения платежей и периоды, которые нужно проверить. Если есть письма от L&amp;I, ESD, DOR или IRS, в запросе можно указать тип документа.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-ru-2">
-            <span>Можно ли помочь, если прошлые кварталы непонятны?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-ru-2" hidden>
-            <p>Да, данные прошлых кварталов можно посмотреть, чтобы понять, чего не хватает, что требует уточнения и какие документы могут понадобиться перед следующим шагом по отчётности или учёту.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-ru-3">
-            <span>Как payroll связан с бухгалтерией в QuickBooks?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-ru-3" hidden>
-            <p>Payroll часто влияет на wage expenses, payroll taxes, reimbursements, payments to contractors и годовые документы. Более аккуратные payroll-данные помогают спокойнее делать review QuickBooks и налоговых документов.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-ru-4">
-            <span>Можно ли включить уведомления L&amp;I или state в запрос?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-ru-4" hidden>
-            <p>Да, уведомления или письма по аккаунту могут быть частью начального контекста. Financial Stream может посмотреть тип документа и уточнить, какие supporting records могут понадобиться.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-payroll-li-quarterly-ru-5">
-            <span>Нужно ли отправлять SSN сотрудников или payroll logins в первом сообщении?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-payroll-li-quarterly-ru-5" hidden>
-            <p>Нет. Не отправляйте полные SSN, пароли, payroll logins или чувствительные payroll-данные через незащищённые сообщения. Начните с ситуации, типов документов и периодов.</p>
-          </div>
-        </article>
-      </div>
+      <div class="sb-questions"><details class="sb-question"><summary>Что подготовить для проверки квартала?</summary><div id="faq-payroll-li-quarterly-ru-1"><p>Ведомость зарплатного сервиса, сводку за квартал и подтверждения платежей. Если есть письма L&amp;I, ESD, DOR или IRS, для начала достаточно указать ведомство и период.</p></div></details><details class="sb-question"><summary>Можно начать с предыдущего квартала?</summary><div id="faq-payroll-li-quarterly-ru-2"><p>Да. Укажите квартал и перечислите документы, которые сохранились. Так легче увидеть, каких записей не хватает и что потребуется для сверки.</p></div></details><details class="sb-question"><summary>Как зарплатные документы связаны с QuickBooks?</summary><div id="faq-payroll-li-quarterly-ru-3"><p>В QuickBooks отражаются расходы на зарплату, налоги, возмещения и выплаты подрядчикам. Ведомости и подтверждения платежей помогают сверить эти записи и подготовить годовые документы.</p></div></details><details class="sb-question"><summary>Можно включить письмо L&amp;I или другого ведомства?</summary><div id="faq-payroll-li-quarterly-ru-4"><p>Да. Укажите отправителя, период и тему письма. По этим сведениям можно определить, какие отчёты или подтверждения понадобятся.</p></div></details><details class="sb-question"><summary>Нужны ли SSN сотрудников или доступ к зарплатному сервису?</summary><div id="faq-payroll-li-quarterly-ru-5"><p>Нет. Не отправляйте полные SSN, пароли и конфиденциальные данные работников в первом сообщении. Опишите период и типы документов.</p></div></details></div>
     </div>
   </section>
 
@@ -340,11 +142,11 @@
     <div class="container service-final-cta service-final-cta--navy quickbooks-final-cta">
       <div>
         <div class="eyebrow">Структурированный запрос</div>
-        <h2>Начните с контекста по Payroll / L&amp;I.</h2>
-        <p>Опишите, какие payroll-периоды нужно проверить, какие отчёты или уведомления у вас есть и должна ли работа связаться с QuickBooks, квартальной отчётностью или налоговыми документами.</p>
+        <h2>Какой зарплатный период нужно сверить?</h2>
+        <p>Укажите квартал, какие ведомости у вас есть и какие суммы пока не удалось сверить.</p>
       </div>
       <div class="service-final-actions">
-        <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a>
+        <a class="btn btn-primary" href="/ru/contact/#structured-request">Обсудить отчётность</a>
       </div>
     </div>
   </section>
@@ -356,7 +158,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Бухгалтерское и налоговое сопровождение малого бизнеса в США.</p></div>
       <nav aria-label="Услуги в футере"><h3 class="footer-title">Услуги</h3><ul class="footer-links"><li><a href="/ru/services/company-formation.html">Регистрация бизнеса</a></li><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж / Sales Tax и DOR</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul></nav>
-      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li></ul></nav>
+      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li><li><a href="/ru/start-here/">С чего начать?</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#structured-request">Оставить запрос</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. Все права защищены.</p><nav class="footer-legal" aria-label="Юридические ссылки"><a href="/ru/privacy-policy.html">Политика конфиденциальности</a><a href="/ru/terms-and-conditions.html">Условия использования</a><a href="/ru/sms-consent.html">Согласие на SMS</a><a href="/services/payroll-li-quarterly.html" hreflang="en" lang="en">EN</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/ru/" target="_blank" rel="noopener nofollow" aria-label="Сайт разработан ProAI Expert"><span class="fs-studio-label">Сайт разработан</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

@@ -39,6 +39,12 @@
 <script type="application/ld+json" data-schema="financial-stream-flagship">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://financialstreamllc.com/ru/blog/buhgalteriya-ssha-malogo-biznesa.html#article","headline":"Бухгалтерия малого бизнеса в США: как выстроить систему учёта, которой можно доверять","description":"Надёжность возникает, когда операция подтверждена, правильно отражена, сверена и доведена до понятного отчёта и действия.","inLanguage":"ru","mainEntityOfPage":"https://financialstreamllc.com/ru/blog/buhgalteriya-ssha-malogo-biznesa.html","author":{"@type":"Person","name":"Татьяна Горб","jobTitle":"CEO","worksFor":{"@type":"Organization","@id":"https://financialstreamllc.com/#organization","name":"Financial Stream LLC"},"image":"https://financialstreamllc.com/assets/img/team/tetiana-horb-ceo-approved.webp"},"publisher":{"@id":"https://financialstreamllc.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://financialstreamllc.com/ru/"},{"@type":"ListItem","position":2,"name":"Материалы","item":"https://financialstreamllc.com/ru/blog/"},{"@type":"ListItem","position":3,"name":"Бухгалтерия малого бизнеса в США: как выстроить систему учёта, которой можно доверять","item":"https://financialstreamllc.com/ru/blog/buhgalteriya-ssha-malogo-biznesa.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Нужен ли документ, если операция видна в банке?","acceptedAnswer":{"@type":"Answer","text":"Часто да. Банковская строка подтверждает движение денег, но не всегда объясняет назначение операции, состав покупки, период услуги, налоговый компонент или связь со счётом. Достаточный документ зависит от характера операции."}},{"@type":"Question","name":"Почему выплата платформы может не равняться выручке?","acceptedAnswer":{"@type":"Answer","text":"Платформа может удерживать комиссии, учитывать возвраты, оспоренные платежи, собранный налог и корректировки по времени. Для разбора нужен отчёт платформы и согласование с банковским поступлением. Конкретный бухгалтерский и налоговый порядок зависит от фактов."}},{"@type":"Question","name":"Можно ли восстановить учёт, если несколько месяцев пропущены?","acceptedAnswer":{"@type":"Answer","text":"Да. Если периоды не внесены, обычно требуется catch-up. Если записи есть, но содержат ошибки или несверенные остатки, нужен cleanup. Иногда оба этапа выполняются последовательно. Результат зависит от доступности выписок, отчётов платформ, payroll и подтверждающих документов."}},{"@type":"Question","name":"Нужен ли специалист именно в Washington State?","acceptedAnswer":{"@type":"Answer","text":"Удалённое ведение возможно, если данные доступны и процесс организован. Но применимые DOR, ESD, Paid Leave, WA Cares, L&I и городские требования нужно проверять по актуальным официальным источникам. Местонахождение специалиста не заменяет понимание юрисдикции и границ работы."}},{"@type":"Question","name":"Чем категоризация отличается от сверки?","acceptedAnswer":{"@type":"Answer","text":"Категоризация определяет, как операция отражена в учёте. Сверка сравнивает уже внесённые операции и остаток с независимой банковской выпиской. Правильная категория не доказывает полноту счёта или совпадение остатка, поэтому нужны оба контроля."}}]}]}</script>
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+
+<link rel="stylesheet" href="/assets/fs-r4-cover-integration.css">
+<link rel="stylesheet" href="/assets/css/r5-flagship.css">
+<script defer src="/assets/js/r5-flagship.js"></script>
 </head>
 <body class="proto-body proto-page article-page flagship-article">
 <a class="skip-link" href="#main-content">Перейти к содержанию</a>
@@ -49,9 +55,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Основная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/" aria-current="location">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -62,9 +69,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav-ru">
     <nav class="site-nav" aria-label="Мобильная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/" aria-current="location">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -73,7 +81,7 @@
     </div>
   </div>
 </header>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 <section class="flagship-shell">
 <div class="container">
 <nav class="flagship-breadcrumbs" aria-label="Хлебные крошки"><a href="/ru/">Главная</a><a href="/ru/blog/">Материалы</a><span aria-current="page">Бухгалтерия малого бизнеса</span></nav>
@@ -81,7 +89,7 @@
 <div class="hero-copy"><p class="eyebrow">Экспертный материал</p><h1>Бухгалтерия малого бизнеса в США: как выстроить систему учёта, которой можно доверять</h1><p class="hero-deck">Практическая модель контроля, которая связывает операцию, документ, бухгалтерскую запись, сверку, отчётность и решение владельца.</p>
 <div class="article-meta-row"><span>Проверка источников: 5 августа 2026</span><span>≈ 23 мин чтения</span></div></div>
 <figure class="flagship-hero-media">
-<img src="/assets/img/blog/financial-stream-flagship-bookkeeping-hero.webp" alt="Проверка бухгалтерских документов и финансового отчёта перед решением владельца бизнеса" width="1086" height="1448" loading="eager" fetchpriority="high" decoding="async">
+<img src="/assets/fs-r4-covers/us-bookkeeping-small-business.webp" alt="Открытая учетная книга с отдельными записями, объединенными прочной связью." width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" class="fs-r4-landscape-cover">
 </figure>
 </header>
 <section class="flagship-author" aria-label="Автор материала"><div class="flagship-author__portrait"><picture><source srcset="/assets/img/team/tetiana-horb-ceo-approved.webp" type="image/webp"><img src="/assets/img/team/tetiana-horb-ceo-approved.webp" alt="Татьяна Горб, CEO Financial Stream LLC" width="960" height="1200" loading="eager" decoding="async"></picture></div><div class="flagship-author__copy"><p class="flagship-author__label">Автор материала</p><p class="flagship-author__name">Татьяна Горб</p><p class="flagship-author__title">CEO, Financial Stream LLC</p></div><span class="flagship-author__seal" aria-hidden="true">FS</span></section>
@@ -129,7 +137,7 @@
 <p>Если операции весь год только импортировались, перед налоговой подготовкой может потребоваться cleanup, catch-up или проверка готовности учёта. Сначала нужно определить, какие периоды, счета и источники действительно завершены, сверены и проверены по документам.</p>
 <h2 id="контур-надежного-учета-шесть-проверок-от-операции-до-решения" tabindex="-1">Контур надёжного учёта: шесть проверок от операции до решения</h2>
 <section aria-labelledby="p0-chain-ru" class="p0-system p0-chain">
-<div class="p0-heading"><span class="p0-kicker">Визуальная модель</span><h3 id="p0-chain-ru">Контур надёжного учёта: от операции до решения владельца</h3>
+<div class="p0-heading"><svg class="r5-engraving" viewBox="0 0 162 118" aria-hidden="true" focusable="false"><defs><linearGradient id="r5-plate" x1=".12" y1="0" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".54" stop-color="#edf7f9"/><stop offset="1" stop-color="#a1c3cd"/></linearGradient><linearGradient id="r5-top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d8eaf0"/></linearGradient></defs><g fill="none" stroke-linejoin="round"><path d="M14 76 70 33 149 59 93 107Z" fill="#b4c9d1" stroke="#839fad"/><path d="M14 71 70 28 149 54 93 102Z" fill="url(#r5-plate)" stroke="#9fb8c2"/><g class="r5-leaf"><path d="M14 61 70 18 149 44 93 92Z" fill="url(#r5-top)" stroke="#86a2af"/><path d="m27 58 41-31 61 20-41 33Z" fill="#fff" stroke="#ccdfe3"/><path d="m44 52 29-21m-25 26 29-22m-23 25 29-22m-23 25 29-22m-23 25 29-22" stroke="#c2d5da"/><path d="m65 40 44 15m-50-10 44 15m-50-10 44 15" stroke="#d1dfe1"/><path d="m36 59 11 4m3 1 11 4m3 1 5 2" stroke="#649291"/><path d="m92 65 7-5 10 3-7 6Z" fill="#8dbbae" stroke="#568c7e"/></g><path d="m91 88 9 3v11l-5-2-4 4Z" fill="#bf915e" stroke="#a87e55"/></g></svg><span class="p0-kicker">Визуальная модель</span><h3 id="p0-chain-ru">Контур надёжного учёта: от операции до решения владельца</h3>
 <p>Надёжность возникает, когда операция подтверждена, правильно отражена, сверена и доведена до понятного отчёта и действия.</p></div>
 <ol class="chain-flow">
 <li><span>1</span><strong>Операция</strong><p>Что фактически произошло?</p></li>
@@ -308,39 +316,39 @@
 <p>Хороший итог закрытия должен быть воспроизводимым. Если тот же набор выписок, отчётов платформ и пояснений передать другому квалифицированному специалисту, он должен понимать, какие проверки выполнены, какие решения приняты и что осталось открытым. Это снижает зависимость от памяти одного человека и упрощает последующую налоговую или управленческую работу.</p>
 <h2 id="что-quickbooks-может-автоматизировать-и-где-все-равно-требуется-проверка" tabindex="-1">Что QuickBooks может автоматизировать — и где всё равно требуется проверка</h2>
 <p>QuickBooks сокращает ручную работу, но автоматизация использует доступные данные и заданные правила. Она не знает всех обстоятельств бизнеса.</p>
-<div aria-label="Scrollable data table" class="table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th>Функция</th>
-<th>Что помогает сделать</th>
-<th>Что всё равно проверить</th>
+<div class="table-scroll r5-matrix"><table role="table"><caption>QuickBooks: возможности и границы проверки</caption>
+<thead role="rowgroup">
+<tr role="row">
+<th role="columnheader" scope="col">Функция</th>
+<th role="columnheader" scope="col">Что помогает сделать</th>
+<th role="columnheader" scope="col">Что всё равно проверить</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>Импорт банковских операций</td>
-<td>Собрать движения по подключённым счетам и картам</td>
-<td>Полноту источников, период, дубли и подтверждающие документы</td>
+<tbody role="rowgroup">
+<tr role="row">
+<th scope="row" role="rowheader"><svg class="r5-mark" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h11v10H4zM7 7h5M7 10h3"/><path d="M8 17h9V9"/></svg><span>Импорт банковских операций</span></th>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Помогает</span>Собрать движения по подключённым счетам и картам</td>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Проверить</span>Полноту источников, период, дубли и подтверждающие документы</td>
 </tr>
-<tr>
-<td>Предложенные категории</td>
-<td>Быстрее обработать понятные повторяющиеся операции</td>
-<td>Назначение операции, контрагента, период и правильность категории</td>
+<tr role="row">
+<th scope="row" role="rowheader"><svg class="r5-mark" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h6l7 7-5 5-8-8z"/><circle cx="7" cy="8" r="1"/></svg><span>Предложенные категории</span></th>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Помогает</span>Быстрее обработать понятные повторяющиеся операции</td>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Проверить</span>Назначение операции, контрагента, период и правильность категории</td>
 </tr>
-<tr>
-<td>Matching / сопоставление</td>
-<td>Связать банковскую операцию с существующей записью и избежать дубля</td>
-<td>Действительно ли совпадают операция, дата, сумма и смысл</td>
+<tr role="row">
+<th scope="row" role="rowheader"><svg class="r5-mark" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 7h8l-2-2m2 2-2 2M18 13h-8l2-2m-2 2 2 2"/></svg><span>Matching / сопоставление</span></th>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Помогает</span>Связать банковскую операцию с существующей записью и избежать дубля</td>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Проверить</span>Действительно ли совпадают операция, дата, сумма и смысл</td>
 </tr>
-<tr>
-<td>Банковские правила</td>
-<td>Применить заданные условия и подготовить операцию к обработке</td>
-<td>Категорию, получателя, приоритет правил и изменения в бизнесе</td>
+<tr role="row">
+<th scope="row" role="rowheader"><svg class="r5-mark" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 15V5h5m-5 5h9m-9 5h11"/><circle cx="11" cy="5" r="1.5"/><circle cx="15" cy="10" r="1.5"/></svg><span>Банковские правила</span></th>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Помогает</span>Применить заданные условия и подготовить операцию к обработке</td>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Проверить</span>Категорию, получателя, приоритет правил и изменения в бизнесе</td>
 </tr>
-<tr>
-<td>Сверка</td>
-<td>Сравнить записи и остаток с банковской выпиской</td>
-<td>Нерешённые расхождения, пропуски и изменения закрытых периодов</td>
+<tr role="row">
+<th scope="row" role="rowheader"><svg class="r5-mark" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h11v6M4 4v12h6m-3-9h5m-5 3h3"/><path d="m11 13 2 2 4-5"/></svg><span>Сверка</span></th>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Помогает</span>Сравнить записи и остаток с банковской выпиской</td>
+<td role="cell"><span class="r5-col-label" aria-hidden="true">Проверить</span>Нерешённые расхождения, пропуски и изменения закрытых периодов</td>
 </tr>
 </tbody>
 </table></div>
@@ -445,7 +453,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Бухгалтерское и налоговое сопровождение малого бизнеса в США.</p></div>
       <nav aria-label="Услуги в футере"><h3 class="footer-title">Услуги</h3><ul class="footer-links"><li><a href="/ru/services/company-formation.html">Регистрация бизнеса</a></li><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж / Sales Tax и DOR</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul></nav>
-      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li></ul></nav>
+      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li><li><a href="/ru/start-here/">С чего начать?</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#structured-request">Оставить запрос</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. Все права защищены.</p><nav class="footer-legal" aria-label="Юридические ссылки"><a href="/ru/privacy-policy.html">Политика конфиденциальности</a><a href="/ru/terms-and-conditions.html">Условия использования</a><a href="/ru/sms-consent.html">Согласие на SMS</a><a href="/blog/us-bookkeeping-small-business.html" hreflang="en" lang="en">EN</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/ru/" target="_blank" rel="noopener nofollow" aria-label="Сайт разработан ProAI Expert"><span class="fs-studio-label">Сайт разработан</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

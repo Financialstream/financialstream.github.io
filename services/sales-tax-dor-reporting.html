@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -32,8 +32,19 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-night-services-b.css">
+<link rel="stylesheet" href="/assets/css/fs-r4-b-scenes.css">
+<script defer src="/assets/js/fs-r4-b-scenes.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://financialstreamllc.com/services/sales-tax-dor-reporting.html#service","name":"Sales tax / DOR records","description":"Bring sales reports, collected-tax records and Washington DOR documents together for the period you need to review.","url":"https://financialstreamllc.com/services/sales-tax-dor-reporting.html","provider":{"@type":"Organization","name":"Financial Stream LLC","url":"https://financialstreamllc.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://financialstreamllc.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://financialstreamllc.com/services/"},{"@type":"ListItem","position":3,"name":"Sales tax / DOR records","item":"https://financialstreamllc.com/services/sales-tax-dor-reporting.html"}]}]}</script>
+<link rel="stylesheet" href="/assets/css/fs-edition-shell.css">
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-hero.css">
+<link rel="stylesheet" href="/assets/css/fs-r5-service-motion.css">
+<script defer src="/assets/js/fs-r5-service-motion.js"></script>
 </head>
-<body class="proto-body proto-page service-page service-page--steel service-page--sales-tax-hero">
+<body class="sb-page sb-type-sales proto-body proto-page service-page service-page--steel service-page--sales-tax-hero">
+<a class="fs-ed-skip" href="#fs-main-content">Skip to main content</a>
 <div class="proto-bg" aria-hidden="true"></div>
 
 <header class="site-header" data-fs-shared-header>
@@ -42,9 +53,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="/services/" aria-current="location">Services</a>
+      <div class="fs-r4-nav-service"><a href="/services/" aria-current="location">Services</a><details><summary aria-label="Show all services"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/services/company-formation.html">Business setup</a><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a><a href="/services/tax-returns.html">Tax return preparation</a><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a><a href="/services/sales-tax-dor-reporting.html" aria-current="page">Sales Tax / DOR reporting</a><a href="/services/financial-consulting.html">Financial consulting</a></div></details></div>
       <a href="/about/">About</a>
       <a href="/blog/">Materials</a>
+      <a href="/start-here/">Start here</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="header-actions">
@@ -55,9 +67,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav">
     <nav class="site-nav" aria-label="Mobile navigation">
-      <a href="/services/" aria-current="location">Services</a>
+      <div class="fs-r4-nav-service"><a href="/services/" aria-current="location">Services</a><details><summary aria-label="Show all services"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/services/company-formation.html">Business setup</a><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a><a href="/services/tax-returns.html">Tax return preparation</a><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a><a href="/services/sales-tax-dor-reporting.html" aria-current="page">Sales Tax / DOR reporting</a><a href="/services/financial-consulting.html">Financial consulting</a></div></details></div>
       <a href="/about/">About</a>
       <a href="/blog/">Materials</a>
+      <a href="/start-here/">Start here</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="header-actions">
@@ -67,15 +80,15 @@
   </div>
 </header>
 
-<main class="sales-tax-service-main">
+<main id="fs-main-content" class="sales-tax-service-main" tabindex="-1">
   <section class="service-hero section">
     <div class="container service-hero__grid">
       <div class="service-hero__copy fade-in">
         <div class="eyebrow">Sales Tax / DOR reporting</div>
-        <h1>Sales Tax and DOR records organized for clearer reporting.</h1>
-        <p class="lead">Financial Stream helps small businesses organize sales activity, collected tax records, reporting periods, DOR documents, payment confirmations, and QuickBooks context so the next reporting, review, or tax-preparation step is easier to understand.</p>
+        <h1>Sales tax and DOR reporting.</h1>
+        <p class="lead">We compare sales, collected-tax records and Washington DOR documents to find differences before the next reporting period.</p>
         <div class="btn-group">
-          <a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a>
+          <a class="btn btn-primary" href="/contact/#structured-request">Discuss a reporting period</a>
           <a class="btn btn-secondary" href="#what-to-prepare">What to prepare</a>
         </div>
       </div>
@@ -101,238 +114,28 @@
     </div>
   </section>
 
-  <section class="service-context-strip fade-in" aria-label="Service context">
-    <div class="container service-context-strip__inner">
-      <span>Sales records</span>
-      <span>DOR context</span>
-      <span>Reporting periods</span>
-      <span>QuickBooks connection</span>
-    </div>
-  </section>
-
-  <section class="section service-detail-section quickbooks-state-section fade-in" aria-labelledby="sales-tax-state-title">
-    <div class="container quickbooks-control-grid">
-      <div class="section-heading quickbooks-section-heading">
-        <div class="eyebrow">Sales Tax / DOR situation</div>
-        <h2 id="sales-tax-state-title">When sales records exist, but the reporting picture is not clear.</h2>
-        <p>Sales Tax / DOR questions often start with records that do not line up cleanly: sales reports, collected tax totals, QuickBooks data, POS or marketplace summaries, prior DOR reports, and payment confirmations.</p>
+  <nav class="sb-index" aria-label="On this page"><div class="sb-inner"><span>Service guide</span><a href="#period-ledger">Working example</a><a href="#what-to-prepare">What to prepare</a><a href="#service-faq-title">Questions</a></div></nav><section class="sb-lab sb-sales br4-lab br4-sales" id="period-ledger" data-br4-step="0">
+    <span id="sales-tax-state-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner">
+       <header class="sb-head br4-chapter"><div class="sb-kicker">Reporting file · live illustration</div><h2>A deposit is not a sales report.</h2><p>Two sample reports show why a payout is not a substitute for documented sales. On desktop, stages change as you scroll; use the controls on any screen.</p></header>
+       <div class="br4-track" data-br4-track>
+          <div class="br4-stage"><div class="br4-stage-frame">
+          <div class="br4-art br4-sales-art" aria-hidden="true">
+        <div class="br4-sales-orbit"></div><div class="br4-source br4-source-pos"><span>POS · RECORD</span><b>$8,420</b><div class="br4-record-lines"><i></i><i></i><i></i></div><small>JULY · SOURCE 01</small></div>
+        <div class="br4-source br4-source-mkt"><span>MARKETPLACE · RECORD</span><b>$1,580</b><div class="br4-record-lines"><i></i><i></i><i></i></div><small>JULY · SOURCE 02</small></div>
+        <div class="br4-sum"><span>DOCUMENTED GROSS SALES</span><strong class="br4-one">$8,420</strong><strong class="br4-both">$10,000</strong><div class="br4-sum-bar"><i></i><i></i></div><div class="br4-sum-caption"><span class="br4-one">Second report not included</span><span class="br4-both"><b>✓</b> Both sources included</span></div></div>
       </div>
-      <div class="quickbooks-recognition-grid">
-        <article class="quickbooks-signal-card"><span>01</span><p>Sales reports exist, but the reporting period is unclear.</p></article>
-        <article class="quickbooks-signal-card"><span>02</span><p>Collected Sales Tax needs to match sales activity.</p></article>
-        <article class="quickbooks-signal-card"><span>03</span><p>QuickBooks, POS, or marketplace records do not line up.</p></article>
-        <article class="quickbooks-signal-card"><span>04</span><p>Prior DOR reports or payment confirmations need review.</p></article>
-        <article class="quickbooks-signal-card"><span>05</span><p>A DOR letter or notice needs context before the next step.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft quickbooks-work-section fade-in" aria-labelledby="sales-records-title">
-    <div class="container quickbooks-work-grid">
-      <article class="quickbooks-work-card quickbooks-work-card--cleanup">
-        <div class="eyebrow">Sales records review</div>
-        <h2 id="sales-records-title">Start with the sales records behind the reporting period.</h2>
-        <p>Sales Tax / DOR support begins by understanding what sales data already exists and which period needs attention. Records may come from QuickBooks, POS reports, marketplace or platform summaries, payment processors, or prior reporting files.</p>
-        <ul class="service-clean-list">
-          <li>Sales by period</li>
-          <li>POS reports and marketplace summaries</li>
-          <li>Collected Sales Tax totals</li>
-          <li>QuickBooks sales records</li>
-        </ul>
-      </article>
-      <article class="quickbooks-work-card">
-        <div class="eyebrow">Sales Tax / DOR reporting context</div>
-        <h2>Organize the context before the next state reporting step.</h2>
-        <p>Support can be structured around reporting periods, DOR account context if available, prior reports, payment confirmations, and questions about what feels unclear in the state reporting record.</p>
-        <div class="quickbooks-rhythm-list" aria-label="Sales Tax and DOR reporting rhythm">
-          <span>Sales</span>
-          <span>Period</span>
-          <span>DOR</span>
-          <span>Books</span>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section quickbooks-reports-section fade-in" aria-labelledby="sales-dor-documents-title">
-    <div class="container service-detail-grid">
-      <article class="service-panel service-panel--wide">
-        <div class="eyebrow">DOR documents and payment confirmations</div>
-        <h2 id="sales-dor-documents-title">DOR notices and prior payments need a clear document trail.</h2>
-        <p class="quickbooks-panel-copy">A DOR notice, prior communication, payment confirmation, or account document can be part of the initial context. Financial Stream can review the document type and clarify which supporting records may be useful for the next practical step.</p>
-      </article>
-      <article class="service-panel">
-        <div class="eyebrow">State documents</div>
-        <h2>What may need context</h2>
-        <ul class="service-clean-list">
-          <li>DOR notices or letters</li>
-          <li>Prior communication</li>
-          <li>Payment confirmations</li>
-          <li>Unclear next steps</li>
-        </ul>
-      </article>
-      <article class="service-panel">
-        <div class="eyebrow">Books and tax preparation</div>
-        <h2>Where Sales Tax connects</h2>
-        <ul class="service-clean-list">
-          <li>QuickBooks sales data</li>
-          <li>Bookkeeping records</li>
-          <li>Tax return preparation support</li>
-          <li>Cleaner sales records before tax season</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section class="section section--soft quickbooks-prepare-section fade-in" id="what-to-prepare" aria-labelledby="sales-tax-prepare-title">
-    <div class="container service-detail-grid">
-      <article class="service-panel service-panel--wide">
-        <div class="eyebrow">What to prepare</div>
-        <h2 id="sales-tax-prepare-title">Useful Sales Tax / DOR documents before the request.</h2>
-        <ul class="service-check-grid">
-          <li>State and business/entity details</li>
-          <li>DOR account information, if available</li>
-          <li>Reporting periods that need review</li>
-          <li>Sales reports by period</li>
-          <li>QuickBooks, POS, or marketplace/platform sales summaries</li>
-          <li>Prior DOR reports or payment confirmations</li>
-          <li>DOR notices, letters, or account documents</li>
-          <li>Questions about what feels unclear</li>
-        </ul>
-      </article>
-      <article class="service-panel quickbooks-note-panel">
-        <div class="eyebrow">Sensitive data</div>
-        <h2>Start with the situation and document types.</h2>
-        <p>Do not send passwords, full SSNs, or full account credentials through unsecured messages.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="section service-process-section fade-in" id="request-start">
-    <div class="container">
-      <div class="section-heading">
-        <div class="eyebrow">How the Sales Tax / DOR request starts</div>
-        <h2>How the Sales Tax / DOR request starts</h2>
-      </div>
-      <ol class="service-process-list">
-        <li><span>01</span><strong>Send a structured request with the Sales Tax / DOR situation</strong></li>
-        <li><span>02</span><strong>Financial Stream reviews the periods and document types</strong></li>
-        <li><span>03</span><strong>Missing sales, DOR, POS, or QuickBooks context is clarified</strong></li>
-        <li><span>04</span><strong>The next reporting, bookkeeping, or tax-preparation step is defined</strong></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section service-related-section fade-in">
-    <div class="container service-related-layout">
-      <div>
-        <div class="eyebrow">Related services</div>
-        <h2>Related services</h2>
-      </div>
-      <div class="service-related-grid">
-        <a class="service-related-card" href="/services/quickbooks-bookkeeping.html">
-            <span>QuickBooks bookkeeping</span>
-            <strong>QuickBooks bookkeeping</strong>
-            <small>Open service <span aria-hidden="true">&rarr;</span></small>
-          </a>
-<a class="service-related-card" href="/services/tax-returns.html">
-            <span>Tax return preparation</span>
-            <strong>Tax return preparation</strong>
-            <small>Open service <span aria-hidden="true">&rarr;</span></small>
-          </a>
-<a class="service-related-card" href="/services/financial-consulting.html">
-            <span>Financial consulting</span>
-            <strong>Financial consulting / document review</strong>
-            <small>Open service <span aria-hidden="true">&rarr;</span></small>
-          </a>
-<a class="service-related-card" href="/services/payroll-li-quarterly.html">
-            <span>Broader state reporting</span>
-            <strong>Payroll / L&amp;I reporting</strong>
-            <small>Open service <span aria-hidden="true">&rarr;</span></small>
-          </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft service-related-section quickbooks-materials-section fade-in" aria-labelledby="sales-tax-materials-title">
-    <div class="container service-related-layout">
-      <div>
-        <div class="eyebrow">Related materials</div>
-        <h2 id="sales-tax-materials-title">Related materials</h2>
-      </div>
-      <div class="service-related-grid">
-        <a class="service-related-card" href="/blog/sales-tax-2026.html">
-          <span>Sales Tax context</span>
-          <strong>Sales tax in 2026: what small businesses should track</strong>
-          <small>Open article <span aria-hidden="true">&rarr;</span></small>
-        </a>
-        <a class="service-related-card" href="/blog/washington-bookkeeping-quickbooks.html">
-          <span>QuickBooks records</span>
-          <strong>Washington bookkeeping and QuickBooks records</strong>
-          <small>Open article <span aria-hidden="true">&rarr;</span></small>
-        </a>
-        <a class="service-related-card" href="/blog/us-tax-return-prep-remote-checklist.html">
-          <span>Tax preparation</span>
-          <strong>Remote tax preparation checklist</strong>
-          <small>Open article <span aria-hidden="true">&rarr;</span></small>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft service-faq-section fade-in" aria-labelledby="service-faq-title">
+          <div class="br4-controls" aria-label="Illustrative stages"><button type="button" data-br4-choice="0" aria-pressed="true" aria-controls="sales-step-0"><span>01</span> POS report</button><button type="button" data-br4-choice="1" aria-pressed="false" aria-controls="sales-step-1"><span>02</span> Marketplace</button><button type="button" data-br4-choice="2" aria-pressed="false" aria-controls="sales-step-2"><span>03</span> Combined</button></div>
+          <p class="br4-stage-caption">Illustration only. No calculations or data submission.</p>
+          </div></div>
+          <div class="br4-notes" id="br4-sales-read"><article class="br4-note" id="sales-step-0" data-br4-note="0"><span class="br4-note-num">01 / 03</span><h3>Start with a source report.</h3><p>The point-of-sale extract shows $8,420 for an illustrative July. The marketplace report is still missing; the number is incomplete.</p></article><article class="br4-note" id="sales-step-1" data-br4-note="1"><span class="br4-note-num">02 / 03</span><h3>Bring the second source in.</h3><p>The sample marketplace report adds $1,580. We preserve the source exports rather than using the payout as a substitute for gross sales.</p></article><article class="br4-note" id="sales-step-2" data-br4-note="2"><span class="br4-note-num">03 / 03</span><h3>Separate the result from tax.</h3><p>Both reports document $10,000 in illustrative gross sales. This is not taxable sales or tax due; collected-tax totals need their own review.</p></article></div>
+       </div>
+    </div></section><section class="sb-atlas"><span id="sales-dor-documents-title" class="sb-anchor" aria-hidden="true"></span><span id="sales-records-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner"><div class="sb-kicker">Field notes</div><h2>Three layers of one reporting period.</h2><div class="br4-second br4-second-sales" data-br4-second-step="0"><div class="br4-second-art br4-review-art" aria-hidden="true"><div class="br4-desk-glow"></div><div class="br4-receipt-stack"><div class="br4-small-receipt br4-receipt-pos"><small>01 · POS</small><b>REGISTER</b><div class="br4-ink-row"><i style="--line:86%"></i></div><div class="br4-ink-row"><i style="--line:64%"></i></div><i class="br4-barcode"></i></div><div class="br4-small-receipt br4-receipt-dor"><small>03 · DOR</small><b>HISTORY</b><div class="br4-ink-row"><i style="--line:74%"></i></div><div class="br4-ink-row"><i style="--line:91%"></i></div><i class="br4-barcode"></i></div></div><div class="br4-open-ledger"><div class="br4-ledger-binding"></div><div class="br4-ledger-heading"><span>SOURCE REGISTER · SAMPLE</span><b>07 / 12</b></div><div class="br4-ledger-row" data-ledger-row="0"><small>01</small><b>POS reports</b><span class="br4-row-status br4-ok"><i>✓</i>ALIGNED</span></div><div class="br4-ledger-row" data-ledger-row="1"><small>02</small><b>Marketplace</b><span class="br4-row-status br4-ok"><i>✓</i>ALIGNED</span></div><div class="br4-ledger-row" data-ledger-row="2"><small>03</small><b>Collected tax</b><span class="br4-row-status br4-hold"><i>•</i>REVIEW</span></div><div class="br4-ledger-row" data-ledger-row="3"><small>04</small><b>DOR history</b><span class="br4-row-status br4-hold"><i>•</i>CLARIFY</span></div><div class="br4-ledger-hold">Differences remain visible</div><small class="br4-ledger-foot">Not a tax calculation</small></div><div class="br4-ledger-inspect"><span>REVIEW</span><b class="br4-inspect-ok">✓</b><b class="br4-inspect-hold">!</b><b class="br4-inspect-dor">DOR</b></div></div><div class="br4-second-bottom"><div class="br4-second-controls" aria-label="Choose a sample section"><button type="button" data-br4-second-choice="0" aria-pressed="true"><span>01</span>Sources</button><button type="button" data-br4-second-choice="1" aria-pressed="false"><span>02</span>Difference</button><button type="button" data-br4-second-choice="2" aria-pressed="false"><span>03</span>DOR records</button></div><div class="br4-second-reading" aria-live="polite"><div data-br4-second-panel="0"><h3>Sources aligned to period</h3><p>POS and marketplace: retain original reports apart from the bank payout.</p></div><div data-br4-second-panel="1" hidden><h3>Keep a difference open</h3><p>An illustrative difference remains visible; collected tax stays separate from gross sales.</p></div><div data-br4-second-panel="2" hidden><h3>Review the DOR account history</h3><p>Prior filings, payment confirmations and DOR letters are compared by period.</p></div></div></div><noscript><p>Read more about each area below.</p></noscript></div><div class="sb-atlas-list"><article><span>A</span><h3>Sales activity</h3><p>Group sales from each channel by the reporting period. Preserve source exports before combining totals.</p></article><article><span>B</span><h3>Collected tax & books</h3><p>Keep collected-tax totals distinct from gross sales. Compare source records with QuickBooks or other bookkeeping records.</p></article><article><span>C</span><h3>Account history</h3><p>Pair prior filings with payment confirmations and DOR correspondence. An unexplained difference stays visible for review.</p></article></div></div></section><section id="what-to-prepare" class="sb-guide"><span id="request-start" class="sb-anchor" aria-hidden="true"></span><span id="sales-tax-prepare-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner"><div class="sb-guide-copy"><div class="sb-head"><div class="sb-kicker">Before you get in touch</div><h2>What to have on hand.</h2><p>Tell us which period needs attention and what types of records you have.</p></div><figure class="fsm5-plate fsm5-plate--sales-tax-dor-reporting"><div class="fsm5-photo"><img class="fsm5-scene" alt="" aria-hidden="true" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/sales-tax-dor-reporting.webp"><span class="fsm5-light" aria-hidden="true"></span></div><figcaption><b>Source comparison</b><span>Read channel reports and DOR records for the same period.</span></figcaption></figure><aside><b>Keep your information private</b><p>Describe the records without attaching them. Do not send EIN, SSN or ITIN numbers, bank details, credentials or the documents themselves.</p></aside></div><dl><div><dt>Period</dt><dd>State, business and reporting period in question.</dd></div><div><dt>Channel reports</dt><dd>POS, marketplace, processor and QuickBooks sales reports; collected-tax details where available.</dd></div><div><dt>Prior records</dt><dd>DOR notices, prior reports and payment confirmations, if you have them.</dd></div></dl></div></section><section class="sb-links"><span id="sales-tax-materials-title" class="sb-anchor" aria-hidden="true"></span><div class="sb-inner"><div class="sb-kicker">Reference shelf</div><h2>More ways we can help</h2><div class="sb-link-grid"><div><h3>Related services</h3><a href="/services/quickbooks-bookkeeping.html"><span>QuickBooks bookkeeping</span></a><a href="/services/tax-returns.html"><span>Tax return preparation</span></a><a href="/services/financial-consulting.html"><span>Financial consulting / document review</span></a><a href="/services/payroll-li-quarterly.html"><span>Payroll / L&amp;I reporting</span></a></div><div><h3>Further reading</h3><a href="/blog/sales-tax-2026.html"><span>Sales tax in 2026: what small businesses should track</span></a><a href="/blog/washington-bookkeeping-quickbooks.html"><span>Washington bookkeeping and QuickBooks records</span></a><a href="/blog/us-tax-return-prep-remote-checklist.html"><span>Remote tax preparation checklist</span></a><a href="/blog/seattle-bo-tax-changes-2026.html"><span>Separate city obligation: Seattle B&amp;O tax</span></a></div></div></div></section><section class="section section--soft service-faq-section fade-in" aria-labelledby="service-faq-title">
     <div class="container service-faq-layout">
       <div>
         <div class="eyebrow">FAQ</div>
         <h2 id="service-faq-title">Sales Tax / DOR questions</h2>
       </div>
-      <div class="faq-list" data-faq>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-sales-tax-dor-reporting-en-1">
-            <span>What information is usually needed before reviewing Sales Tax / DOR reporting?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-sales-tax-dor-reporting-en-1" hidden>
-            <p>Helpful starting points include the state, business details, reporting periods, sales reports, QuickBooks or POS data, marketplace summaries, DOR documents, and payment confirmations.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-sales-tax-dor-reporting-en-2">
-            <span>Can you help if prior DOR periods are unclear?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-sales-tax-dor-reporting-en-2" hidden>
-            <p>Prior periods can be reviewed to understand what appears missing, what needs clarification, and which records may be useful before the next reporting or bookkeeping step.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-sales-tax-dor-reporting-en-3">
-            <span>How does Sales Tax / DOR reporting connect with QuickBooks?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-sales-tax-dor-reporting-en-3" hidden>
-            <p>Sales, collected tax, payments, and reports often need to line up with the books. Cleaner sales records can make QuickBooks review and tax-preparation work easier to understand.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-sales-tax-dor-reporting-en-4">
-            <span>Can DOR notices or letters be reviewed as part of the request?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-sales-tax-dor-reporting-en-4" hidden>
-            <p>Yes, notices or letters can be part of the initial context. Financial Stream can review the document type and clarify what supporting records may be needed.</p>
-          </div>
-        </article>
-        <article class="faq-item">
-          <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-sales-tax-dor-reporting-en-5">
-            <span>Should I send DOR login credentials in the first message?</span>
-            <span data-faq-icon aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel" id="faq-sales-tax-dor-reporting-en-5" hidden>
-            <p>No. Start with the situation, document types, and reporting periods. Do not send passwords, full SSNs, or full account credentials through unsecured messages.</p>
-          </div>
-        </article>
-      </div>
+      <div class="sb-questions"><details class="sb-question"><summary>What information is usually needed before reviewing Sales Tax / DOR reporting?</summary><div id="faq-sales-tax-dor-reporting-en-1"><p>Helpful starting points include the state, business details, reporting periods, sales reports, QuickBooks or POS data, marketplace summaries, DOR documents, and payment confirmations.</p></div></details><details class="sb-question"><summary>Can you help if prior DOR periods are unclear?</summary><div id="faq-sales-tax-dor-reporting-en-2"><p>Prior periods can be reviewed to understand what appears missing, what needs clarification, and which records may be useful before the next reporting or bookkeeping step.</p></div></details><details class="sb-question"><summary>How does Sales Tax / DOR reporting connect with QuickBooks?</summary><div id="faq-sales-tax-dor-reporting-en-3"><p>Sales, collected tax, payments, and reports often need to line up with the books. Cleaner sales records can make QuickBooks review and tax-preparation work easier to understand.</p></div></details><details class="sb-question"><summary>Can DOR notices or letters be reviewed as part of the request?</summary><div id="faq-sales-tax-dor-reporting-en-4"><p>Yes, notices or letters can be part of the initial context. Financial Stream can review the document type and clarify what supporting records may be needed.</p></div></details><details class="sb-question"><summary>Should I send DOR login credentials in the first message?</summary><div id="faq-sales-tax-dor-reporting-en-5"><p>No. Start with the situation, document types, and reporting periods. Do not send passwords, full SSNs, or full account credentials through unsecured messages.</p></div></details></div>
     </div>
   </section>
 
@@ -340,11 +143,11 @@
     <div class="container service-final-cta service-final-cta--navy quickbooks-final-cta">
       <div>
         <div class="eyebrow">Structured request</div>
-        <h2>Start with your Sales Tax / DOR context.</h2>
+        <h2>Which reporting period needs review?</h2>
         <p>Share the reporting period, sales records, DOR notices, payment confirmations, and what feels unclear. Financial Stream can review the context and clarify the next practical step.</p>
       </div>
       <div class="service-final-actions">
-        <a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a>
+        <a class="btn btn-primary" href="/contact/#structured-request">Discuss a reporting period</a>
       </div>
     </div>
   </section>
@@ -356,7 +159,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Accounting, bookkeeping, payroll, and tax support for small businesses in the U.S.</p></div>
       <nav aria-label="Footer services"><h3 class="footer-title">Services</h3><ul class="footer-links"><li><a href="/services/company-formation.html">Business setup</a></li><li><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a></li><li><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a></li><li><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a></li><li><a href="/services/tax-returns.html">Tax return preparation</a></li><li><a href="/services/financial-consulting.html">Financial consulting</a></li></ul></nav>
-      <nav aria-label="Footer navigation"><h3 class="footer-title">Navigation</h3><ul class="footer-links"><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/blog/">Materials</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+      <nav aria-label="Footer navigation"><h3 class="footer-title">Navigation</h3><ul class="footer-links"><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/blog/">Materials</a></li><li><a href="/contact/">Contact</a></li><li><a href="/start-here/">Start here</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Contact</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/contact/#structured-request">Start a request</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. All rights reserved.</p><nav class="footer-legal" aria-label="Legal links"><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-conditions.html">Terms of Use</a><a href="/sms-consent.html">SMS Consent</a><a href="/ru/services/sales-tax-dor-reporting.html" hreflang="ru" lang="ru">RU</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/" target="_blank" rel="noopener nofollow" aria-label="Website by ProAI Expert"><span class="fs-studio-label">Website by</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

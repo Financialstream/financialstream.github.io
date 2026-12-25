@@ -32,8 +32,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell-pages.css">
+<script defer src="/assets/js/fs-r4-shell-pages.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
 </head>
 <body class="proto-body proto-page start-orientation-page">
+<a class="fs-r4-skip" href="#fs-main-content">К основному содержанию</a>
 <div class="proto-bg" aria-hidden="true"></div>
 
 <header class="site-header" data-fs-shared-header>
@@ -42,9 +47,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Основная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/">Материалы</a>
+      <a href="/ru/start-here/" aria-current="page">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -55,9 +61,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav-ru">
     <nav class="site-nav" aria-label="Мобильная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/">Материалы</a>
+      <a href="/ru/start-here/" aria-current="page">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -67,79 +74,54 @@
   </div>
 </header>
 
-<main class="start-orientation-main">
-  <section class="start-orientation-hero">
-    <div class="container start-orientation-hero__grid">
-      <div class="start-orientation-hero__copy fade-in">
-        <div class="eyebrow">С чего начать</div>
-        <h1>Не уверены, с чего начать?</h1>
-        <p class="lead">Выберите ситуацию, которая ближе всего к вашей задаче. Financial Stream поможет понять, какое направление подходит: учёт, налоги, payroll, Sales Tax / DOR, регистрация бизнеса, разбор документов, материалы или структурированный запрос.</p>
-        <div class="start-orientation-actions">
-          <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a>
-          <a class="btn btn-secondary" href="/ru/services/">Посмотреть услуги</a>
-          <a class="start-orientation-text-link" href="/ru/blog/">Сначала почитать материалы</a>
-        </div>
-      </div>
-      <aside class="start-process-map fade-in" aria-label="Путь от ситуации к следующему шагу">
-        <div class="start-process-map__label">Маршрут решения</div>
-        <ol class="start-process-map__steps">
-          <li><span>01</span><strong>Ситуация</strong><small>Что сейчас нужно понять?</small></li>
-          <li><span>02</span><strong>Контекст</strong><small>Документы, год, период, уведомление или тип задачи</small></li>
-          <li><span>03</span><strong>Направление</strong><small>Услуги, материалы, разбор документов или запрос</small></li>
-          <li><span>04</span><strong>Следующий шаг</strong><small>Оставьте один структурированный запрос, когда готовы</small></li>
-        </ol>
-      </aside>
-    </div>
-  </section>
-
-  <section class="start-section" id="options">
+<main class="start-orientation-main r4-page r4-start-page" id="fs-main-content" tabindex="-1"><section class="r4-start-hero" aria-labelledby="r4-start-title"><div class="r4-wrap r4-layout"><div><p class="r4-kicker">С чего начать</p><h1 id="r4-start-title">Не знаете, с какой услуги начать?</h1><p class="r4-deck">Выберите ситуацию, похожую на вашу. Поможем понять, какая услуга подходит, что срочно и что указать в первом сообщении.</p><div class="r4-actions"><a class="r4-primary" href="#r4-orientation">Ответить на три вопроса <span aria-hidden="true">↓</span></a></div></div><div class="r4-orient" id="r4-orientation" tabindex="-1" data-r4-orient><h2 class="r4-orient-heading">Три вопроса — без передачи данных</h2><div class="r4-orient-progress" aria-label="Ваш ориентир"><span class="r4-orient-progress-note" data-r4-orient-note>Выберите ситуацию, затем уточните срок и готовность.</span><ol class="r4-orient-rail" aria-hidden="true"><li data-r4-progress="1" data-status="current"><span>01</span>Ситуация</li><li data-r4-progress="2" data-status="waiting"><span>02</span>Срок</li><li data-r4-progress="3" data-status="waiting"><span>03</span>Готовность</li></ol></div><fieldset><legend><label for="r4-q1">01 / Что сейчас нужно решить?</label></legend><select id="r4-q1" data-r4-q="1"><option value="">Выберите ситуацию</option><option value="qb">Учёт или QuickBooks</option><option value="tax">Налоги и декларация</option><option value="consult">Уведомление или письмо</option><option value="payroll">Payroll / L&amp;I</option><option value="sales">Sales Tax / DOR</option><option value="formation">Регистрация бизнеса</option><option value="unknown">Пока не уверен(а)</option></select></fieldset><fieldset><legend><label for="r4-q2">02 / Есть ли срок?</label></legend><select id="r4-q2" data-r4-q="2"><option value="unknown">Не уверен(а)</option><option value="yes">Есть конкретный срок</option><option value="no">Жёсткого срока нет</option></select></fieldset><fieldset><legend><label for="r4-q3">03 / Что уже известно?</label></legend><select id="r4-q3" data-r4-q="3"><option value="unknown">Ситуация пока не ясна</option><option value="period">Знаю период и тип вопроса</option><option value="records">Знаю, какие типы документов есть</option></select></fieldset><div class="r4-orient-result" aria-live="polite"><strong data-r4-recommend>Выберите ситуацию, чтобы увидеть подходящее направление.</strong><p data-r4-guidance><strong>Прежде чем написать:</strong> укажите штат, вид бизнеса, период и типы документов. Если EIN уже получен, достаточно об этом сказать. Не отправляйте номера EIN, SSN/ITIN, банковские реквизиты, пароли, сканы документов или декларации в первом сообщении.</p><a class="r4-textlink" data-r4-route href="/ru/services/">Сравнить все услуги</a></div><noscript><p>Вы можете выбрать услугу в списке ниже.</p></noscript><nav class="r4-start-alternatives" aria-label="Другие способы начать"><a class="r4-secondary" href="/ru/contact/#structured-request">Оставить запрос</a><a class="r4-textlink" href="/ru/services/">Сравнить все услуги</a><a class="r4-textlink" href="/ru/blog/">Почитать материалы</a></nav></div></div></section><section class="start-section" id="options">
     <div class="container">
       <div class="start-section-heading">
         <div class="eyebrow">Выбор по ситуации</div>
-        <h2>Начните с ближайшего пути, затем передайте контекст, если готовы.</h2>
-        <p>Эти карточки легче, чем полный раздел услуг. Они помогают выбрать первое направление, а не заменяют страницы услуг.</p>
+        <h2>Выберите подходящую услугу.</h2>
+        <p>Откройте подходящую услугу, чтобы узнать, как мы можем помочь.</p>
       </div>
       <div class="start-route-grid">
         <article class="start-route-card">
           <span>Бухгалтерия / QuickBooks</span>
           <h3>Нужна бухгалтерия / QuickBooks.</h3>
-          <p>Полезный контекст: состояние учёта, доступ к QuickBooks, пропущенные месяцы, банковские или карточные выписки и что именно непонятно.</p>
+          <p>Укажите, ведётся ли учёт в QuickBooks, за какие месяцы не хватает записей и что именно непонятно. Доступы и выписки пока не нужны.</p>
           <a href="/ru/services/quickbooks-bookkeeping.html">Посмотреть путь по учёту</a>
         </article>
         <article class="start-route-card">
           <span>Налоговая декларация</span>
           <h3>Нужна подготовка налоговой декларации.</h3>
-          <p>Полезный контекст: налоговый год, задача бизнеса или частного клиента, статус прошлой декларации, доходы, payroll-записи и ближайшие сроки.</p>
+          <p>Укажите налоговый год, тип декларации, статус прошлой декларации, сведения о доходах и зарплате, а также ближайшие сроки.</p>
           <a href="/ru/services/tax-returns.html">Посмотреть путь по декларации</a>
         </article>
         <article class="start-route-card">
           <span>Уведомление или документ</span>
           <h3>Пришло уведомление или документ.</h3>
-          <p>Полезный контекст: от кого документ, тип уведомления, дата получения, срок ответа, если есть, и какое решение нужно определить.</p>
+          <p>Укажите, от кого пришёл документ, когда и какого он типа, есть ли срок ответа и что нужно выяснить.</p>
           <a href="/ru/services/financial-consulting.html">Посмотреть разбор документов</a>
         </article>
         <article class="start-route-card">
           <span>Payroll / L&amp;I</span>
           <h3>Нужен payroll / L&amp;I.</h3>
-          <p>Полезный контекст: payroll / расчёты по зарплате, период, данные по сотрудникам или подрядчикам, прошлые подачи, документы L&amp;I и вопросы по отчётности.</p>
+          <p>Укажите период, какие есть документы по зарплате, сотрудникам и подрядчикам, прошлые отчёты, документы L&amp;I и вопросы по отчётности.</p>
           <a href="/ru/services/payroll-li-quarterly.html">Посмотреть путь по payroll</a>
         </article>
         <article class="start-route-card">
           <span>Sales Tax / DOR</span>
           <h3>Нужен Sales Tax / DOR.</h3>
-          <p>Полезный контекст: Sales Tax / налог с продаж, отчётный период, продажи, уведомления DOR, подтверждения оплат и отчёты учёта.</p>
+          <p>Укажите отчётный период, каналы продаж, имеющиеся уведомления DOR, подтверждения платежей и бухгалтерские отчёты.</p>
           <a href="/ru/services/sales-tax-dor-reporting.html">Посмотреть путь по Sales Tax</a>
         </article>
         <article class="start-route-card">
           <span>Регистрация бизнеса</span>
           <h3>Открываю, меняю или закрываю бизнес.</h3>
-          <p>Полезный контекст: штат, тип компании, EIN или регистрационный статус, краткое описание деятельности и вопрос по запуску, изменению или закрытию.</p>
+          <p>Укажите штат, тип компании, получен ли EIN и зарегистрирована ли компания (без номера), чем занимается бизнес и какой вопрос возник по открытию, изменению или закрытию.</p>
           <a href="/ru/services/company-formation.html">Посмотреть путь по бизнесу</a>
         </article>
         <article class="start-route-card start-route-card--wide">
           <span>Сначала изучить</span>
           <h3>Хочу сначала почитать материалы.</h3>
-          <p>Полезный контекст: тема, которую вы изучаете. Материалы помогают сравнить направления, подготовить документы и понять, нужен ли запрос.</p>
+          <p>Выберите интересующую тему. Статьи помогут сравнить услуги, подготовить документы и решить, стоит ли обращаться за помощью.</p>
           <a href="/ru/blog/">Сначала почитать материалы</a>
         </article>
       </div>
@@ -150,7 +132,7 @@
     <div class="container start-prep-layout">
       <div class="start-section-heading">
         <div class="eyebrow">Что полезно подготовить</div>
-        <h2>Подготовьте достаточно контекста, чтобы выбрать направление.</h2>
+        <h2>Что указать в первом обращении</h2>
         <p>Не нужно сразу собирать всё идеально. Начните с того, что уже понятно, и используйте структурированный запрос, когда готовы описать ситуацию.</p>
       </div>
       <div class="start-prep-list">
@@ -172,7 +154,7 @@
     <div class="container">
       <div class="start-section-heading">
         <div class="eyebrow">Куда перейти дальше</div>
-        <h2>Выберите путь по тому, насколько понятна задача.</h2>
+        <h2>Как вам удобнее начать?</h2>
       </div>
       <div class="start-next-grid">
         <a href="/ru/contact/#structured-request"><strong>Оставить структурированный запрос</strong><span>Если уже есть конкретная задача по учёту, налогам, payroll, Sales Tax, регистрации или документам.</span></a>
@@ -182,7 +164,7 @@
       </div>
       <aside class="start-safe-note">
         <strong>Перед отправкой чувствительной информации</strong>
-        <p>Начните с описания ситуации, типов документов, года или периода и того, что непонятно. Не отправляйте полные SSN, пароли, доступы к аккаунтам, банковские логины, сканы паспортов, полные налоговые документы или чувствительные данные владельцев/сотрудников через незащищённые сообщения.</p>
+        <p><strong>Прежде чем написать:</strong> укажите штат, вид бизнеса, период и типы документов. Если EIN уже получен, достаточно об этом сказать. Не отправляйте номера EIN, SSN/ITIN, банковские реквизиты, пароли, сканы документов или декларации в первом сообщении.</p>
       </aside>
     </div>
   </section>
@@ -224,7 +206,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Бухгалтерское и налоговое сопровождение малого бизнеса в США.</p></div>
       <nav aria-label="Услуги в футере"><h3 class="footer-title">Услуги</h3><ul class="footer-links"><li><a href="/ru/services/company-formation.html">Регистрация бизнеса</a></li><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж / Sales Tax и DOR</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul></nav>
-      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li></ul></nav>
+      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li><li><a href="/ru/start-here/" aria-current="page">С чего начать?</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#structured-request">Оставить запрос</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. Все права защищены.</p><nav class="footer-legal" aria-label="Юридические ссылки"><a href="/ru/privacy-policy.html">Политика конфиденциальности</a><a href="/ru/terms-and-conditions.html">Условия использования</a><a href="/ru/sms-consent.html">Согласие на SMS</a><a href="/start-here/" hreflang="en" lang="en">EN</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/ru/" target="_blank" rel="noopener nofollow" aria-label="Сайт разработан ProAI Expert"><span class="fs-studio-label">Сайт разработан</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

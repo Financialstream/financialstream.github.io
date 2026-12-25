@@ -33,8 +33,18 @@
 <link rel="stylesheet" href="../../assets/css/materials-index-fix.css">
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/fs-night-editorial.css">
+<script defer src="/assets/fs-night-editorial.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-edition-shell.css">
+<link rel="stylesheet" href="/assets/fs-r4-editorial.css">
+<script defer src="/assets/fs-r4-editorial.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+
+<link rel="stylesheet" href="/assets/fs-r4-cover-integration.css">
 </head>
 <body class="proto-body proto-page blog-page blog-materials-page materials-index-page">
+<a class="fs-ed-skip" href="#fs-main-content">К основному содержанию</a>
 <div class="proto-bg" aria-hidden="true"></div>
 
 <header class="site-header" data-fs-shared-header>
@@ -43,9 +53,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Основная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/" aria-current="page">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -56,9 +67,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav-ru">
     <nav class="site-nav" aria-label="Мобильная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/" aria-current="page">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -68,30 +80,19 @@
   </div>
 </header>
 
-<main class="blog-materials-main">
+<main id="fs-main-content" class="blog-materials-main fsx-hub" tabindex="-1">
   <section class="blog-hero section">
     <div class="container blog-hero__grid">
       <div class="blog-hero__copy fade-in">
-        <h1>Материалы для более понятных решений по учёту, налогам и отчётности.</h1>
-        <p class="lead">Практические разборы и чеклисты Financial Stream по бухгалтерии в США, налоговым декларациям, QuickBooks, Sales Tax / DOR, payroll, регистрации бизнеса и подготовке документов перед следующим шагом.</p>
+        <div class="fsx-masthead">Практический журнал</div><h1>Учёт, налоги и документы бизнеса</h1>
+        <p class="lead">Понятные материалы для владельцев малого бизнеса в США: как разобраться с учётом, собрать документы к декларации и вовремя заметить расхождения.</p>
         <div class="blog-hero__actions">
-          <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a>
+          <a class="btn btn-primary" href="/ru/contact/#structured-request">Описать задачу</a>
           <a class="btn btn-secondary" href="/ru/services/">Посмотреть услуги</a>
           <a class="blog-hero__text-link" href="/ru/start-here/">С чего начать</a>
         </div>
       </div>
-      <aside class="blog-hero-card blog-knowledge-visual fade-in" aria-label="Визуальный индекс материалов">
-        <div class="blog-knowledge-visual__shelf" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="blog-knowledge-visual__panel">
-          <span>База материалов</span>
-          <strong>Разборы, чеклисты и подготовка документов</strong>
-          <p>Материалы организованы по темам и месяцам, чтобы статьи было легко найти и открыть.</p>
-        </div>
-      </aside>
+      <a href="/ru/blog/nalogovoe-planirovanie-malogo-biznesa.html" class="fsx-issue-cover fs-r4-cover" aria-label="Открыть материал: Как подготовить малый бизнес к налоговому сезону 2027 года"><img src="/assets/fs-r4-covers/year-end-tax-planning-small-business.webp" alt="" width="1200" height="675" decoding="async" srcset="/assets/fs-r4-covers/year-end-tax-planning-small-business.webp 1200w" sizes="(max-width: 760px) 94vw, 39vw" class="fs-r4-landscape-cover"><span class="fsx-cover-copy"><span class="fsx-cover-label">Главный разбор</span><strong>От закрытия года к декларации</strong><span class="fsx-cover-link">Открыть разбор ↗</span></span></a>
     </div>
   </section>
 
@@ -99,18 +100,18 @@
     <div class="container">
       <div class="blog-topic-shell">
         <div>
-          <h2 id="blog-topic-title">Выберите направление.</h2>
-          <p>Эти темы помогают сориентироваться перед просмотром полного списка материалов ниже.</p>
+          <h2 id="blog-topic-title">Что сейчас важно для вашего бизнеса?</h2>
+          <p>Выберите тему, чтобы сразу открыть нужные статьи и чек-листы.</p>
         </div>
         <div class="blog-topic-clusters" aria-label="Темы материалов">
-          <a href="#article-library-title">Налоговая подготовка</a>
-          <a href="#article-library-title">Бухгалтерский учёт</a>
-          <a href="#article-library-title">QuickBooks</a>
-          <a href="#article-library-title">Sales Tax / DOR</a>
-          <a href="#article-library-title">Payroll</a>
-          <a href="#article-library-title">Регистрация бизнеса</a>
-          <a href="#article-library-title">Уведомления и документы</a>
-          <a href="#article-library-title">Обновления</a>
+          <a href="#topic-tax-preparation" data-fsx-topic="tax-preparation">Налоговые декларации</a>
+          <a href="#topic-bookkeeping" data-fsx-topic="bookkeeping">Бухгалтерский учёт</a>
+          <a href="#topic-quickbooks" data-fsx-topic="quickbooks">QuickBooks</a>
+          <a href="#topic-sales-tax" data-fsx-topic="sales-tax">Налог с продаж / DOR</a>
+          <a href="#topic-payroll" data-fsx-topic="payroll">Зарплата и отчётность</a>
+          <a href="#topic-business-setup" data-fsx-topic="business-setup">Регистрация бизнеса</a>
+          <a href="#topic-notices" data-fsx-topic="notices">Уведомления и документы</a>
+          <a href="#topic-updates" data-fsx-topic="updates">Изменения правил</a>
         </div>
       </div>
     </div>
@@ -120,45 +121,45 @@
     <div class="container">
       <div class="section-heading blog-section-heading">
         <div>
-          <div class="eyebrow">Приоритетные материалы</div>
-          <h2 id="featured-guides-title">Рекомендуемые материалы для частых первых вопросов.</h2>
+          <div class="eyebrow">Выбор редакции</div>
+          <h2 id="featured-guides-title">С чего начать чтение</h2>
         </div>
       </div>
-      <div class="blog-featured-grid">
-        <a class="blog-article-card blog-article-card--featured" href="/ru/blog/nalogovoe-planirovanie-malogo-biznesa.html" data-topic="tax-preparation bookkeeping checklists payroll sales-tax" data-category="Налоговая подготовка" data-type="Практический материал" data-language="ru" data-featured="true" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Налоговая подготовка &middot; Практический материал &middot; Налоговый год 2026</span>
-          <h3>Как подготовить малый бизнес к налоговому сезону 2027 года</h3>
-          <p>Проверьте ближайшие сроки, сверьте выручку и расходы и соберите документы для специалиста, который будет готовить декларацию.</p>
-          <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="blog-article-card blog-article-card--featured" href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html" data-topic="bookkeeping quickbooks business-setup checklists" data-category="Бухгалтерия" data-type="Экспертный материал" data-read-time="23 мин" data-date="2026-08" data-month="Август 2026" data-language="ru" data-featured="true" data-visual="ledger">
-          <span class="blog-doc-visual blog-doc-visual--ledger" aria-hidden="true"></span>
-          <span class="blog-card-meta">Бухгалтерия &middot; Экспертный материал &middot; 23 мин &middot; Август 2026</span>
+      <div class="blog-featured-grid fsx-digest">
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-lead" href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html" data-topic="bookkeeping quickbooks business-setup checklists" data-category="Бухгалтерия" data-type="Экспертный материал" data-read-time="23 мин" data-date="2026-08" data-month="Август 2026" data-language="ru" data-featured="true" data-visual="ledger">
+          
+          <img src="/assets/fs-r4-covers/us-bookkeeping-small-business.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" class="fsx-entry-photo fs-r4-landscape-cover"><span aria-hidden="true" class="fsx-entry-no">01</span><span class="blog-card-meta">Бухгалтерия · Экспертный материал · 23 мин · Август 2026</span>
           <h3>Бухгалтерия малого бизнеса в США: как выстроить систему учёта, которой можно доверять</h3>
           <p>Практическая модель контроля, связывающая операцию, документ, бухгалтерскую запись, сверку, отчётность и решение владельца.</p>
           <span class="blog-card-cta">Читать главный материал <span aria-hidden="true">→</span></span>
         </a>
-        <a class="blog-article-card blog-article-card--featured" href="/ru/blog/nalogovaya-deklaraciya-ssha-cheklist-dokumentov-2026.html" data-topic="tax-preparation checklists" data-category="Налоговая подготовка" data-type="Чек-лист" data-read-time="10 мин" data-date="2026-03" data-month="Март 2026" data-language="ru" data-featured="true" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Налоговая подготовка &middot; Чек-лист &middot; 10 мин &middot; Март 2026</span>
-          <h3>Налоговая декларация в США: чек-лист документов для бизнеса и физлиц</h3>
-          <p>Какие документы собрать для tax return в США: доходы, расходы, QuickBooks, payroll, contractors, sales tax, notices и prior returns.</p>
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-brief" href="/ru/blog/nalogovoe-planirovanie-malogo-biznesa.html" data-topic="tax-preparation bookkeeping checklists payroll sales-tax" data-category="Налоговые декларации" data-type="Практический материал" data-language="ru" data-featured="true" data-visual="tax">
+          
+          <span aria-hidden="true" class="fsx-entry-no">02</span><span class="blog-card-meta">Налоговые декларации · Практический материал · Налоговый год 2026</span>
+          <h3>Как подготовить малый бизнес к налоговому сезону 2027 года</h3>
+          <p>Проверьте ближайшие сроки, сверьте выручку и расходы и соберите документы для специалиста, который будет готовить декларацию.</p>
           <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
         </a>
-        <a class="blog-article-card blog-article-card--featured" href="/ru/blog/russkogovoryashchiy-bukhgalter-v-ssha-seattle-washington.html" data-topic="bookkeeping quickbooks" data-category="Бухгалтерия" data-type="Гайд" data-read-time="8 мин" data-date="2026-04" data-month="Апрель 2026" data-language="ru" data-featured="true" data-visual="bookkeeping">
-          <span class="blog-doc-visual blog-doc-visual--bookkeeping" aria-hidden="true"></span>
-          <span class="blog-card-meta">Бухгалтерия &middot; Гайд &middot; 8 мин &middot; Апрель 2026</span>
-          <h3>Бухгалтер в Seattle и Federal Way</h3>
-          <p>Бухгалтерская поддержка для бизнеса в Seattle, Federal Way и Washington State: QuickBooks, cleanup, payroll, sales tax и подготовка к налогам.</p>
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-brief" href="/ru/blog/nalogovaya-deklaraciya-ssha-cheklist-dokumentov-2026.html" data-topic="tax-preparation checklists" data-category="Налоговые декларации" data-type="Чек-лист" data-read-time="10 мин" data-date="2026-03" data-month="Март 2026" data-language="ru" data-featured="true" data-visual="tax">
+          
+          <span aria-hidden="true" class="fsx-entry-no">03</span><span class="blog-card-meta">Налоговые декларации · Чек-лист · 10 мин · Март 2026</span>
+          <h3>Налоговая декларация: чек-лист для бизнеса и физлиц</h3>
+          <p>Какие категории документов проверить перед подготовкой личной или бизнес-декларации.</p>
+          <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-brief" href="/ru/blog/russkogovoryashchiy-bukhgalter-v-ssha-seattle-washington.html" data-topic="bookkeeping quickbooks" data-category="Бухгалтерия" data-type="Гайд" data-read-time="8 мин" data-date="2026-04" data-month="Апрель 2026" data-language="ru" data-featured="true" data-visual="bookkeeping">
+          
+          <span aria-hidden="true" class="fsx-entry-no">04</span><span class="blog-card-meta">Бухгалтерия · Гайд · 8 мин · Апрель 2026</span>
+          <h3>Бухгалтер для бизнеса в Сиэтле и Федерал-Уэе</h3>
+          <p>Как связать ежедневный учёт, QuickBooks и документы бизнеса, чтобы отчёты были понятными.</p>
           <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
         </a>
 
-        <a class="blog-article-card blog-article-card--featured" href="/ru/blog/quickbooks-uchet-ssha-ezhemesyachnyy-cheklist.html" data-topic="quickbooks checklists" data-category="QuickBooks" data-type="Чек-лист" data-read-time="10 мин" data-date="2026-03" data-month="Март 2026" data-language="ru" data-featured="true" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">QuickBooks &middot; Чек-лист &middot; 10 мин &middot; Март 2026</span>
-          <h3>QuickBooks в США: ежемесячный чек-лист учета</h3>
-          <p>Ежемесячные шаги для сверок, категорий, отчётов и вопросов по QuickBooks Online.</p>
+        <a class="blog-article-card blog-article-card--featured fsx-entry fsx-entry-brief" href="/ru/blog/quickbooks-uchet-ssha-ezhemesyachnyy-cheklist.html" data-topic="quickbooks checklists" data-category="QuickBooks" data-type="Чек-лист" data-read-time="10 мин" data-date="2026-03" data-month="Март 2026" data-language="ru" data-featured="true" data-visual="quickbooks">
+          
+          <span aria-hidden="true" class="fsx-entry-no">05</span><span class="blog-card-meta">QuickBooks · Чек-лист · 10 мин · Март 2026</span>
+          <h3>QuickBooks в США: ежемесячный чек-лист учёта</h3>
+          <p>Как сверить счета, проверить категории и разобраться с вопросами до закрытия месяца.</p>
           <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
         </a>
       </div>
@@ -173,25 +174,25 @@
           <h2 id="article-library-title">Смотрите практические материалы по теме или месяцу.</h2>
         </div>
         <div class="blog-filter-bar" role="toolbar" aria-label="Фильтр материалов по теме">
-          <button type="button" class="blog-filter is-active" data-blog-filter="all" aria-pressed="true">Все</button>
-          <button type="button" class="blog-filter" data-blog-filter="bookkeeping" aria-pressed="false">Бухгалтерия</button>
-          <button type="button" class="blog-filter" data-blog-filter="quickbooks" aria-pressed="false">QuickBooks</button>
-          <button type="button" class="blog-filter" data-blog-filter="tax-preparation" aria-pressed="false">Налоговая подготовка</button>
-          <button type="button" class="blog-filter" data-blog-filter="sales-tax" aria-pressed="false">Sales tax</button>
-          <button type="button" class="blog-filter" data-blog-filter="payroll" aria-pressed="false">Payroll</button>
-          <button type="button" class="blog-filter" data-blog-filter="business-setup" aria-pressed="false">Регистрация бизнеса</button>
-          <button type="button" class="blog-filter" data-blog-filter="financial-consulting" aria-pressed="false">Финансовый разбор</button>
-          <button type="button" class="blog-filter" data-blog-filter="updates" aria-pressed="false">Новости</button>
-          <button type="button" class="blog-filter" data-blog-filter="checklists" aria-pressed="false">Чек-листы</button>
-        </div>
-      </div>
+          <button type="button" class="blog-filter is-active" data-blog-filter="all" aria-pressed="true" id="topic-all">Все</button>
+          <button type="button" class="blog-filter" data-blog-filter="bookkeeping" aria-pressed="false" id="topic-bookkeeping">Бухгалтерия</button>
+          <button type="button" class="blog-filter" data-blog-filter="quickbooks" aria-pressed="false" id="topic-quickbooks">QuickBooks</button>
+          <button type="button" class="blog-filter" data-blog-filter="tax-preparation" aria-pressed="false" id="topic-tax-preparation">Налоговые декларации</button>
+          <button type="button" class="blog-filter" data-blog-filter="sales-tax" aria-pressed="false" id="topic-sales-tax">Налог с продаж</button>
+          <button type="button" class="blog-filter" data-blog-filter="payroll" aria-pressed="false" id="topic-payroll">Зарплата и отчётность</button>
+          <button type="button" class="blog-filter" data-blog-filter="business-setup" aria-pressed="false" id="topic-business-setup">Регистрация бизнеса</button>
+          <button type="button" class="blog-filter" data-blog-filter="financial-consulting" aria-pressed="false" id="topic-financial-consulting">Финансовый разбор</button>
+          <button type="button" class="blog-filter" data-blog-filter="updates" aria-pressed="false" id="topic-updates">Новости</button>
+          <button type="button" class="blog-filter" data-blog-filter="checklists" aria-pressed="false" id="topic-checklists">Чек-листы</button>
+        <button type="button" class="blog-filter" data-blog-filter="notices" aria-pressed="false" id="topic-notices">Уведомления</button></div>
+      <p class="fsx-result" data-fsx-results aria-live="polite"></p></div>
 
       <div class="blog-month-section" data-blog-month>
         <h3>Планирование налогового года 2026</h3>
         <div class="blog-article-grid">
-          <a class="blog-article-card" href="/ru/blog/nalogovoe-planirovanie-malogo-biznesa.html" data-topic="tax-preparation bookkeeping checklists payroll sales-tax" data-category="Налоговая подготовка" data-type="Практический материал" data-language="ru" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Налоговая подготовка &middot; Практический материал &middot; Налоговый год 2026</span>
+          <a class="blog-article-card" href="/ru/blog/nalogovoe-planirovanie-malogo-biznesa.html" data-topic="tax-preparation bookkeeping checklists payroll sales-tax" data-category="Налоговые декларации" data-type="Практический материал" data-language="ru" data-featured="false" data-visual="tax">
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/year-end-tax-planning-small-business.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Налоговые декларации · Практический материал · Налоговый год 2026</span>
           <h4>Как подготовить малый бизнес к налоговому сезону 2027 года</h4>
           <p>Проверьте ближайшие сроки, сверьте выручку и расходы и соберите документы для специалиста, который будет готовить декларацию.</p>
           <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
@@ -203,8 +204,8 @@
         <h3>Август 2026</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/ru/blog/buhgalteriya-ssha-malogo-biznesa.html" data-topic="bookkeeping quickbooks business-setup checklists" data-category="Бухгалтерия" data-type="Экспертный материал" data-read-time="23 мин" data-date="2026-08" data-month="Август 2026" data-language="ru" data-featured="true" data-visual="ledger">
-            <span class="blog-doc-visual blog-doc-visual--ledger" aria-hidden="true"></span>
-            <span class="blog-card-meta">Бухгалтерия &middot; Экспертный материал &middot; 23 мин &middot; Август 2026</span>
+            <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/us-bookkeeping-small-business.webp" width="1200" height="675" loading="lazy" decoding="async">
+            <span class="blog-card-meta">Бухгалтерия · Экспертный материал · 23 мин · Август 2026</span>
             <h4>Бухгалтерия малого бизнеса в США: как выстроить систему учёта, которой можно доверять</h4>
             <p>Практическая модель контроля, связывающая операцию, документ, бухгалтерскую запись, сверку, отчётность и решение владельца.</p>
             <span class="blog-card-cta">Читать главный материал <span aria-hidden="true">→</span></span>
@@ -215,11 +216,11 @@
       <div class="blog-month-section" data-blog-month>
         <h3>Июнь 2026</h3>
         <div class="blog-article-grid">
-          <a class="blog-article-card" href="/ru/blog/irs-notice-propushchen-tax-deadline-2026.html" data-topic="tax-preparation updates quickbooks checklists" data-category="Письмо IRS" data-type="Гайд" data-read-time="12 мин" data-date="2026-06" data-month="Июнь 2026" data-language="ru" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Письмо IRS &middot; Гайд &middot; 12 мин &middot; Июнь 2026</span>
-            <h4>Письмо IRS или пропущенный срок подачи налогов в 2026: что делать</h4>
-            <p>Как проверить IRS notice, что делать после пропущенного срока подачи и какие документы подготовить перед следующим шагом.</p>
+          <a class="blog-article-card" href="/ru/blog/irs-notice-propushchen-tax-deadline-2026.html" data-topic="tax-preparation updates quickbooks checklists notices" data-category="Письмо IRS" data-type="Гайд" data-read-time="12 мин" data-date="2026-06" data-month="Июнь 2026" data-language="ru" data-featured="false" data-visual="tax">
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/irs-notice-missed-tax-deadline-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Письмо IRS · Гайд · 12 мин · Июнь 2026</span>
+            <h4>Письмо IRS или пропущенный срок: с чего начать</h4>
+            <p>Что проверить в письме IRS, как уточнить статус декларации и какие сведения понадобятся для дальнейшего разбора.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
         </div>
@@ -229,10 +230,10 @@
         <h3>Май 2026</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/ru/blog/seattle-bo-tax-changes-2026.html" data-topic="sales-tax tax-preparation updates bookkeeping quickbooks" data-category="Seattle B&amp;O" data-type="Update" data-read-time="8 мин" data-date="2026-05" data-month="Май 2026" data-language="ru" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Seattle B&amp;O &middot; Update &middot; 8 мин &middot; Май 2026</span>
-            <h4>Seattle B&amp;O Tax 2026: новый порог $2 млн, filing и подготовка bookkeeping</h4>
-            <p>Что меняется для Seattle B&amp;O tax, почему filing может быть нужен даже при $0 tax due, и какие QuickBooks records подготовить.</p>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-bo-tax-changes-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">B&amp;O Сиэтла · Обновление · 8 мин · Май 2026</span>
+            <h4>Налог B&amp;O в Сиэтле в 2026 году: новый порог и вычет</h4>
+            <p>Чем городской налог B&amp;O отличается от налога штата, почему подача отчёта может потребоваться даже при нулевом налоге и какие записи проверить.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
         </div>
@@ -242,24 +243,24 @@
         <h3>Апрель 2026</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/ru/blog/russkogovoryashchiy-bukhgalter-v-ssha-seattle-washington.html" data-topic="bookkeeping quickbooks" data-category="Бухгалтерия" data-type="Гайд" data-read-time="8 мин" data-date="2026-04" data-month="Апрель 2026" data-language="ru" data-featured="false" data-visual="bookkeeping">
-          <span class="blog-doc-visual blog-doc-visual--bookkeeping" aria-hidden="true"></span>
-          <span class="blog-card-meta">Бухгалтерия &middot; Гайд &middot; 8 мин &middot; Апрель 2026</span>
-            <h4>Бухгалтер в Seattle и Federal Way</h4>
-            <p>Бухгалтерская поддержка для бизнеса в Seattle, Federal Way и Washington State: QuickBooks, cleanup, payroll, sales tax и подготовка к налогам.</p>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-small-business-bookkeeper-services.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Бухгалтерия · Гайд · 8 мин · Апрель 2026</span>
+            <h4>Бухгалтер для бизнеса в Сиэтле и Федерал-Уэе</h4>
+            <p>Как связать ежедневный учёт, QuickBooks и документы бизнеса, чтобы отчёты были понятными.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
-          <a class="blog-article-card" href="/ru/blog/nalogovaya-deklaraciya-seattle.html" data-topic="tax-preparation" data-category="Налоговая подготовка" data-type="Гайд" data-read-time="8 мин" data-date="2026-04" data-month="Апрель 2026" data-language="ru" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Налоговая подготовка &middot; Гайд &middot; 8 мин &middot; Апрель 2026</span>
-            <h4>Налоговая декларация в Seattle</h4>
-            <p>Подготовка налоговой декларации в Seattle, Federal Way и Washington State: документы, QuickBooks, cleanup, payroll, sales tax и tax return.</p>
+          <a class="blog-article-card" href="/ru/blog/nalogovaya-deklaraciya-seattle.html" data-topic="tax-preparation" data-category="Налоговые декларации" data-type="Гайд" data-read-time="8 мин" data-date="2026-04" data-month="Апрель 2026" data-language="ru" data-featured="false" data-visual="tax">
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-tax-return-guide.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Налоговые декларации · Гайд · 8 мин · Апрель 2026</span>
+            <h4>Подготовка налоговой декларации в Сиэтле</h4>
+            <p>Какие документы личного и малого бизнеса могут понадобиться перед подготовкой декларации.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/ru/blog/sales-tax-2026.html" data-topic="sales-tax" data-category="Sales tax" data-type="Гайд" data-read-time="9 мин" data-date="2026-04" data-month="Апрель 2026" data-language="ru" data-featured="false" data-visual="sales-tax">
-          <span class="blog-doc-visual blog-doc-visual--sales-tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Sales tax &middot; Гайд &middot; 9 мин &middot; Апрель 2026</span>
-            <h4>Налог с продаж / Sales Tax в США: отчётность и документы</h4>
-            <p>Что проверить перед подготовкой отчётности по налогу с продаж / Sales Tax: продажи, облагаемые операции, данные QuickBooks и подтверждающие документы.</p>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/sales-tax-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Sales tax · Гайд · 9 мин · Апрель 2026</span>
+            <h4>Налог с продаж в США: отчётность и документы</h4>
+            <p>Как сопоставить данные продаж, возвратов, комиссий и собранного налога с бухгалтерскими записями.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
         </div>
@@ -268,25 +269,25 @@
       <div class="blog-month-section" data-blog-month>
         <h3>Март 2026</h3>
         <div class="blog-article-grid">
-          <a class="blog-article-card" href="/ru/blog/podgotovka-nalogovoy-deklaracii-ssha.html" data-topic="tax-preparation checklists" data-category="Налоговая подготовка" data-type="Гайд" data-read-time="12 мин" data-date="2026-03" data-month="Март 2026" data-language="ru" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Налоговая подготовка &middot; Гайд &middot; 12 мин &middot; Март 2026</span>
+          <a class="blog-article-card" href="/ru/blog/podgotovka-nalogovoy-deklaracii-ssha.html" data-topic="tax-preparation checklists" data-category="Налоговые декларации" data-type="Гайд" data-read-time="12 мин" data-date="2026-03" data-month="Март 2026" data-language="ru" data-featured="false" data-visual="tax">
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/us-tax-return-preparation.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Налоговые декларации · Гайд · 12 мин · Март 2026</span>
             <h4>Подготовка налоговой декларации в США</h4>
-            <p>Какие документы собрать перед подачей: доходы, расходы, QuickBooks, payroll, sales tax, прошлые декларации и cleanup.</p>
+            <p>Что собрать по доходам, расходам и документам личного или малого бизнеса перед подачей.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/ru/blog/quickbooks-uchet-ssha-ezhemesyachnyy-cheklist.html" data-topic="quickbooks checklists" data-category="QuickBooks" data-type="Чек-лист" data-read-time="10 мин" data-date="2026-03" data-month="Март 2026" data-language="ru" data-featured="false" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">QuickBooks &middot; Чек-лист &middot; 10 мин &middot; Март 2026</span>
-            <h4>QuickBooks в США: ежемесячный чек-лист учета</h4>
-            <p>Ежемесячная логика сверок, категорий, отчётов и проверки данных в QuickBooks.</p>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/quickbooks-online-bookkeeping-monthly-close.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">QuickBooks · Чек-лист · 10 мин · Март 2026</span>
+            <h4>QuickBooks в США: ежемесячный чек-лист учёта</h4>
+            <p>Как сверить счета, проверить категории и разобраться с вопросами до закрытия месяца.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
-          <a class="blog-article-card" href="/ru/blog/nalogovaya-deklaraciya-ssha-cheklist-dokumentov-2026.html" data-topic="tax-preparation checklists" data-category="Налоговая подготовка" data-type="Чек-лист" data-read-time="10 мин" data-date="2026-03" data-month="Март 2026" data-language="ru" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Налоговая подготовка &middot; Чек-лист &middot; 10 мин &middot; Март 2026</span>
-            <h4>Налоговая декларация в США: чек-лист документов для бизнеса и физлиц</h4>
-            <p>Какие документы собрать для tax return в США: доходы, расходы, QuickBooks, payroll, contractors, sales tax, notices и prior returns.</p>
+          <a class="blog-article-card" href="/ru/blog/nalogovaya-deklaraciya-ssha-cheklist-dokumentov-2026.html" data-topic="tax-preparation checklists" data-category="Налоговые декларации" data-type="Чек-лист" data-read-time="10 мин" data-date="2026-03" data-month="Март 2026" data-language="ru" data-featured="false" data-visual="tax">
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/washington-tax-preparation-checklist-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Налоговые декларации · Чек-лист · 10 мин · Март 2026</span>
+            <h4>Налоговая декларация: чек-лист для бизнеса и физлиц</h4>
+            <p>Какие категории документов проверить перед подготовкой личной или бизнес-декларации.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
         </div>
@@ -296,31 +297,31 @@
         <h3>Февраль 2026</h3>
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/ru/blog/buhgalter-seattle-quickbooks.html" data-topic="quickbooks guides" data-category="Гайд" data-type="Гайд" data-read-time="11 мин" data-date="2026-02" data-month="Февраль 2026" data-language="ru" data-featured="false" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">QuickBooks &middot; Гайд &middot; 11 мин &middot; Февраль 2026</span>
-            <h4>Бухгалтерия в Seattle и QuickBooks</h4>
-            <p>Как бизнесу в районе Seattle подготовить QuickBooks, чеки, банковские данные и учёт к cleanup / наведению порядка, catch-up / восстановлению учёта или ежемесячному сопровождению.</p>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-quickbooks-bookkeeping.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">QuickBooks · Гайд · 11 мин · Февраль 2026</span>
+            <h4>Бухгалтерия в QuickBooks для бизнеса в Сиэтле</h4>
+            <p>Как держать записи в порядке, проверять счета и готовить понятные отчёты.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/ru/blog/washington-bookkeeping-quickbooks.html" data-topic="washington bookkeeping quickbooks" data-category="QuickBooks" data-type="Гайд" data-read-time="11 мин" data-date="2026-02" data-month="Февраль 2026" data-language="ru" data-featured="false" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">QuickBooks &middot; Гайд &middot; 11 мин &middot; Февраль 2026</span>
-            <h4>Бухгалтерия и QuickBooks в Washington State</h4>
-            <p>Что организовать в QuickBooks для бизнеса в Washington State: доходы, расходы, документы Department of Revenue, налог с продаж, зарплатные отчёты и подготовку к налоговой работе.</p>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/washington-bookkeeping-quickbooks.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">QuickBooks · Гайд · 11 мин · Февраль 2026</span>
+            <h4>Учёт в QuickBooks для бизнеса в штате Вашингтон</h4>
+            <p>Как сопоставить банковские выписки, учёт и применимые документы отчётности штата.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/ru/blog/payroll-2026.html" data-topic="payroll checklists" data-category="Payroll" data-type="Гайд" data-read-time="10 мин" data-date="2026-02" data-month="Февраль 2026" data-language="ru" data-featured="false" data-visual="payroll">
-          <span class="blog-doc-visual blog-doc-visual--payroll" aria-hidden="true"></span>
-          <span class="blog-card-meta">Payroll &middot; Гайд &middot; 10 мин &middot; Февраль 2026</span>
-            <h4>Payroll в США: документы и квартальные отчёты</h4>
-            <p>Какие документы по зарплате, сотрудникам, подрядчикам и квартальным отчётам стоит подготовить для аккуратной бухгалтерии и налоговой работы.</p>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/payroll-2026.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Payroll · Гайд · 10 мин · Февраль 2026</span>
+            <h4>Зарплата и квартальная отчётность: документы для бизнеса</h4>
+            <p>Какие записи по сотрудникам, платежам и ведомствам важно сверять с бухгалтерией.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
-          <a class="blog-article-card" href="/ru/blog/nalogovaya-deklaraciya-usa-udalenno-cheklist.html" data-topic="tax-preparation" data-category="Налоговая подготовка" data-type="Гайд" data-read-time="12 мин" data-date="2026-02" data-month="Февраль 2026" data-language="ru" data-featured="false" data-visual="tax">
-          <span class="blog-doc-visual blog-doc-visual--tax" aria-hidden="true"></span>
-          <span class="blog-card-meta">Налоговая подготовка &middot; Гайд &middot; 12 мин &middot; Февраль 2026</span>
+          <a class="blog-article-card" href="/ru/blog/nalogovaya-deklaraciya-usa-udalenno-cheklist.html" data-topic="tax-preparation notices" data-category="Налоговые декларации" data-type="Гайд" data-read-time="12 мин" data-date="2026-02" data-month="Февраль 2026" data-language="ru" data-featured="false" data-visual="tax">
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/us-tax-return-prep-remote-checklist.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Налоговые декларации · Гайд · 12 мин · Февраль 2026</span>
             <h4>Удалённая подготовка налоговой декларации</h4>
-            <p>Чеклист документов для удалённой подготовки налоговой декларации в США: доходы, расходы, бизнес-данные и безопасная передача файлов.</p>
+            <p>Как составить понятный перечень документов по человеку, компании и налоговому году.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
         </div>
@@ -331,30 +332,30 @@
         <div class="blog-article-grid">
           <a class="blog-article-card" href="/ru/start-here/" data-topic="business-setup bookkeeping tax-preparation payroll sales-tax checklists" data-category="С чего начать" data-type="Гайд" data-read-time="4 мин" data-date="2026-01" data-month="Январь 2026" data-language="ru" data-featured="false" data-visual="consulting">
           <span class="blog-doc-visual blog-doc-visual--consulting" aria-hidden="true"></span>
-          <span class="blog-card-meta">С чего начать &middot; Гайд &middot; 4 мин &middot; Январь 2026</span>
+          <span class="blog-card-meta">С чего начать · Гайд · 4 мин · Январь 2026</span>
             <h4>С чего начать работу с Financial Stream</h4>
-            <p>Выберите вашу ситуацию, посмотрите что подготовить и получите понятный первый шаг.</p>
+            <p>Опишите, что вызывает вопросы, чтобы определить подходящее направление помощи.</p>
             <span class="blog-card-cta">Открыть материал <span aria-hidden="true">→</span></span>
           </a>
-          <a class="blog-article-card" href="/ru/blog/irs-2026-inflation-adjustments.html" data-topic="tax-preparation financial-consulting updates" data-category="Налоговая подготовка" data-type="IRS update" data-read-time="6 мин" data-date="2026-01" data-month="Январь 2026" data-language="ru" data-featured="false" data-visual="consulting">
-          <span class="blog-doc-visual blog-doc-visual--consulting" aria-hidden="true"></span>
-          <span class="blog-card-meta">Налоговая подготовка &middot; IRS update &middot; 6 мин &middot; Январь 2026</span>
-            <h4>IRS Inflation Adjustments 2026: что проверить перед подачей налогов</h4>
-            <p>Что означают IRS inflation adjustments 2026 и какие документы стоит проверить физлицам и владельцам бизнеса в США перед подготовкой налоговой декларации.</p>
+          <a class="blog-article-card" href="/ru/blog/irs-2026-inflation-adjustments.html" data-topic="tax-preparation financial-consulting updates" data-category="Налоговые декларации" data-type="Изменения IRS" data-read-time="6 мин" data-date="2026-01" data-month="Январь 2026" data-language="ru" data-featured="false" data-visual="consulting">
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/irs-2026-inflation-adjustments.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Налоговые декларации · Изменения IRS · 6 мин · Январь 2026</span>
+            <h4>Индексация налоговых показателей IRS на 2026 год</h4>
+            <p>Какие изменения имеют значение для вашей ситуации и что проверить перед подготовкой декларации.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/ru/blog/quickbooks-healthy-books.html" data-topic="quickbooks" data-category="Гайд" data-type="Гайд" data-read-time="11 мин" data-date="2026-01" data-month="Январь 2026" data-language="ru" data-featured="false" data-visual="quickbooks">
-          <span class="blog-doc-visual blog-doc-visual--quickbooks" aria-hidden="true"></span>
-          <span class="blog-card-meta">QuickBooks &middot; Гайд &middot; 11 мин &middot; Январь 2026</span>
-            <h4>QuickBooks без хаоса</h4>
-            <p>Как поддерживать QuickBooks в порядке: банковские подключения, категории, чеки, cleanup / наведение порядка в учёте и регулярная сверка данных.</p>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/quickbooks-healthy-books.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">QuickBooks · Гайд · 11 мин · Январь 2026</span>
+            <h4>QuickBooks без хаоса: как поддерживать учёт в порядке</h4>
+            <p>Как заметить несверенные счета, двойные записи и непонятные остатки в QuickBooks.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
           <a class="blog-article-card" href="/ru/blog/seattle-area-accountant-bookkeeper.html" data-topic="bookkeeping tax-preparation payroll sales-tax" data-category="Бухгалтерия" data-type="Гайд" data-read-time="10 мин" data-date="2026-01" data-month="Январь 2026" data-language="ru" data-featured="false" data-visual="bookkeeping">
-          <span class="blog-doc-visual blog-doc-visual--bookkeeping" aria-hidden="true"></span>
-          <span class="blog-card-meta">Бухгалтерия &middot; Гайд &middot; 10 мин &middot; Январь 2026</span>
-            <h4>Бухгалтер, bookkeeper или tax preparer в Seattle area</h4>
-            <p>Не знаете, нужен bookkeeper, бухгалтер, tax preparer, payroll, sales tax или cleanup? Разбор, с какого шага начать владельцу бизнеса в США.</p>
+          <img class="fs-r4-thumb fs-r4-landscape-cover" alt="" src="/assets/fs-r4-covers/seattle-area-accountant-bookkeeper.webp" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="blog-card-meta">Бухгалтерия · Гайд · 10 мин · Январь 2026</span>
+            <h4>Бухгалтер или специалист по налогам: с чего начать</h4>
+            <p>Как определить, нужна ли сначала проверка учёта, подготовка декларации или разбор отчётности.</p>
             <span class="blog-card-cta">Читать материал <span aria-hidden="true">→</span></span>
           </a>
         </div>
@@ -366,11 +367,11 @@
   <section class="blog-contact-section fade-in" aria-labelledby="blog-contact-title">
     <div class="container blog-contact-strip blog-contact-strip--dark">
       <div>
-        <h2 id="blog-contact-title">Нужно применить это к вашей ситуации?</h2>
-        <p>Опишите контекст, направление услуги, год или период и что именно непонятно. Financial Stream поможет определить следующий практический шаг.</p>
+        <h2 id="blog-contact-title">Остался вопрос по вашему бизнесу?</h2>
+        <p>Расскажите, какой вопрос возник, за какой период и что уже известно. Financial Stream поможет выбрать следующий шаг. Не указывайте конфиденциальные данные и не присылайте документы в первом сообщении.</p>
       </div>
       <div class="blog-contact-actions">
-        <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a>
+        <a class="btn btn-primary" href="/ru/contact/#structured-request">Описать задачу</a>
         <a class="btn btn-secondary" href="/ru/services/">Посмотреть услуги</a>
       </div>
     </div>
@@ -383,7 +384,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Бухгалтерское и налоговое сопровождение малого бизнеса в США.</p></div>
       <nav aria-label="Услуги в футере"><h3 class="footer-title">Услуги</h3><ul class="footer-links"><li><a href="/ru/services/company-formation.html">Регистрация бизнеса</a></li><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж / Sales Tax и DOR</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul></nav>
-      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li></ul></nav>
+      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li><li><a href="/ru/start-here/">С чего начать?</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#structured-request">Оставить запрос</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. Все права защищены.</p><nav class="footer-legal" aria-label="Юридические ссылки"><a href="/ru/privacy-policy.html">Политика конфиденциальности</a><a href="/ru/terms-and-conditions.html">Условия использования</a><a href="/ru/sms-consent.html">Согласие на SMS</a><a href="/blog/" hreflang="en" lang="en">EN</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/ru/" target="_blank" rel="noopener nofollow" aria-label="Сайт разработан ProAI Expert"><span class="fs-studio-label">Сайт разработан</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

@@ -32,8 +32,13 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell-pages.css">
+<script defer src="/assets/js/fs-r4-shell-pages.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
 </head>
 <body class="proto-body proto-page start-orientation-page">
+<a class="fs-r4-skip" href="#fs-main-content">Skip to main content</a>
 <div class="proto-bg" aria-hidden="true"></div>
 
 <header class="site-header" data-fs-shared-header>
@@ -42,9 +47,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="/services/">Services</a>
+      <div class="fs-r4-nav-service"><a href="/services/">Services</a><details><summary aria-label="Show all services"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/services/company-formation.html">Business setup</a><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a><a href="/services/tax-returns.html">Tax return preparation</a><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a><a href="/services/financial-consulting.html">Financial consulting</a></div></details></div>
       <a href="/about/">About</a>
       <a href="/blog/">Materials</a>
+      <a href="/start-here/" aria-current="page">Start here</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="header-actions">
@@ -55,9 +61,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav">
     <nav class="site-nav" aria-label="Mobile navigation">
-      <a href="/services/">Services</a>
+      <div class="fs-r4-nav-service"><a href="/services/">Services</a><details><summary aria-label="Show all services"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/services/company-formation.html">Business setup</a><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a><a href="/services/tax-returns.html">Tax return preparation</a><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a><a href="/services/financial-consulting.html">Financial consulting</a></div></details></div>
       <a href="/about/">About</a>
       <a href="/blog/">Materials</a>
+      <a href="/start-here/" aria-current="page">Start here</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="header-actions">
@@ -67,43 +74,18 @@
   </div>
 </header>
 
-<main class="start-orientation-main">
-  <section class="start-orientation-hero">
-    <div class="container start-orientation-hero__grid">
-      <div class="start-orientation-hero__copy fade-in">
-        <div class="eyebrow">Start Here</div>
-        <h1>Not sure where to start?</h1>
-        <p class="lead">Choose the situation closest to your question. Financial Stream can help you understand whether the next step is bookkeeping, tax preparation, payroll, Sales Tax / DOR, business setup, document review, materials, or a structured request.</p>
-        <div class="start-orientation-actions">
-          <a class="btn btn-primary" href="/contact/#structured-request">Start a structured request</a>
-          <a class="btn btn-secondary" href="/services/">Compare services</a>
-          <a class="start-orientation-text-link" href="/blog/">Read materials first</a>
-        </div>
-      </div>
-      <aside class="start-process-map fade-in" aria-label="Decision path from situation to next step">
-        <div class="start-process-map__label">Decision path</div>
-        <ol class="start-process-map__steps">
-          <li><span>01</span><strong>Situation</strong><small>What is in front of you?</small></li>
-          <li><span>02</span><strong>Context</strong><small>Records, year, period, notice, or document type</small></li>
-          <li><span>03</span><strong>Route</strong><small>Services, materials, document review, or request</small></li>
-          <li><span>04</span><strong>Next step</strong><small>Send one structured request when ready</small></li>
-        </ol>
-      </aside>
-    </div>
-  </section>
-
-  <section class="start-section" id="options">
+<main class="start-orientation-main r4-page r4-start-page" id="fs-main-content" tabindex="-1"><section class="r4-start-hero" aria-labelledby="r4-start-title"><div class="r4-wrap r4-layout"><div><p class="r4-kicker">Start here</p><h1 id="r4-start-title">Not sure which service fits?</h1><p class="r4-deck">Choose the situation closest to yours. We can help you decide which service fits, what is urgent and what to include in a first message.</p><div class="r4-actions"><a class="r4-primary" href="#r4-orientation">Answer three questions <span aria-hidden="true">↓</span></a></div></div><div class="r4-orient" id="r4-orientation" tabindex="-1" data-r4-orient><h2 class="r4-orient-heading">Three questions, no information sent</h2><div class="r4-orient-progress" aria-label="Your orientation"><span class="r4-orient-progress-note" data-r4-orient-note>Choose the situation, then clarify timing and readiness.</span><ol class="r4-orient-rail" aria-hidden="true"><li data-r4-progress="1" data-status="current"><span>01</span>Situation</li><li data-r4-progress="2" data-status="waiting"><span>02</span>Timing</li><li data-r4-progress="3" data-status="waiting"><span>03</span>Readiness</li></ol></div><fieldset><legend><label for="r4-q1">01 / What do you need help with?</label></legend><select id="r4-q1" data-r4-q="1"><option value="">Choose your situation</option><option value="qb">Bookkeeping or QuickBooks</option><option value="tax">Tax return preparation</option><option value="consult">A notice or letter</option><option value="payroll">Payroll / L&amp;I</option><option value="sales">Sales Tax / DOR</option><option value="formation">Business formation</option><option value="unknown">Not sure yet</option></select></fieldset><fieldset><legend><label for="r4-q2">02 / Is there a deadline?</label></legend><select id="r4-q2" data-r4-q="2"><option value="unknown">Not sure</option><option value="yes">A specific deadline</option><option value="no">No fixed deadline</option></select></fieldset><fieldset><legend><label for="r4-q3">03 / What do you know so far?</label></legend><select id="r4-q3" data-r4-q="3"><option value="unknown">Still clarifying the situation</option><option value="period">I know the period and question</option><option value="records">I know the types of records I have</option></select></fieldset><div class="r4-orient-result" aria-live="polite"><strong data-r4-recommend>Choose a situation to see a suggested direction.</strong><p data-r4-guidance><strong>Before you write:</strong> tell us your state, business type, reporting period and types of records. If you already have an EIN, just say so. Do not include EIN, SSN/ITIN or bank account numbers, passwords, scans or tax returns in your first message.</p><a class="r4-textlink" data-r4-route href="/services/">Compare all services</a></div><noscript><p>You can choose a service in the list below.</p></noscript><nav class="r4-start-alternatives" aria-label="Other ways to begin"><a class="r4-secondary" href="/contact/#structured-request">Start a request</a><a class="r4-textlink" href="/services/">Compare all services</a><a class="r4-textlink" href="/blog/">Read materials</a></nav></div></div></section><section class="start-section" id="options">
     <div class="container">
       <div class="start-section-heading">
         <div class="eyebrow">Choose by situation</div>
-        <h2>Start with the closest path, then send context if you are ready.</h2>
-        <p>The cards below are lighter than the Services Hub. They route the first decision instead of replacing the full service pages.</p>
+        <h2>Find the service that matches your situation.</h2>
+        <p>Choose a situation to see the service and how it works.</p>
       </div>
       <div class="start-route-grid">
         <article class="start-route-card">
           <span>Bookkeeping / QuickBooks</span>
           <h3>I need bookkeeping / QuickBooks help.</h3>
-          <p>Useful context: current bookkeeping status, QuickBooks access, missing months, bank or credit card records, and what feels unclear.</p>
+          <p>Tell us whether you use QuickBooks, which months are missing, and what needs clarification. Do not send logins or records.</p>
           <a href="/services/quickbooks-bookkeeping.html">Review bookkeeping path</a>
         </article>
         <article class="start-route-card">
@@ -121,7 +103,7 @@
         <article class="start-route-card">
           <span>Payroll / L&amp;I</span>
           <h3>I need payroll / L&amp;I support.</h3>
-          <p>Useful context: payroll period, employee or contractor records, prior filings, L&amp;I documents, and reporting questions.</p>
+          <p>Useful context: payroll period, types of employee or contractor records, prior filings, L&amp;I documents, and reporting questions.</p>
           <a href="/services/payroll-li-quarterly.html">Review payroll path</a>
         </article>
         <article class="start-route-card">
@@ -133,7 +115,7 @@
         <article class="start-route-card">
           <span>Business setup</span>
           <h3>I am starting, changing, or closing a business.</h3>
-          <p>Useful context: state, entity type, EIN or registration status, activity summary, and the setup or closure question.</p>
+          <p>Useful context: state, entity type, whether you already have an EIN or registration (status only, not a number), activity summary, and the setup or closure question.</p>
           <a href="/services/company-formation.html">Review setup path</a>
         </article>
         <article class="start-route-card start-route-card--wide">
@@ -150,7 +132,7 @@
     <div class="container start-prep-layout">
       <div class="start-section-heading">
         <div class="eyebrow">Useful context before you start</div>
-        <h2>Prepare enough context to route the question clearly.</h2>
+        <h2>What to include in your first message</h2>
         <p>You do not need everything organized before choosing a path. Start with what you know now, and use the structured request when you are ready to share the situation.</p>
       </div>
       <div class="start-prep-list">
@@ -172,7 +154,7 @@
     <div class="container">
       <div class="start-section-heading">
         <div class="eyebrow">Where to go next</div>
-        <h2>Use the path that matches your level of clarity.</h2>
+        <h2>Choose how you’d like to begin</h2>
       </div>
       <div class="start-next-grid">
         <a href="/contact/#structured-request"><strong>Start a structured request</strong><span>Best when you have a specific bookkeeping, tax, payroll, Sales Tax, setup, or document question.</span></a>
@@ -182,7 +164,7 @@
       </div>
       <aside class="start-safe-note">
         <strong>Before sending sensitive information</strong>
-        <p>Start with the situation, document types, year or period, and what is unclear. Do not send full SSNs, passwords, account credentials, bank logins, passport scans, full tax documents, or sensitive owner/employee data through unsecured messages.</p>
+        <p><strong>Before you write:</strong> tell us your state, business type, reporting period and types of records. If you already have an EIN, just say so. Do not include EIN, SSN/ITIN or bank account numbers, passwords, scans or tax returns in your first message.</p>
       </aside>
     </div>
   </section>
@@ -224,7 +206,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Accounting, bookkeeping, payroll, and tax support for small businesses in the U.S.</p></div>
       <nav aria-label="Footer services"><h3 class="footer-title">Services</h3><ul class="footer-links"><li><a href="/services/company-formation.html">Business setup</a></li><li><a href="/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a></li><li><a href="/services/sales-tax-dor-reporting.html">Sales Tax / DOR reporting</a></li><li><a href="/services/payroll-li-quarterly.html">Payroll / L&amp;I reporting</a></li><li><a href="/services/tax-returns.html">Tax return preparation</a></li><li><a href="/services/financial-consulting.html">Financial consulting</a></li></ul></nav>
-      <nav aria-label="Footer navigation"><h3 class="footer-title">Navigation</h3><ul class="footer-links"><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/blog/">Materials</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+      <nav aria-label="Footer navigation"><h3 class="footer-title">Navigation</h3><ul class="footer-links"><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/blog/">Materials</a></li><li><a href="/contact/">Contact</a></li><li><a href="/start-here/" aria-current="page">Start here</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Contact</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/contact/#structured-request">Start a request</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. All rights reserved.</p><nav class="footer-legal" aria-label="Legal links"><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-conditions.html">Terms of Use</a><a href="/sms-consent.html">SMS Consent</a><a href="/ru/start-here/" hreflang="ru" lang="ru">RU</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/" target="_blank" rel="noopener nofollow" aria-label="Website by ProAI Expert"><span class="fs-studio-label">Website by</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

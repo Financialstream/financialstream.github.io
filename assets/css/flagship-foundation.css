@@ -1,7 +1,7 @@
 /* Financial Stream V4 local-review foundation — page-scoped, no sitewide effect */
 .flagship-article {
   margin: 0;
-  min-width: 320px;
+  min-width: 0;
   font-family: Inter, Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.5;

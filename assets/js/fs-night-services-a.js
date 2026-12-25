@@ -1,0 +1,2 @@
+/* Motion supplements native HTML. Radios/details work with JavaScript disabled. */
+(()=>{if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.add('fsa-visual-in');io.unobserve(e.target)}}},{threshold:.18});document.querySelectorAll('.fsa-sample, .fsa-entries').forEach(el=>io.observe(el))})();

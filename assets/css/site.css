@@ -93,7 +93,7 @@ button {
 }
 
 .proto-body {
-  min-width: 320px;
+  min-width: 0;
 }
 
 .proto-page {

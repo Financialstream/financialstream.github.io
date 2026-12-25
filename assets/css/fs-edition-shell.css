@@ -1,0 +1,23 @@
+/* Scope: canonical updated services and articles only. HOME and protected editorial masters do not load this file. */
+header.site-header[data-fs-shared-header] .header-actions a.btn.btn-primary,
+header.site-header[data-fs-shared-header] .mobile-panel-actions a.btn.btn-primary,
+header.site-header[data-fs-shared-header] .site-header__panel a.btn.btn-primary {
+  min-height:44px;border:1px solid #8ba7b2;border-radius:7px;padding:9px 13px;
+  color:#18394b;background:#f9fbfc;box-shadow:none;backdrop-filter:none;
+  font:700 .85rem/1.25 Inter,Arial,sans-serif;letter-spacing:-.01em;
+  text-align:center;white-space:normal;text-decoration:none;transform:none;
+}
+header.site-header[data-fs-shared-header] .header-actions a.btn.btn-primary:hover,
+header.site-header[data-fs-shared-header] .site-header__panel a.btn.btn-primary:hover {color:#123346;background:#e8f0f3;border-color:#446c7a}
+header.site-header[data-fs-shared-header] a:focus-visible,
+header.site-header[data-fs-shared-header] button:focus-visible,
+footer.fs-shared-footer a:focus-visible {outline:2px solid #27758a;outline-offset:4px}
+header.site-header[data-fs-shared-header] .lang-switch a {min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.fs-ed-skip {position:fixed;top:8px;left:16px;z-index:10001;transform:translateY(-180%);background:#16394a;color:#fff;border-radius:5px;padding:.65rem 1rem;font:650 1rem/1.35 Inter,Arial,sans-serif}
+.fs-ed-skip:focus {transform:none;color:#fff;outline:3px solid #80c4cc}
+@media(max-width:1024px){
+ header.site-header[data-fs-shared-header] .site-header__inner .logo-wrap {max-width:min(47vw,170px);min-width:0}
+ header.site-header[data-fs-shared-header] .site-header__inner .logo-image {width:auto;max-width:100%;height:auto;max-height:44px;object-fit:contain}
+ header.site-header[data-fs-shared-header] .site-header__panel a.btn.btn-primary {display:flex;align-items:center;justify-content:center;width:100%}
+}
+@media(max-width:360px){header.site-header[data-fs-shared-header] .site-header__inner .logo-wrap {max-width:clamp(106px,41vw,144px)}}

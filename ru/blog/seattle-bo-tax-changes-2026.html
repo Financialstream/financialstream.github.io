@@ -36,13 +36,23 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://financialstreamllc.com/ru/"},{"@type":"ListItem","position":2,"name":"Материалы","item":"https://financialstreamllc.com/ru/blog/"},{"@type":"ListItem","position":3,"name":"Seattle B&O Tax 2026: новый порог $2 млн, filing и подготовка bookkeeping","item":"https://financialstreamllc.com/ru/blog/seattle-bo-tax-changes-2026.html"}]}
 </script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что такое Seattle B&O tax?","acceptedAnswer":{"@type":"Answer","text":"Seattle B&O tax — это city-level business and occupation tax для business activity в Seattle. Его часто называют gross receipts tax, потому что расчёт начинается с revenue / gross income, а не с net profit."}},{"@type":"Question","name":"Что изменилось в Seattle B&O tax с 2026 года?","acceptedAnswer":{"@type":"Answer","text":"С January 1, 2026 threshold увеличивается с $100,000 до $2 million, а для taxpayers с taxable revenue above threshold появляется отдельная $2 million standard deduction."}},{"@type":"Question","name":"Если мой бизнес ниже $2 million, нужно ли filing?","acceptedAnswer":{"@type":"Answer","text":"Да. По официальной логике City of Seattle, бизнес ниже threshold всё равно должен file return и report $0 tax due."}},{"@type":"Question","name":"Threshold и standard deduction дают $4 million exemption?","acceptedAnswer":{"@type":"Answer","text":"Нет. Threshold и standard deduction — separate concepts. Они не складываются в $4 million exemption."}},{"@type":"Question","name":"Seattle city B&O tax и Washington state B&O tax — это одно и то же?","acceptedAnswer":{"@type":"Answer","text":"Нет. Seattle city B&O tax администрируется City of Seattle. Washington state B&O tax администрируется Washington Department of Revenue. Их нужно рассматривать отдельно."}},{"@type":"Question","name":"Какие QuickBooks records нужны для Seattle B&O review?","acceptedAnswer":{"@type":"Answer","text":"Нужны revenue by period, Seattle-sourced revenue, sales reports, invoices, POS/payment processor summaries, reconciled bank and credit card accounts, Sales Tax records, Washington DOR filings и prior Seattle returns, если применимо."}},{"@type":"Question","name":"Может ли bookkeeping cleanup помочь перед filing?","acceptedAnswer":{"@type":"Answer","text":"Да. Cleanup помогает привести records в порядок, reconcile accounts и понять revenue by period/source/activity. Но он не гарантирует tax result и не заменяет professional tax advice."}}]}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что именно облагает городской B&O?","acceptedAnswer":{"@type":"Answer","text":"Налог относится к предпринимательской деятельности в Сиэтле и исходит из выручки, а не просто из чистой прибыли."}},{"@type":"Question","name":"Что изменилось с 2026 года?","acceptedAnswer":{"@type":"Answer","text":"Городской порог увеличился со 100 тыс. до 2 млн долларов. Стандартный вычет — отдельное правило."}},{"@type":"Question","name":"Нужен ли отчёт ниже порога?","acceptedAnswer":{"@type":"Answer","text":"Да, городской отчёт подают и при нулевой сумме налога. Проверьте назначенную частоту подачи."}},{"@type":"Question","name":"Порог и вычет вместе освобождают 4 млн долларов?","acceptedAnswer":{"@type":"Answer","text":"Нет. Порог и вычет выполняют разные функции."}},{"@type":"Question","name":"Нужно ли отдельно проверять правила штата?","acceptedAnswer":{"@type":"Answer","text":"Да. Вашингтон и Сиэтл отдельно администрируют свои налоги B&O."}},{"@type":"Question","name":"Какие записи полезны для проверки?","acceptedAnswer":{"@type":"Answer","text":"Подойдут данные о продажах по периоду, территории и виду деятельности, отчёты платёжных платформ, сверенные выписки и предыдущие декларации."}},{"@type":"Question","name":"Сверка QuickBooks определяет, сколько налогов платить?","acceptedAnswer":{"@type":"Answer","text":"Нет. Она выявляет несоответствия в учёте и помогает собрать исходные данные. Применимые налоговые правила проверяют отдельно."}}]}</script>
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+<link rel="stylesheet" href="/assets/fs-night-editorial.css">
+<script defer src="/assets/fs-night-editorial.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-edition-shell.css">
+<link rel="stylesheet" href="/assets/fs-r4-editorial.css">
+<script defer src="/assets/fs-r4-editorial.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+
+<link rel="stylesheet" href="/assets/fs-r4-cover-integration.css">
+<link rel="stylesheet" href="/assets/css/r5-editorial.css">
+<script defer src="/assets/js/r5-editorial.js"></script>
 </head>
 <body class="proto-body proto-page article-page">
+<a class="fs-ed-skip" href="#fs-main-content">К основному содержанию</a>
 <div class="proto-bg" aria-hidden="true"></div>
 <header class="site-header" data-fs-shared-header>
   <div class="container site-header__inner">
@@ -50,9 +60,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Основная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/" aria-current="location">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -63,9 +74,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav-ru">
     <nav class="site-nav" aria-label="Мобильная навигация RU">
-      <a href="/ru/services/">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/" aria-current="location">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -74,110 +86,147 @@
     </div>
   </div>
 </header>
-<main>
+<main id="fs-main-content" class="fsx-journal" data-edition="bulletin" tabindex="-1">
+<div class="fs-r4-progress" aria-hidden="true"><i></i></div>
 <section class="article-shell">
 <div class="container">
 <nav class="article-breadcrumbs fade-in" aria-label="Breadcrumbs"><a href="../../ru/">Главная</a><a href="/ru/blog/">Материалы</a><span>Seattle B&amp;O Tax 2026: новый порог $2 млн, filing и подготовка bookkeeping</span></nav>
 <div class="article-hero">
-<div class="article-hero__copy fade-in"><div class="eyebrow">Seattle tax update</div><h1>Seattle B&amp;O Tax 2026: новый порог $2 млн, filing и подготовка bookkeeping</h1><p class="lead">С 2026 года меняются правила Seattle B&amp;O tax: новый порог $2 млн, standard deduction и filing. Что проверить владельцу бизнеса в Seattle и как подготовить QuickBooks-записи.</p><div class="article-meta-row"><span>Seattle B&amp;O</span><span>Tax update</span><span>8 мин</span><span>Май 2026</span></div></div>
-<aside class="article-visual-card article-visual-card--image fade-in" aria-label="Seattle B&O Tax 2026 visual"><img src="/assets/img/articles/seattle-bo-tax-2026-hero.png" alt="Иллюстрация в glass-style для подготовки bookkeeping records и Seattle B&O tax filing с визуальным акцентом на порог $2 million" width="1200" height="800" loading="eager" decoding="async"></aside>
+<div class="article-hero__copy fade-in"><div class="eyebrow">FINANCIAL STREAM  /  НАЛОГОВЫЙ ОБЗОР</div><h1>Seattle B&amp;O Tax 2026: новый порог $2 млн, filing и подготовка bookkeeping</h1><p class="lead">Городской налог B&amp;O и налог B&amp;O штата Вашингтон — не одно и то же. Вот какие записи проверить перед отчётом в Сиэтле и где уточнить правила на 2026 год.</p><div class="fsx-byline"><span class="fsx-author-sign" aria-hidden="true">FS</span><span><small>Автор материала</small><strong>Financial Stream LLC</strong></span><span class="fsx-byline-rule" aria-hidden="true"></span><span>8 мин</span><time datetime="2026-05-31">31.05.2026</time></div></div>
+<aside class="article-visual-card article-visual-card--image fade-in" aria-label="Seattle B&amp;O Tax 2026 visual"><img src="/assets/fs-r4-covers/seattle-bo-tax-changes-2026.webp" alt="Абстрактный деловой силуэт Сиэтла и открытый металлический порог" width="1200" height="675" loading="eager" decoding="async" class="fs-r4-landscape-cover"><span class="fsx-folio" aria-hidden="true">FS <i></i> Налоговый обзор</span></aside>
 </div>
 <div class="article-layout">
 <article class="article-content fade-in">
-<p>С 1 января 2026 года меняются правила Seattle B&amp;O tax. Для многих владельцев малого бизнеса в Seattle это важное изменение: порог Seattle city B&amp;O tax увеличивается с $100,000 до $2 million, а для бизнесов выше порога появляется отдельная $2 million standard deduction.</p>
-<p>Но главный вывод не в том, что “налог отменили”. Более точный вопрос: нужно ли вашему бизнесу filing, как правильно показать gross receipts / taxable revenue, какая classification применяется, и готовы ли ваши QuickBooks / bookkeeping records к reporting.</p>
-<p>Эта статья — общая информация для владельцев бизнеса. Она не является индивидуальной налоговой или юридической рекомендацией. Конкретную ситуацию нужно проверять по <a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes/seattle-shield-business-and-occupation-%28bando%29-tax-changes" rel="noopener" target="_blank">официальным материалам City of Seattle</a> и, при необходимости, с qualified tax professional.</p>
-<section class="article-note-box" aria-labelledby="key-takeaways-ru"><h2 id="key-takeaways-ru">Коротко: что меняется</h2><ul><li>Seattle B&amp;O tax changes вступают в силу January 1, 2026.</li><li>Порог Seattle B&amp;O tax увеличивается с $100,000 до $2 million.</li><li>$2 million standard deduction доступна для taxpayers, у которых taxable revenue выше threshold.</li><li>Threshold и standard deduction — это разные вещи.</li><li>$2 million threshold + $2 million standard deduction не означают “$4 million exemption”.</li><li>По официальной логике City of Seattle, бизнес ниже threshold всё равно должен file return и report $0 tax due.</li><li>Seattle city B&amp;O tax — это не то же самое, что Washington state B&amp;O tax.</li><li>Gross receipts, taxable revenue, classification, sourcing и reporting period имеют значение.</li><li>Clean QuickBooks / bookkeeping records помогают подготовиться к filing, но не гарантируют налоговый результат.</li></ul></section>
-<h2>Что такое Seattle B&amp;O tax и почему это не income tax</h2>
-<p>Seattle B&amp;O tax — это city-level business and occupation tax, связанный с business activity в Seattle. Его часто называют gross receipts tax, потому что расчёт начинается с revenue / gross income, а не с net profit.</p>
-<p>Это не federal income tax. В income tax обычно большое значение имеют expenses, profit, deductions и итоговая taxable income. В B&amp;O tax логика другая: ключевой вопрос часто начинается с gross receipts / gross income, classification и taxable revenue.</p>
-<p>Для владельца бизнеса это означает: нельзя просто посмотреть на Profit &amp; Loss и сказать “прибыли мало, значит Seattle B&amp;O не важен”. Нужно понимать, какая revenue относится к Seattle, какой reporting period, какая activity classification и какие deductions применимы.</p>
-<h2>Новый порог $2 million: что он означает</h2>
-<p>С 2026 года Seattle B&amp;O tax threshold увеличивается до $2 million.</p>
-<p>Упрощённо: если business taxable revenue ниже $2 million threshold, бизнес может не иметь Seattle B&amp;O tax due за этот calendar year.</p>
-<p>Но это не значит, что можно игнорировать Seattle filing. Threshold нужно оценивать аккуратно. Для этого может потребоваться проверить:</p>
-<ul><li>gross receipts / gross income;</li><li>Seattle-sourced revenue;</li><li>taxable revenue after applicable deductions other than the standard deduction;</li><li>business classification;</li><li>revenue по разным activity types;</li><li>reporting period;</li><li>notices или account updates от City of Seattle;</li><li>filing frequency: annual или quarterly.</li></ul>
-<p>Ошибка многих владельцев бизнеса — смотреть только на банковские поступления или общий оборот в QuickBooks. Для Seattle B&amp;O может быть важнее, как revenue классифицирована, к какому месту относится, за какой период отражена и какие deductions применимы.</p>
-<h2>Standard deduction $2 million: почему это не “$4 million exemption”</h2>
-<p><a href="https://www.seattle.gov/city-finance/about-city-finance/directors-rules/directors-rule-5-013" rel="noopener" target="_blank">$2 million standard deduction</a> — это отдельное правило. Оно не складывается с threshold в “$4 million exemption”.</p>
-<p>Логика такая:</p>
-<ul><li>если бизнес ниже $2 million threshold, Seattle B&amp;O tax может быть $0, и standard deduction обычно не применяется;</li><li>если бизнес at or above threshold, он может применить до $2 million standard deduction к taxable revenue за текущий calendar year;</li><li>unused deduction не переносится на будущий год;</li><li>standard deduction не создаёт credit.</li></ul>
-<p>Иначе говоря, threshold сначала помогает понять, subject to tax бизнес или нет. Standard deduction потом уменьшает taxable amount для тех, кто выше threshold.</p>
-<p>Это важное различие. Если владелец бизнеса думает “до $4 million можно ничего не делать”, это неправильная логика.</p>
-<h2>Нужно ли filing, если tax due = 0?</h2>
-<p>Да, по <a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes" rel="noopener" target="_blank">официальной логике City of Seattle</a>, бизнес ниже threshold всё равно должен file return и report $0 tax due.</p>
-<p>Это один из самых важных моментов для малого бизнеса. Бизнес может иметь $0 Seattle B&amp;O tax due, но всё равно должен complete and file Seattle B&amp;O tax return и report annual gross revenue.</p>
-<p>Практический вывод: “я ниже $2 million” не равно “я ничего не file”.</p>
-<p>Перед filing season владельцу бизнеса стоит проверить:</p>
-<ul><li>есть ли Seattle business license tax account;</li><li>какая filing frequency указана: annual или quarterly;</li><li>были ли notices от City of Seattle;</li><li>была ли business activity в Seattle;</li><li>нужно ли file return с $0 tax due;</li><li>нужно ли renew business license;</li><li>не изменился ли reporting context после 2026 rule changes.</li></ul>
-<p>Если есть сомнение, лучше проверить official City of Seattle guidance или обсудить ситуацию с qualified tax professional.</p>
-<h2>Seattle city B&amp;O vs Washington state B&amp;O</h2>
-<p>Seattle city B&amp;O tax и Washington state B&amp;O tax — это разные системы.</p>
-<p><a href="https://dor.wa.gov/taxes-rates/business-occupation-tax" rel="noopener" target="_blank">Washington state B&amp;O tax</a> администрируется Washington Department of Revenue. Это тоже gross receipts tax, основанный на value of products, gross proceeds of sale или gross income of the business. Washington state B&amp;O не работает как обычный income tax, где business expenses автоматически уменьшают taxable income.</p>
-<p>Seattle city B&amp;O tax администрируется отдельно City of Seattle. Seattle taxes file отдельно от state taxes.</p>
-<p>Поэтому изменение Seattle B&amp;O threshold в 2026 году не означает, что автоматически меняются Washington DOR filing, Washington state B&amp;O, Sales Tax или другие reporting obligations.</p>
-<p>Для bookkeeping это означает простое правило: Seattle city reporting и Washington state reporting нужно держать отдельно и понятно.</p>
-<h2>Seattle B&amp;O rates и classifications: что проверить перед filing</h2>
-<p>Seattle B&amp;O tax rates зависят от classification. У бизнеса может быть одна classification или несколько, если revenue приходит из разных activity types.</p>
-<p>Частые classification areas:</p>
-<ul><li>retail sales and retail services;</li><li>service and other business activities;</li><li>wholesaling;</li><li>manufacturing or extracting;</li><li>printing and publishing;</li><li>transporting freight for hire;</li><li>mixed business activities с несколькими revenue types.</li></ul>
-<p>City of Seattle публикует updated rates for 2026–2032 на официальной странице <a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes/tax-rates-and-classifications" rel="noopener" target="_blank">Tax Rates and Classifications</a>. Перед filing лучше проверять именно official City table, а не старые summaries или прошлогодние assumptions.</p>
-<p>Classification важна, потому что разные activities могут обрабатываться по-разному. Кроме того, City of Seattle указывает, что <a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes/certain-service-activities-reclassified-to-retail" rel="noopener" target="_blank">certain service activities are reclassified to retail</a> starting in 2026. В список входят advertising services, custom software, custom website development, information technology services, investigation/security services, live presentations и temporary staffing.</p>
-<p>Если classification непонятна, лучше проверить official City guidance или работать с qualified tax professional.</p>
-<h2>Какие records подготовить в QuickBooks</h2>
-<p>Перед Seattle B&amp;O filing или review владельцу бизнеса стоит подготовить records, которые показывают revenue и activity за правильный reporting period.</p>
-<p>Полезные документы и отчёты:</p>
-<ul><li>gross revenue by month, quarter, and year;</li><li>Seattle-sourced revenue;</li><li>revenue by service line, product line, or activity type;</li><li>QuickBooks Profit &amp; Loss;</li><li>QuickBooks sales and income reports;</li><li>invoices and customer payment records;</li><li>POS / marketplace / payment processor summaries;</li><li>reconciled bank and credit card accounts;</li><li>Sales Tax records, если бизнес collects sales tax;</li><li>Washington DOR filings, если применимо;</li><li>prior Seattle business license tax returns;</li><li>City of Seattle notices или account messages;</li><li>records for refunds, discounts, or deductions;</li><li>documents for multi-location или remote work revenue.</li></ul>
-<p>Цель не в том, чтобы “сделать красивые отчёты”. Цель — чтобы records были достаточно чистыми для review: revenue, classification, sourcing, deductions и filing status.</p>
-<h2>Как bookkeeping cleanup помогает перед Seattle B&amp;O filing</h2>
-<p><a href="/ru/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a> cleanup может помочь владельцу бизнеса увидеть реальную картину по revenue и records.</p>
-<p>Cleanup может выявить:</p>
-<ul><li>missing months;</li><li>unreconciled bank или credit card accounts;</li><li>duplicate transactions;</li><li>uncategorized income;</li><li>owner transfers, ошибочно записанные как income;</li><li>Sales Tax, смешанный с revenue categories;</li><li>customer payments, которые не совпадают с invoices;</li><li>POS totals, которые не совпадают с QuickBooks;</li><li>revenue, записанную в неправильный period;</li><li>income categories, которые не показывают business activity clearly.</li></ul>
-<p>Bookkeeping cleanup сам по себе не определяет tax liability. Он не заменяет City of Seattle guidance, Washington DOR guidance или professional tax advice. Но он помогает подготовить нормальную базу для filing review.</p>
-<h2>Частые ошибки владельцев бизнеса</h2>
-<h3>1. Думать, что “ниже $2 million” значит “не нужно file”</h3>
-<p>По официальной логике City of Seattle, бизнес ниже threshold всё равно должен file return и report $0 tax due.</p>
-<h3>2. Считать threshold и standard deduction как $4 million exemption</h3>
-<p>Это две разные вещи. Они не складываются в $4 million exemption.</p>
-<h3>3. Путать Seattle city B&amp;O и Washington state B&amp;O</h3>
-<p>Seattle city B&amp;O file отдельно от Washington state B&amp;O. Одно не заменяет другое.</p>
-<h3>4. Смотреть только на net profit</h3>
-<p>B&amp;O tax начинается не с net profit. Важны gross receipts, gross income, taxable revenue и classification.</p>
-<h3>5. Игнорировать classification</h3>
-<p>Если бизнес делает разные виды activity, revenue может относиться к разным classifications.</p>
-<h3>6. Откладывать QuickBooks cleanup до последнего момента</h3>
-<p>Если accounts не reconciled, transactions не categorized, а reports не совпадают с bank / POS, filing review становится сложнее.</p>
-<h2>Как Financial Stream может помочь</h2>
-<p>Financial Stream помогает владельцам малого бизнеса привести records в порядок, разобраться в filing context и подготовить clean bookkeeping перед reporting.</p>
-<p>Это может включать <a href="/ru/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a>, cleanup / catch-up bookkeeping, <a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR отчётность</a>, <a href="/ru/services/financial-consulting.html">проверку финансовых документов</a> и <a href="/ru/services/tax-returns.html">подготовку налоговой декларации</a>.</p>
-<p>Если у вас непонятна ситуация с Seattle B&amp;O tax 2026, начните со structured request. Укажите тип бизнеса, используете ли QuickBooks, какой reporting period, что вызывает вопрос: revenue, classification, Seattle activity, Sales Tax, DOR records, notices или previous filings.</p>
-<p><a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a></p>
-<h2>FAQ</h2>
-<h3>Что такое Seattle B&amp;O tax?</h3>
-<p>Seattle B&amp;O tax — это city-level business and occupation tax для business activity в Seattle. Его часто называют gross receipts tax, потому что расчёт начинается с revenue / gross income, а не с net profit.</p>
-<h3>Что изменилось в Seattle B&amp;O tax с 2026 года?</h3>
-<p>С January 1, 2026 threshold увеличивается с $100,000 до $2 million, а для taxpayers с taxable revenue above threshold появляется отдельная $2 million standard deduction.</p>
-<h3>Если мой бизнес ниже $2 million, нужно ли filing?</h3>
-<p>Да. По официальной логике City of Seattle, бизнес ниже threshold всё равно должен file return и report $0 tax due.</p>
-<h3>Threshold и standard deduction дают $4 million exemption?</h3>
-<p>Нет. Threshold и standard deduction — separate concepts. Они не складываются в $4 million exemption.</p>
-<h3>Seattle city B&amp;O tax и Washington state B&amp;O tax — это одно и то же?</h3>
-<p>Нет. Seattle city B&amp;O tax администрируется City of Seattle. Washington state B&amp;O tax администрируется Washington Department of Revenue. Их нужно рассматривать отдельно.</p>
-<h3>Какие QuickBooks records нужны для Seattle B&amp;O review?</h3>
-<p>Нужны revenue by period, Seattle-sourced revenue, sales reports, invoices, POS/payment processor summaries, reconciled bank and credit card accounts, Sales Tax records, Washington DOR filings и prior Seattle returns, если применимо.</p>
-<h3>Может ли bookkeeping cleanup помочь перед filing?</h3>
-<p>Да. Cleanup помогает привести records в порядок, reconcile accounts и понять revenue by period/source/activity. Но он не гарантирует tax result и не заменяет professional tax advice.</p>
-<h2>Official sources</h2>
+<nav class="fsx-index" aria-label="Оглавление статьи"><div class="fsx-index-head"><span class="fsx-kicker">ПУТЕВОДИТЕЛЬ</span><span class="fsx-index-rule" aria-hidden="true"></span><span class="fsx-index-count" aria-hidden="true">01 — 05</span></div><p class="fsx-index-title">Ключевые разделы</p><ol><li><a href="#chapter-01"><span aria-hidden="true" class="fsx-ord">01</span><span>Городской налог</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li><li><a href="#chapter-02"><span aria-hidden="true" class="fsx-ord">02</span><span>Порог</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li><li><a href="#chapter-03"><span aria-hidden="true" class="fsx-ord">03</span><span>Стандартный вычет</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li><li><a href="#chapter-04"><span aria-hidden="true" class="fsx-ord">04</span><span>Подача отчёта</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li><li><a href="#chapter-05"><span aria-hidden="true" class="fsx-ord">05</span><span>Город и штат</span><span class="fsx-index-arrow" aria-hidden="true">↗</span></a></li></ol><a href="#fsx-prep-list" class="fsx-prep-jump">Что подготовить<span aria-hidden="true">↓</span></a></nav><p>С 1 января 2026 года порог городского налога B&amp;O вырос со 100 тыс. до 2 млн долларов. Для бизнеса с облагаемой выручкой в 2 млн долларов или больше предусмотрен отдельный стандартный вычет до 2 млн долларов за календарный год.</p>
+<p>Изменение порога само по себе не отвечает на вопрос, нужно ли подавать отчёт. Для этого проверяют требования города, категорию деятельности, валовую и облагаемую выручку, а также документы, которыми можно подтвердить данные.</p>
+<p>Эта статья — общая информация для владельцев бизнеса. Она не является индивидуальной налоговой или юридической рекомендацией. Конкретную ситуацию нужно проверять по <a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes/seattle-shield-business-and-occupation-%28bando%29-tax-changes" rel="noopener" target="_blank">официальным материалам City of Seattle</a> и, при необходимости, с налоговым специалистом.</p>
+<section class="article-note-box" aria-labelledby="key-takeaways-ru"><h2 id="key-takeaways-ru">Коротко: что меняется</h2><ul><li>Новые правила действуют с 1 января 2026 года.</li><li>Годовой городской порог вырос со 100 тыс. до 2 млн долларов.</li><li>Порог и стандартный вычет нельзя складывать.</li><li>Нулевая сумма к уплате не отменяет городской отчёт.</li><li>Правила Сиэтла и штата Вашингтон проверяют отдельно.</li></ul></section>
+<h2 id="chapter-01" data-fsx-chapter="01" tabindex="-1">Что такое налог B&amp;O в Сиэтле и чем он отличается от налога на доход</h2>
+
+
+
+<p>Сиэтл взимает городской налог на предпринимательскую деятельность, Business &amp; Occupation Tax (B&amp;O). Отправная точка здесь — валовая выручка от деятельности в городе, а не прибыль после всех расходов.</p>
+<p>Поэтому небольшая прибыль в отчёте Profit and Loss ещё не отвечает на вопрос о B&amp;O. Нужно отделить выручку, относящуюся к Сиэтлу, определить отчётный период, вид деятельности и применимые вычеты.</p>
+<h2 id="chapter-02" data-fsx-chapter="02" tabindex="-1">Что означает новый порог в 2 млн долларов</h2>
+
+
+
+
+
+<p>С 2026 года годовой порог облагаемой выручки для городского B&amp;O составляет 2 млн долларов. Для сравнения с порогом из валового дохода в Сиэтле вычитают применимые вычеты, кроме стандартного. Остаток на банковском счёте и общая сумма продаж по всем регионам этого показателя не заменяют.</p>
+<ul><li>Определите отчётный период и частоту подачи, указанную городом.</li><li>Отделите выручку от деятельности в Сиэтле и проверьте её распределение по видам деятельности.</li><li>Сохраните расчёт применимых вычетов и письма города об изменениях в вашем налоговом аккаунте.</li></ul>
+<h2 id="chapter-03" data-fsx-chapter="03" tabindex="-1">Стандартный вычет в 2 млн долларов: почему это не освобождение на 4 млн</h2>
+
+
+
+
+
+<p>Городской <a href="https://www.seattle.gov/city-finance/about-city-finance/directors-rules/directors-rule-5-013" rel="noopener" target="_blank">стандартный вычет</a> и порог решают разные задачи. Порог показывает, возникает ли налог; стандартный вычет уменьшает облагаемую сумму для тех, кому он положен.</p>
+<figure class="r5-illustration r5-spread" data-r5-appear><figcaption><span class="r5-edition">Заметки к статье <i aria-hidden="true"></i> <b>08</b></span><strong>Порог, вычет и подача отчёта — разные вещи</strong></figcaption><div class="r5-drawing"><svg class="r5-plate" viewBox="0 0 450 104" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="r5-sheet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff"/><stop offset=".65" stop-color="#f5fafb"/><stop offset="1" stop-color="#d3e1e5"/></linearGradient><linearGradient id="r5-metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#deeff0"/><stop offset=".52" stop-color="#c4dadf"/><stop offset="1" stop-color="#99b6c0"/></linearGradient><radialGradient id="r5-shade"><stop stop-color="#547483" stop-opacity=".24"/><stop offset="1" stop-color="#547483" stop-opacity="0"/></radialGradient></defs><path d="M18 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M26 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M34 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M42 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M50 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M58 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M66 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M74 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M82 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M90 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M98 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M106 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M114 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M122 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M130 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M138 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M146 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M154 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M162 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M170 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M178 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M186 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M194 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M202 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M210 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M218 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M226 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M234 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M242 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M250 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M258 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M266 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M274 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M282 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M290 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M298 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M306 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M314 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M322 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M330 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M338 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M346 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M354 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M362 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M370 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M378 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M386 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M394 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M402 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M410 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M418 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M426 8v3" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M434 8v6" fill="none" stroke="#a9bec5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(24 9) scale(1.05)"><g class="r5-object r5-o0"><path d="M11 63h70l7 7H5z" fill="#cedfe1" stroke="#74949d" stroke-width="1.4" stroke-linejoin="round"/><rect x="20" y="14" width="8" height="50" rx="1" fill="url(#r5-metal)" stroke="#75939c" stroke-width="1.3"/><rect x="64" y="14" width="8" height="50" rx="1" fill="url(#r5-metal)" stroke="#75939c" stroke-width="1.3"/><path d="M25 29l42-7" fill="none" stroke="#b28a53" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M39 51h15m-4-4 5 4-5 4" fill="none" stroke="#40898b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(183 13) scale(0.98)"><g class="r5-object r5-o1"><rect x="9" y="24" width="77" height="32" rx="2" fill="url(#r5-metal)" stroke="#75939c" stroke-width="1.3"/><path d="M16 25v12" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M21 25v6" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M26 25v6" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M31 25v12" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M36 25v6" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M41 25v6" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M46 25v12" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M51 25v6" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M56 25v6" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M61 25v12" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M66 25v6" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M71 25v6" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M76 25v12" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M81 25v6" fill="none" stroke="#315767" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 49h30M30 45v7M60 45v7" fill="none" stroke="#40898b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(334 5) scale(1)"><g class="r5-object r5-o2"><path d="M20 4H71L85 18V75H20Z" fill="url(#r5-sheet)" stroke="#74949d" stroke-width="1.4" stroke-linejoin="round"/><path d="M71 4v14h14" fill="#d5e6e8" stroke="#74949d" stroke-width="1.4" stroke-linejoin="round"/><path d="M23 77h63v-54" fill="none" stroke="#8aa5ae" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><rect x="28" y="14" width="26" height="9" rx="2" fill="#c5deda" stroke="none" stroke-width="1.3"/><path d="M30 32h43" fill="none" stroke="#8aa5ae" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 39h43" fill="none" stroke="#8aa5ae" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 46h27.52" fill="none" stroke="#8aa5ae" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 53h43" fill="none" stroke="#8aa5ae" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M49 65q5-10 7-3t9-5" fill="none" stroke="#40898b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g></g><path d="M138 32l-8 26h10l-7 23M299 32l-8 26h10l-7 23" fill="none" stroke="#c7b28c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><g><circle cx="28" cy="84" r="8" fill="#3d717a" stroke="#fff" stroke-width="1.5"/><text x="28" y="87.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8.8" fill="#fff">A</text></g><g><circle cx="181" cy="84" r="8" fill="#3d717a" stroke="#fff" stroke-width="1.5"/><text x="181" y="87.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8.8" fill="#fff">B</text></g><g><circle cx="343" cy="84" r="8" fill="#967346" stroke="#fff" stroke-width="1.5"/><text x="343" y="87.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8.8" fill="#fff">C</text></g></svg></div><ul class="r5-legend" role="list"><li><span aria-hidden="true">A</span>Проверить порог</li><li><span aria-hidden="true">B</span>Разобраться с вычетом</li><li><span aria-hidden="true">C</span>Проверить обязанность подать отчёт</li></ul></figure>
+
+<p>Эти две суммы не складываются в освобождение на 4 млн долларов. Вычет ограничен 2 млн долларов в год; неиспользованная сумма не переносится на следующий год и не образует налоговый кредит.</p>
+<h2 id="chapter-04" data-fsx-chapter="04" tabindex="-1">Нужно ли подавать отчёт, если налог к уплате равен нулю?</h2>
+
+
+
+
+
+
+<p>Да. По <a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes" rel="noopener" target="_blank">правилам города Сиэтла</a>, налогоплательщики ниже порога всё равно подают городской отчёт и указывают нулевой налог к уплате. «Не должен налог» и «не нужно подавать отчёт» — разные выводы.</p>
+<p>Проверьте, открыт ли у бизнеса городской налоговый аккаунт, какой период подачи назначен и приходили ли уведомления. Вопрос о продлении бизнес-лицензии проверяют отдельно.</p>
+<h2 id="chapter-05" data-fsx-chapter="05" tabindex="-1">Чем городской налог B&amp;O в Сиэтле отличается от налога штата Вашингтон</h2>
+
+
+
+
+
+<p>Городской B&amp;O администрирует Сиэтл. <a href="https://dor.wa.gov/taxes-rates/business-occupation-tax" rel="noopener" target="_blank">Налог B&amp;O штата Вашингтон</a> администрирует Department of Revenue штата. У каждого своя отчётность; подача одного отчёта не заменяет другой.</p>
+<p>Городское изменение не отменяет обязанности перед штатом, в том числе по налогу с продаж, если они применимы. Сохраняйте подтверждения и переписку каждого ведомства отдельно.</p>
+<h2 id="chapter-06" data-fsx-chapter="06" tabindex="-1">Ставки и категории налога B&amp;O в Сиэтле: что проверить перед подачей</h2>
+
+
+
+
+
+
+<div class="r5-spread" data-r5-appear><p>Ставка зависит от вида деятельности. У одного бизнеса может быть несколько категорий, например розничная и оптовая торговля, услуги, производство или грузовые перевозки. Сверьте категорию со справочником города: <a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes/tax-rates-and-classifications" rel="noopener" target="_blank">ставки и классификация деятельности</a>.</p><p>Для части услуг город отдельно описал <a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes/certain-service-activities-reclassified-to-retail" rel="noopener" target="_blank">переход в категорию розничной деятельности</a>. Если выручка смешанная, проверьте её распределение, а не применяйте одну ставку ко всему обороту по привычке.</p></div>
+<h2 id="chapter-07" data-fsx-chapter="07" tabindex="-1">Какие записи подготовить в QuickBooks</h2>
+
+
+
+
+<p class="r5-marginal" data-r5-appear>За один и тот же месяц, квартал или год соберите данные, по которым можно восстановить, где получена выручка и к какому виду деятельности она относится.</p>
+<ul><li>Отчёты QuickBooks о доходах и продажах, в том числе по направлениям бизнеса.</li><li>Счета клиентам, подтверждения оплат, отчёты кассы, маркетплейсов и платёжных платформ.</li><li>Выписки по банковским счетам и кредитным картам со сверкой за тот же период.</li><li>Подтверждения возвратов, скидок, вычетов и налога с продаж, если применимо.</li><li>Предыдущие городские отчёты, письма Сиэтла и документы, отдельно поданные в ведомство штата.</li><li>Для удалённой работы или нескольких точек — документы, подтверждающие, к какой территории относится выручка.</li></ul>
+<h2 id="chapter-08" data-fsx-chapter="08" tabindex="-1">Зачем сверять учёт перед подачей отчёта B&amp;O в Сиэтле</h2>
+
+
+
+
+<p>При <a href="/ru/services/quickbooks-bookkeeping.html">проверке учёта в QuickBooks</a> легче заметить, что дважды отражённая оплата увеличила доход, перевод владельца попал в продажи или выплата платёжной системы учтена не в том периоде.</p>
+<p>Сверьте счета клиентов с оплатами, выписки — с учётом, а отчёты кассы — с книгой продаж. Проверьте пропущенные месяцы, операции без категории и случаи, когда собранный налог с продаж оказался в выручке. Сверка помогает подготовить данные, но сама по себе не определяет налоговое обязательство.</p>
+<h2 id="chapter-09" data-fsx-chapter="09" tabindex="-1">Частые ошибки владельцев бизнеса</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+<ul><li>Принять нулевой налог за разрешение не подавать городской отчёт.</li><li>Сложить порог и стандартный вычет и получить несуществующее общее освобождение.</li><li>Перепутать городской B&amp;O с налогом B&amp;O штата.</li><li>Оценивать налог только по чистой прибыли вместо сверки валовой и облагаемой выручки.</li><li>Не отделить поступления от разных видов деятельности.</li><li>Оставить разбор несверенных счетов и незакрытых периодов на день подачи.</li></ul>
+<h2 id="chapter-10" data-fsx-chapter="10" tabindex="-1">Как Financial Stream может помочь</h2>
+
+
+
+
+<p>Financial Stream может помочь с <a href="/ru/services/quickbooks-bookkeeping.html">учётом в QuickBooks</a>, <a href="/ru/services/sales-tax-dor-reporting.html">документами по налогу с продаж и отчётностью штата</a>, <a href="/ru/services/financial-consulting.html">разбором финансовых документов</a> и <a href="/ru/services/tax-returns.html">подготовкой налоговой декларации</a> в рамках согласованной задачи.</p>
+<p>В <a href="/ru/contact/#structured-request">первом обращении</a> укажите отчётный период, виды деятельности и что именно вызывает вопрос: распределение выручки, данные QuickBooks, письмо города или сведения прежней отчётности.</p>
+<h2 id="chapter-11" data-fsx-chapter="11" tabindex="-1">Частые вопросы</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h3>Что именно облагает городской B&amp;O?</h3>
+<p>Налог относится к предпринимательской деятельности в Сиэтле и исходит из выручки, а не просто из чистой прибыли.</p>
+<h3>Что изменилось с 2026 года?</h3>
+<p>Городской порог увеличился со 100 тыс. до 2 млн долларов. Стандартный вычет — отдельное правило.</p>
+<h3>Нужен ли отчёт ниже порога?</h3>
+<p>Да, городской отчёт подают и при нулевой сумме налога. Проверьте назначенную частоту подачи.</p>
+<h3>Порог и вычет вместе освобождают 4 млн долларов?</h3>
+<p>Нет. Порог и вычет выполняют разные функции.</p>
+<h3>Нужно ли отдельно проверять правила штата?</h3>
+<p>Да. Вашингтон и Сиэтл отдельно администрируют свои налоги B&amp;O.</p>
+<h3>Какие записи полезны для проверки?</h3>
+<p>Подойдут данные о продажах по периоду, территории и виду деятельности, отчёты платёжных платформ, сверенные выписки и предыдущие декларации.</p>
+<h3>Сверка QuickBooks определяет, сколько налогов платить?</h3>
+<p>Нет. Она выявляет несоответствия в учёте и помогает собрать исходные данные. Применимые налоговые правила проверяют отдельно.</p>
+<h2 id="chapter-12" data-fsx-chapter="12" tabindex="-1">Официальные источники</h2>
 <ul><li><a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes/seattle-shield-business-and-occupation-%28bando%29-tax-changes" rel="noopener" target="_blank">City of Seattle — Seattle Shield Business &amp; Occupation (B&amp;O) Tax Changes</a></li><li><a href="https://www.seattle.gov/city-finance/about-city-finance/directors-rules/directors-rule-5-013" rel="noopener" target="_blank">City of Seattle — Director’s Rule 5-013</a></li><li><a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes" rel="noopener" target="_blank">City of Seattle — Business Taxes</a></li><li><a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes/tax-rates-and-classifications" rel="noopener" target="_blank">City of Seattle — Tax Rates and Classifications</a></li><li><a href="https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes/certain-service-activities-reclassified-to-retail" rel="noopener" target="_blank">City of Seattle — Certain Service Activities Reclassified to Retail</a></li><li><a href="https://dor.wa.gov/taxes-rates/business-occupation-tax" rel="noopener" target="_blank">Washington Department of Revenue — Business &amp; Occupation Tax</a></li></ul>
-<h2>Связанные услуги</h2>
-<ul><li><a href="/ru/services/quickbooks-bookkeeping.html">QuickBooks bookkeeping</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR отчётность</a></li><li><a href="/ru/services/financial-consulting.html">Проверка финансовых документов</a></li><li><a href="/ru/services/tax-returns.html">Подготовка налоговой декларации</a></li></ul>
+<h2 id="chapter-13" data-fsx-chapter="13" tabindex="-1">Связанные услуги</h2>
+<ul class="fs-r4-service-links"><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерский учёт в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Отчётность по налогу с продаж и документы DOR</a></li><li><a href="/ru/services/financial-consulting.html">Проверка финансовых документов</a></li><li><a href="/ru/services/tax-returns.html">Подготовка налоговой декларации</a></li></ul>
+<section class="fs-r4-reading" aria-label="Связанные редакционные материалы"><h2 id="fs-r4-reading" tabindex="-1">Продолжить чтение</h2><ul class="fs-r4-reading-list"><li><a href="/ru/blog/sales-tax-2026.html"><span class="fs-r4-reading-no" aria-hidden="true">01</span><span>Налог с продаж / Sales Tax в США: что подготовить малому бизнесу перед отчётностью</span><span class="fs-r4-reading-arrow" aria-hidden="true">↗</span></a></li><li><a href="/ru/blog/washington-bookkeeping-quickbooks.html"><span class="fs-r4-reading-no" aria-hidden="true">02</span><span>Бухгалтерия и QuickBooks в Washington State: что важно организовать бизнесу</span><span class="fs-r4-reading-arrow" aria-hidden="true">↗</span></a></li><li><a href="/ru/blog/nalogovaya-deklaraciya-seattle.html"><span class="fs-r4-reading-no" aria-hidden="true">03</span><span>Подготовка налоговой декларации в Seattle и Washington State: какие документы собрать</span><span class="fs-r4-reading-arrow" aria-hidden="true">↗</span></a></li></ul></section>
 </article>
 <aside class="article-sidebar fade-in">
-<section class="article-checklist-box"><h2>Обычно полезно подготовить</h2><ul><li>Revenue by reporting period</li><li>Seattle-sourced revenue support</li><li>QuickBooks sales and income reports</li><li>Prior Seattle business tax returns</li><li>City and DOR notices</li></ul></section>
-<section class="article-related-box"><h2>Похожие материалы</h2><div class="article-related-grid"><a class="article-related-card" href="/ru/blog/sales-tax-2026.html"><span>Sales tax · Гайд · Апрель 2026</span><strong>Sales Tax в США: отчётность и records</strong></a><a class="article-related-card" href="/ru/blog/washington-bookkeeping-quickbooks.html"><span>Bookkeeping · Гайд · Март 2026</span><strong>Washington bookkeeping и QuickBooks records</strong></a><a class="article-related-card" href="/ru/blog/nalogovaya-deklaraciya-seattle.html"><span>Tax preparation · Гайд · Апрель 2026</span><strong>Налоговая декларация Seattle</strong></a></div></section>
+<section class="article-checklist-box" data-fsx-check="" id="fsx-prep-list"><h2>Обычно полезно подготовить</h2><ul><li><label><input type="checkbox"><span>Выручку по отчётным периодам</span></label></li><li><label><input type="checkbox"><span>Документы, подтверждающие выручку от деятельности в Сиэтле</span></label></li><li><label><input type="checkbox"><span>Отчёты о продажах и доходах из QuickBooks</span></label></li><li><label><input type="checkbox"><span>Ранее поданные городские декларации B&amp;O</span></label></li><li><label><input type="checkbox"><span>Уведомления города и налогового ведомства штата</span></label></li></ul><div class="fsx-check-status"><span>Подготовлено</span><output aria-live="polite">0 / 5</output><progress max="5" value="0" aria-label="Подготовлено"></progress></div></section>
+
+<div class="fs-r4-privacy"><span class="fs-r4-privacy-mark" aria-hidden="true">✓</span><div><strong>Сначала — только описание</strong><p>В первом обращении достаточно описать ситуацию и виды документов. Не указывайте SSN, ITIN, EIN, банковские реквизиты и пароли; сами документы передаются только согласованным защищённым способом.</p></div></div>
 </aside>
 </div>
-<section class="article-contact-strip fade-in"><div><h2>Нужно подготовить Seattle B&amp;O records?</h2><p>Начните со structured request и укажите тип бизнеса, статус QuickBooks, reporting period и что вызывает вопрос.</p></div><div class="article-contact-actions"><a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a><a class="btn btn-secondary" href="/ru/services/quickbooks-bookkeeping.html">Посмотреть bookkeeping support</a></div></section>
+<section class="article-contact-strip fade-in"><div><h2>Нужно подготовить данные для налога B&amp;O в Сиэтле?</h2><p>Укажите вид деятельности, отчётный период и к какому налогу относится вопрос — городскому или налогу штата. Поможем подготовить бухгалтерские сведения для проверки.</p><small class="fs-r4-intake-note">В первом сообщении не присылайте конфиденциальные данные и документы.</small></div><div class="article-contact-actions"><a class="btn btn-primary" href="/ru/contact/#structured-request">Описать задачу</a><a class="btn btn-secondary" href="/ru/services/quickbooks-bookkeeping.html">Посмотреть bookkeeping support</a></div></section>
 </div>
 </section>
 </main>
@@ -187,7 +236,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Бухгалтерское и налоговое сопровождение малого бизнеса в США.</p></div>
       <nav aria-label="Услуги в футере"><h3 class="footer-title">Услуги</h3><ul class="footer-links"><li><a href="/ru/services/company-formation.html">Регистрация бизнеса</a></li><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж / Sales Tax и DOR</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul></nav>
-      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li></ul></nav>
+      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li><li><a href="/ru/start-here/">С чего начать?</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#structured-request">Оставить запрос</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. Все права защищены.</p><nav class="footer-legal" aria-label="Юридические ссылки"><a href="/ru/privacy-policy.html">Политика конфиденциальности</a><a href="/ru/terms-and-conditions.html">Условия использования</a><a href="/ru/sms-consent.html">Согласие на SMS</a><a href="/blog/seattle-bo-tax-changes-2026.html" hreflang="en" lang="en">EN</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/ru/" target="_blank" rel="noopener nofollow" aria-label="Сайт разработан ProAI Expert"><span class="fs-studio-label">Сайт разработан</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>

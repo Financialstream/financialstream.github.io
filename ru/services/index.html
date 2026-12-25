@@ -32,8 +32,17 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/fs-shared-shell.css">
 <script defer src="/assets/js/fs-shared-shell.js"></script>
+
+<link rel="stylesheet" href="/assets/css/fs-edition-shell.css">
+<link rel="stylesheet" href="/assets/css/fs-r4-shell-pages.css">
+<script defer src="/assets/js/fs-r4-shell-pages.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
+<script defer src="/assets/js/fs-r4-shell.js"></script>
+<link rel="stylesheet" href="/assets/css/fs-r5-service-motion.css">
+<script defer src="/assets/js/fs-r5-service-motion.js"></script>
 </head>
 <body class="proto-body proto-page service-page">
+<a class="fs-ed-skip" href="#main-content">К основному содержанию</a>
 <div class="proto-bg" aria-hidden="true"></div>
 
 <header class="site-header" data-fs-shared-header>
@@ -42,9 +51,10 @@
       <picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/logo-primary-web.webp" type="image/webp"><img class="logo-image" src="/assets/brand/financial-stream/logo-primary-web.png" alt="Financial Stream LLC logo" width="640" height="203" decoding="async"></picture>
     </a>
     <nav class="site-nav" aria-label="Основная навигация RU">
-      <a href="/ru/services/" aria-current="page">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/" aria-current="page">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -55,9 +65,10 @@
   </div>
   <div class="container site-header__panel" id="mobile-nav-ru">
     <nav class="site-nav" aria-label="Мобильная навигация RU">
-      <a href="/ru/services/" aria-current="page">Услуги</a>
+      <div class="fs-r4-nav-service"><a href="/ru/services/" aria-current="page">Услуги</a><details><summary aria-label="Показать все услуги"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fs-r4-dropdown"><a href="/ru/services/company-formation.html">Регистрация бизнеса</a><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a><a href="/ru/services/tax-returns.html">Подготовка декларации</a><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a><a href="/ru/services/sales-tax-dor-reporting.html">Sales Tax / DOR</a><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></div></details></div>
       <a href="/ru/about/">О нас</a>
       <a href="/ru/blog/">Материалы</a>
+      <a href="/ru/start-here/">С чего начать?</a>
       <a href="/ru/contact/">Контакты</a>
     </nav>
     <div class="header-actions">
@@ -67,186 +78,12 @@
   </div>
 </header>
 
-<main class="services-hub-main">
-  <section class="section services-hub-hero">
-    <div class="container services-hub-hero__grid">
-      <div class="services-hub-hero__copy fade-in">
-        <div class="eyebrow">Услуги</div>
-        <h1>Бухгалтерия, налоги и отчётность для бизнеса в США</h1>
-        <p class="lead">Financial Stream помогает малому бизнесу и частным клиентам в США с учётом, QuickBooks, payroll, Sales Tax / DOR, налоговой подготовкой, регистрацией бизнеса и разбором документов через понятную структуру услуг.</p>
-        <div class="services-hub-hero__actions">
-          <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a>
-          <a class="btn btn-secondary" href="#service-architecture">Посмотреть направления</a>
-        </div>
-        <div class="services-hub-chips" aria-label="Направления услуг">
-          <span>QuickBooks</span>
-          <span>Налоговые декларации</span>
-          <span>Payroll / L&amp;I</span>
-          <span>Sales Tax / DOR</span>
-        </div>
-      </div>
-      <aside class="services-hub-dossier fade-in" aria-label="Карта услуг">
-        <div class="services-hub-dossier__tab">Карта услуг</div>
-        <div class="services-hub-dossier__sheet">
-          <span></span><span></span><span></span><span></span>
-        </div>
-        <div class="services-hub-dossier__rows">
-          <span>Запуск бизнеса и документы</span>
-          <span>Учёт, QuickBooks и payroll</span>
-          <span>Налоги, Sales Tax и отчётность</span>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <section class="section services-architecture-section fade-in" id="service-architecture">
-    <div class="container">
-      <div class="section-heading services-hub-heading">
-        <div class="eyebrow">Архитектура услуг</div>
-        <h2>Структура услуг для учёта, налогов, payroll и документов</h2>
-        <p>Выберите блок, который ближе всего к текущей задаче: учёт, отчётность, регистрация бизнеса, налоговая подготовка или разбор документов. Если запрос затрагивает несколько направлений, можно отправить один структурированный запрос.</p>
-      </div>
-      <div class="services-map-grid">
-        <article class="services-map-bucket services-map-bucket--foundation">
-          <div class="services-map-bucket__head">
-            <div class="services-map-motif services-map-motif--folder" aria-hidden="true"><span></span></div>
-            <div>
-              <span class="eyebrow">Блок 01</span>
-              <h3>Запуск бизнеса и документы</h3>
-            </div>
-          </div>
-          <div class="services-map-list">
-            <a class="services-map-row" href="/ru/services/company-formation.html">
-              <strong>Регистрация бизнеса</strong>
-              <span>Помощь с оформлением структуры бизнеса, EIN, лицензиями и первой системой учёта.</span>
-              <em>Посмотреть услугу <span aria-hidden="true">&rarr;</span></em>
-            </a>
-            <a class="services-map-row" href="/ru/services/financial-consulting.html">
-              <strong>Финансовый разбор / документы</strong>
-              <span>Разбор уведомлений, документов, прошлых подач и неясных записей перед дальнейшими действиями.</span>
-              <em>Посмотреть услугу <span aria-hidden="true">&rarr;</span></em>
-            </a>
-          </div>
-        </article>
-
-        <article class="services-map-bucket services-map-bucket--books">
-          <div class="services-map-bucket__head">
-            <div class="services-map-motif services-map-motif--ledger" aria-hidden="true"><span></span></div>
-            <div>
-              <span class="eyebrow">Блок 02</span>
-              <h3>Учёт, QuickBooks и payroll</h3>
-            </div>
-          </div>
-          <div class="services-map-list">
-            <a class="services-map-row" href="/ru/services/quickbooks-bookkeeping.html">
-              <strong>Бухгалтерский учёт / QuickBooks</strong>
-              <span>Ежемесячный учёт, сверка, категоризация, приведение записей в порядок и отчёты для налоговой проверки.</span>
-              <em>Посмотреть услугу <span aria-hidden="true">&rarr;</span></em>
-            </a>
-            <a class="services-map-row" href="/ru/services/payroll-li-quarterly.html">
-              <strong>Payroll / L&amp;I</strong>
-              <span>Данные payroll, квартальная отчётность и документы, связанные с L&amp;I.</span>
-              <em>Посмотреть услугу <span aria-hidden="true">&rarr;</span></em>
-            </a>
-          </div>
-        </article>
-
-        <article class="services-map-bucket services-map-bucket--tax">
-          <div class="services-map-bucket__head">
-            <div class="services-map-motif services-map-motif--report" aria-hidden="true"><span></span></div>
-            <div>
-              <span class="eyebrow">Блок 03</span>
-              <h3>Налоги, Sales Tax и отчётность</h3>
-            </div>
-          </div>
-          <div class="services-map-list">
-            <a class="services-map-row" href="/ru/services/tax-returns.html">
-              <strong>Подготовка налоговых деклараций</strong>
-              <span>Организация и проверка документов для личных и бизнес-деклараций перед подачей.</span>
-              <em>Посмотреть услугу <span aria-hidden="true">&rarr;</span></em>
-            </a>
-            <a class="services-map-row" href="/ru/services/sales-tax-dor-reporting.html">
-              <strong>Sales Tax / DOR</strong>
-              <span>Sales Tax в Washington, отчёты DOR, подтверждения оплат, уведомления и связанные записи.</span>
-              <em>Посмотреть услугу <span aria-hidden="true">&rarr;</span></em>
-            </a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft services-router-section fade-in" id="choose-by-situation">
-    <div class="container services-router-layout">
-      <div class="services-router-copy">
-        <div class="eyebrow">Выбрать по ситуации</div>
-        <h2>Выберите вашу текущую задачу</h2>
-        <p>Выберите ближайшую ситуацию. Страница услуги поможет понять, подходит ли этот путь, прежде чем отправлять детали.</p>
-      </div>
-      <div class="services-router-grid">
-        <a href="/ru/services/quickbooks-bookkeeping.html">QuickBooks отстаёт или выглядит неясно <span aria-hidden="true">&rarr;</span></a>
-        <a href="/ru/services/tax-returns.html">Нужно подготовить налоговую декларацию <span aria-hidden="true">&rarr;</span></a>
-        <a href="/ru/services/financial-consulting.html">Пришло уведомление IRS, DOR или L&amp;I <span aria-hidden="true">&rarr;</span></a>
-        <a href="/ru/services/payroll-li-quarterly.html">Нужна поддержка по payroll или L&amp;I <span aria-hidden="true">&rarr;</span></a>
-        <a href="/ru/services/company-formation.html">Открываю бизнес в США <span aria-hidden="true">&rarr;</span></a>
-        <a href="/ru/contact/#structured-request">Не уверен(а), какое направление выбрать <span aria-hidden="true">&rarr;</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section services-prep-section fade-in" id="what-to-gather">
-    <div class="container services-prep-card">
-      <div>
-        <div class="eyebrow">Что поможет правильно направить запрос</div>
-        <h2>Несколько деталей помогут правильно направить запрос.</h2>
-        <p>Не нужно готовить всё заранее перед обращением. Начните с того, что уже есть, а Financial Stream подскажет, что может понадобиться дальше.</p>
-      </div>
-      <div class="services-prep-grid">
-        <article>
-          <h3>Данные бизнеса</h3>
-          <p>Название бизнеса, штат, тип структуры, владельцы, EIN при наличии и краткое описание деятельности.</p>
-        </article>
-        <article>
-          <h3>Доступы или финансовые документы</h3>
-          <p>Статус QuickBooks, свежие отчёты, банковские выписки, данные payroll или документы Sales Tax / DOR.</p>
-        </article>
-        <article>
-          <h3>Уведомления или налоговые документы</h3>
-          <p>Уведомления IRS, DOR или L&amp;I, прошлые декларации, сроки и запросы документов.</p>
-        </article>
-      </div>
-      <p class="services-prep-note">Не отправляйте пароли или полные SSN через незащищённые сообщения.</p>
-    </div>
-  </section>
-
-  <section class="section services-materials-section fade-in" id="related-materials">
-    <div class="container services-materials-layout">
-      <div>
-        <div class="eyebrow">Материалы</div>
-        <h2>Полезно посмотреть перед стартом</h2>
-      </div>
-      <div class="services-material-links">
-        <a href="/ru/blog/nalogovaya-deklaraciya-usa-udalenno-cheklist.html">Чеклист для налоговой декларации удалённо <span aria-hidden="true">&rarr;</span></a>
-        <a href="/ru/blog/quickbooks-healthy-books.html">QuickBooks Healthy Books <span aria-hidden="true">&rarr;</span></a>
-        <a href="/ru/blog/irs-2026-inflation-adjustments.html">IRS 2026 Inflation Adjustments <span aria-hidden="true">&rarr;</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section services-hub-final-section fade-in">
-    <div class="container services-hub-final">
-      <div>
-        <div class="eyebrow">Структурированный запрос</div>
-        <h2>Оставьте один структурированный запрос</h2>
-        <p>Financial Stream разберёт контекст и поможет направить запрос к нужному блоку: учёт, налоги, payroll, Sales Tax / DOR, регистрация бизнеса или документы.</p>
-      </div>
-      <div class="services-hub-final__actions">
-        <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить структурированный запрос</a>
-        <a class="btn btn-secondary" href="#service-architecture">Посмотреть услуги</a>
-      </div>
-    </div>
-  </section>
-</main>
+<main class="r4-page r4-atlas-page" id="main-content" tabindex="-1">
+ <section class="r4-atlas-hero" id="choose-by-situation" aria-labelledby="fsa-title"><div class="r4-wrap r4-layout"><div><p class="r4-kicker">Бухгалтерия и налоги в США</p><h1 id="fsa-title">Понятная помощь на каждом этапе бизнеса.</h1><p class="r4-deck">От первых документов компании до регулярного учёта и отчётности. Выберите задачу — покажем, в чём заключается наша помощь.</p><div class="r4-actions"><a class="r4-primary" href="#service-architecture">Сравнить услуги</a><a class="r4-secondary" href="/ru/contact/#structured-request">Задать вопрос</a></div></div>
+ <div class="r4-atlas-scene" data-r4-atlas data-r4-reveal><div class="r4-scene-head"><span>Выберите направление</span><span data-r4-number>01 / 06</span></div><figure class="r4-scene-optic r4-scene-optic--art" data-active="0"><img data-r4-art src="/assets/hero/services/registration-business/01-registration-business-ru-web.webp" width="1600" height="1328" alt="Регистрация бизнеса" decoding="async" fetchpriority="high"></figure><div class="r4-scene-result" aria-live="polite"><h2 data-r4-title>Регистрация бизнеса</h2><p data-r4-description>Уточним этапы регистрации, получение EIN и лицензий, чтобы определить, что ещё необходимо.</p><a class="r4-textlink" data-r4-link href="/ru/services/company-formation.html">Открыть услугу</a></div><div class="r4-atlas-tabs"><button type="button" data-r4-atlas-choice="0" data-image="/assets/hero/services/registration-business/01-registration-business-ru-web.webp" aria-pressed="true" data-title="Регистрация бизнеса" data-description="Уточним этапы регистрации, получение EIN и лицензий, чтобы определить, что ещё необходимо." data-href="/ru/services/company-formation.html" hidden>Бизнес</button><button type="button" data-r4-atlas-choice="1" data-image="/assets/hero/services/quickbooks-bookkeeping/02-quickbooks-bookkeeping-ru-web.webp" aria-pressed="false" data-title="Бухгалтерия в QuickBooks" data-description="Сопоставим учётные записи с выписками, уточним расхождения и подготовим согласованные отчёты." data-href="/ru/services/quickbooks-bookkeeping.html" hidden>QuickBooks</button><button type="button" data-r4-atlas-choice="2" data-image="/assets/hero/services/tax-returns/05-tax-returns-ru-web.webp" aria-pressed="false" data-title="Налоговые декларации" data-description="Разберём, какие данные относятся к нужному налоговому году и что ещё потребуется для подготовки декларации." data-href="/ru/services/tax-returns.html" hidden>Декларации</button><button type="button" data-r4-atlas-choice="3" data-image="/assets/hero/services/payroll-quarterly-reporting/04-payroll-quarterly-reporting-ru-web.webp" aria-pressed="false" data-title="Payroll и квартальная отчётность" data-description="Сопоставим документы по зарплате, платежам и L&amp;I с нужным кварталом." data-href="/ru/services/payroll-li-quarterly.html" hidden>Payroll</button><button type="button" data-r4-atlas-choice="4" data-image="/assets/hero/services/sales-tax-reporting/03-sales-tax-reporting-ru-web.webp" aria-pressed="false" data-title="Sales Tax и отчётность DOR" data-description="Сверим источники данных о продажах и учёте для отчётности штата Вашингтон." data-href="/ru/services/sales-tax-dor-reporting.html" hidden>Sales Tax</button><button type="button" data-r4-atlas-choice="5" data-image="/assets/hero/services/financial-consulting/06-financial-consulting-ru-web.webp" aria-pressed="false" data-title="Финансовый разбор" data-description="Объясним, что отражает финансовый документ, и обсудим возможный следующий шаг." data-href="/ru/services/financial-consulting.html" hidden>Разбор</button></div><noscript><p>Все шесть услуг перечислены ниже.</p></noscript></div></div></section>
+ <section class="r4-band" id="service-architecture" aria-labelledby="fsa-directory"><div class="r4-wrap"><div class="r4-titleblock"><p class="r4-kicker">Все услуги</p><h2 id="fsa-directory">Шесть направлений. Один понятный подход.</h2></div><div class="r4-atlas-index r4-directory"><section class="r4-directory-group r4-directory-group--1" aria-label="Устроить бизнес и учёт с самого начала"><div class="r4-dir-intro"><p class="r4-dir-label">НАЧАЛО И УЧЁТ</p><h3>Открыть бизнес и наладить учёт</h3><p>От первых документов до регулярной бухгалтерии.</p></div><div class="r4-dir-links"><a class="r4-directory-link" href="/ru/services/company-formation.html"><span class="fsm5-dir-visual" aria-hidden="true"><img alt="" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/company-formation.webp"></span><span class="r4-dir-num">01</span><span class="r4-dir-content"><strong>Регистрация бизнеса</strong><span>Уточним этапы регистрации, получение EIN и лицензий, чтобы определить, что ещё необходимо.</span></span><span class="r4-dir-arrow" aria-hidden="true">↗</span></a><a class="r4-directory-link" href="/ru/services/quickbooks-bookkeeping.html"><span class="fsm5-dir-visual" aria-hidden="true"><img alt="" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/quickbooks-bookkeeping.webp"></span><span class="r4-dir-num">02</span><span class="r4-dir-content"><strong>Бухгалтерия в QuickBooks</strong><span>Сопоставим учётные записи с выписками, уточним расхождения и подготовим согласованные отчёты.</span></span><span class="r4-dir-arrow" aria-hidden="true">↗</span></a></div></section><section class="r4-directory-group r4-directory-group--2" aria-label="Уверенно пройти отчётный период"><div class="r4-dir-intro"><p class="r4-dir-label">НАЛОГИ И ОТЧЁТНОСТЬ</p><h3>Подготовиться к отчётному периоду</h3><p>Три услуги, если приближается срок подачи или нужно проверить данные.</p></div><div class="r4-dir-links"><a class="r4-directory-link" href="/ru/services/tax-returns.html"><span class="fsm5-dir-visual" aria-hidden="true"><img alt="" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/tax-returns.webp"></span><span class="r4-dir-num">03</span><span class="r4-dir-content"><strong>Налоговые декларации</strong><span>Разберём, какие данные относятся к нужному налоговому году и что ещё потребуется для подготовки декларации.</span></span><span class="r4-dir-arrow" aria-hidden="true">↗</span></a><a class="r4-directory-link" href="/ru/services/payroll-li-quarterly.html"><span class="fsm5-dir-visual" aria-hidden="true"><img alt="" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/payroll-li-quarterly.webp"></span><span class="r4-dir-num">04</span><span class="r4-dir-content"><strong>Payroll и квартальная отчётность</strong><span>Сопоставим документы по зарплате, платежам и L&amp;I с нужным кварталом.</span></span><span class="r4-dir-arrow" aria-hidden="true">↗</span></a><a class="r4-directory-link" href="/ru/services/sales-tax-dor-reporting.html"><span class="fsm5-dir-visual" aria-hidden="true"><img alt="" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/sales-tax-dor-reporting.webp"></span><span class="r4-dir-num">05</span><span class="r4-dir-content"><strong>Sales Tax и отчётность DOR</strong><span>Сверим источники данных о продажах и учёте для отчётности штата Вашингтон.</span></span><span class="r4-dir-arrow" aria-hidden="true">↗</span></a></div></section><section class="r4-directory-group r4-directory-group--3" aria-label="Разобраться в конкретном вопросе"><div class="r4-dir-intro"><p class="r4-dir-label">РАЗБОР СИТУАЦИИ</p><h3>Разобраться в конкретном вопросе</h3><p>Если получили непонятное письмо, отчёт или заметили расхождение.</p></div><div class="r4-dir-links"><a class="r4-directory-link" href="/ru/services/financial-consulting.html"><span class="fsm5-dir-visual" aria-hidden="true"><img alt="" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/financial-consulting.webp"></span><span class="r4-dir-num">06</span><span class="r4-dir-content"><strong>Финансовый разбор</strong><span>Объясним, что отражает финансовый документ, и обсудим возможный следующий шаг.</span></span><span class="r4-dir-arrow" aria-hidden="true">↗</span></a></div></section></div></div></section>
+ <section class="r4-band r4-band--soft" id="related-materials"><div class="r4-wrap r4-layout"><div><p class="r4-kicker">Из журнала</p><h2>Что полезно знать до обращения</h2><figure class="fsm5-plate fsm5-plate--index"><div class="fsm5-photo"><img class="fsm5-scene" alt="" aria-hidden="true" loading="lazy" decoding="async" width="900" height="540" src="/assets/fs-r5-service-art/index.webp"><span class="fsm5-light" aria-hidden="true"></span></div><figcaption><b>С полки</b><span>Три материала для разных вопросов.</span></figcaption></figure></div><ul class="r4-related-list"><li><a href="/ru/blog/quickbooks-healthy-books.html"><span class="fsm5-reference-art" aria-hidden="true"><img alt="" loading="lazy" decoding="async" width="1200" height="675" src="/assets/fs-r4-covers/quickbooks-healthy-books.webp"></span>Как понять, что учёт в QuickBooks в порядке</a></li><li><a href="/ru/blog/nalogovaya-deklaraciya-usa-udalenno-cheklist.html"><span class="fsm5-reference-art" aria-hidden="true"><img alt="" loading="lazy" decoding="async" width="1200" height="675" src="/assets/fs-r4-covers/us-tax-return-prep-remote-checklist.webp"></span>Что подготовить для налоговой декларации</a></li><li><a href="/ru/blog/irs-notice-propushchen-tax-deadline-2026.html"><span class="fsm5-reference-art" aria-hidden="true"><img alt="" loading="lazy" decoding="async" width="1200" height="675" src="/assets/fs-r4-covers/irs-notice-missed-tax-deadline-2026.webp"></span>Если пришло письмо IRS</a></li></ul></div></section>
+ <section class="r4-band" id="what-to-gather"><div class="r4-wrap r4-layout"><div><p class="r4-kicker">Первый шаг</p><h2>Пока не знаете, с какой услуги начать?</h2><p class="r4-deck">Расскажите нам, что произошло или какой вопрос возник. Выбирать услугу и собирать все документы заранее не обязательно.</p></div><div><div class="r4-actions"><a class="r4-primary" href="/ru/contact/#structured-request">Задать вопрос</a><a class="r4-secondary" href="/ru/start-here/">С чего начать?</a></div><p class="r4-note" style="margin-top:1rem"><strong>Прежде чем написать:</strong> укажите штат, вид бизнеса, период и типы документов. Если EIN уже получен, достаточно об этом сказать. Не отправляйте номера EIN, SSN/ITIN, банковские реквизиты, пароли, сканы документов или декларации в первом сообщении.</p></div></div></section></main>
 
 <footer class="footer footer--premium fs-shared-footer" id="footer">
   <div class="container footer-shell">
@@ -254,7 +91,7 @@
     <div class="footer-grid">
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Бухгалтерское и налоговое сопровождение малого бизнеса в США.</p></div>
       <nav aria-label="Услуги в футере"><h3 class="footer-title">Услуги</h3><ul class="footer-links"><li><a href="/ru/services/company-formation.html">Регистрация бизнеса</a></li><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж / Sales Tax и DOR</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul></nav>
-      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li></ul></nav>
+      <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li><li><a href="/ru/start-here/">С чего начать?</a></li></ul></nav>
       <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#structured-request">Оставить запрос</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. Все права защищены.</p><nav class="footer-legal" aria-label="Юридические ссылки"><a href="/ru/privacy-policy.html">Политика конфиденциальности</a><a href="/ru/terms-and-conditions.html">Условия использования</a><a href="/ru/sms-consent.html">Согласие на SMS</a><a href="/services/" hreflang="en" lang="en">EN</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/ru/" target="_blank" rel="noopener nofollow" aria-label="Сайт разработан ProAI Expert"><span class="fs-studio-label">Сайт разработан</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>
