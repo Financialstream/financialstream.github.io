@@ -36,7 +36,7 @@
 <script defer src="/assets/js/fs-r4-shell-pages.js"></script>
 <link rel="stylesheet" href="/assets/css/fs-r4-shell.css">
 <script defer src="/assets/js/fs-r4-shell.js"></script>
-<link rel="stylesheet" href="/assets/css/fs-r51-contact.css">
+<link rel="stylesheet" href="/assets/css/fs-contact-hub-r21.css">
 </head>
 <body class="proto-body proto-page contact-page">
 <a class="fs-r4-skip" href="#fs-main-content">К основному содержанию</a>
@@ -48,8 +48,6 @@
     CONTACT_PHONE_DISPLAY: "+1 (206) 430-3464",
     CONTACT_LOCATION_EN: "Washington State, U.S.",
     CONTACT_LOCATION_RU: "штат Washington, США",
-    CALENDAR_URL: "https://calendar.app.google/xWh5kEQBoJvy9ien8",
-    GOOGLE_FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSeGVohbKaOOEevQnt3kPCTz7LuKFYxtgVx2o3trXWTPL7pIxw/viewform?usp=publish-editor",
     FORM_ENDPOINT: "https://formspree.io/f/xwvqekla",
     CONTACT_PAGE_EN: "/contact/",
     CONTACT_PAGE_RU: "/ru/contact/",
@@ -75,7 +73,7 @@
     </nav>
     <div class="header-actions">
       <div class="lang-switch" role="group" aria-label="Language switch RU"><a href="/contact/" hreflang="en" lang="en">EN</a></div>
-      <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить запрос</a>
+      <a class="btn btn-primary" href="/ru/contact/#contact-form">Оставить запрос</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-ru" aria-label="Открыть меню" data-menu-toggle><span aria-hidden="true">Меню</span></button>
     </div>
   </div>
@@ -89,123 +87,16 @@
     </nav>
     <div class="header-actions">
       <div class="lang-switch" role="group" aria-label="Language switch mobile RU"><a href="/contact/" hreflang="en" lang="en">EN</a></div>
-      <a class="btn btn-primary" href="/ru/contact/#structured-request">Оставить запрос</a>
+      <a class="btn btn-primary" href="/ru/contact/#contact-form">Оставить запрос</a>
     </div>
   </div>
 </header>
 
-<main class="r4-page r4-contact-page" id="fs-main-content" tabindex="-1">
-<section class="r4-contact-hero" aria-labelledby="r4-contact-title">
- <div class="r4-wrap r4-layout">
-  <div><p class="r4-kicker">Связь с Financial Stream LLC</p><h1 id="r4-contact-title">Расскажите, с чем нужна помощь.</h1><p class="r4-deck">Расскажите нам, какой вопрос возник, за какой период и есть ли известный срок. Не нужно заранее выбирать услугу или собирать все документы.</p><div class="r4-actions"><a class="r4-primary" href="#contact-form">Задать вопрос <span aria-hidden="true">↓</span></a><a class="r4-secondary" href="#contact-options-title">Способы связи</a></div><p class="r4-contact-micro"><span>Онлайн по США</span><span>Русский / English</span><span>QuickBooks Online</span></p></div>
-  <figure class="r51-contact-visual" aria-labelledby="contact-summary-title"><div class="r51-optical-stage"><img src="/assets/fs-r51-contact-art/contact-studio.webp" alt="" aria-hidden="true" width="1100" height="820" decoding="async" fetchpriority="high"><span class="r51-optical-light" aria-hidden="true"></span></div><figcaption id="contact-summary-title"><strong>FINANCIAL STREAM LLC</strong><span>Бухгалтерия и налоговая поддержка</span></figcaption></figure>
- </div>
-</section>
-<section class="r4-band r51-choice" aria-labelledby="contact-options-title">
- <div class="r4-wrap">
-  <div class="r51-choice-intro"><div><p class="r4-kicker">Способы связи</p><h2 id="contact-options-title">Как связаться с нами.</h2></div><p class="r51-choice-deck">Три способа начать. Выберите удобный вариант — мы уточним детали и согласуем следующий шаг.</p></div>
-  <div class="r51-channels" data-r4-reveal><article class="r51-channel r51-channel--message"><div class="r51-channel-head"><svg class="r51-glyph" viewBox="-3 -2 44 44" aria-hidden="true" focusable="false" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M5 5h25c3 0 5 2 5 5v15c0 3-2 5-5 5H16l-9 6v-6H5c-3 0-5-2-5-5V10c0-3 2-5 5-5Z"/><path d="M8 14h18M8 19h13"/></svg><span>01 / КОРОТКОЕ СООБЩЕНИЕ</span></div><div class="r51-channel-content"><h3>Задать вопрос</h3><p>Пока не знаете, какая услуга подойдёт? Расскажите, что хотите понять или проверить.</p><p class="r51-channel-sub">Для начала достаточно краткого описания.</p><a class="r4-primary" href="#contact-form">Открыть форму сообщения<span aria-hidden="true">↓</span></a></div></article><article class="r51-channel r51-channel--request" id="structured-request"><div class="r51-channel-head"><svg class="r51-glyph" viewBox="-3 -2 44 44" aria-hidden="true" focusable="false" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3h18l8 8v23H6zM24 3v8h8"/><path d="M12 17h14M12 22h14M12 27h10"/><path d="M0 10v28h25"/></svg><span>02 / ЗАПРОС</span></div><div class="r51-channel-content"><h3>Описать ситуацию</h3><p>Для учёта, отчётности, регистрации бизнеса или письма от ведомства укажите вид бизнеса, штат, период и известные сроки.</p><a class="r4-secondary" href="https://docs.google.com/forms/d/e/1FAIpQLSeGVohbKaOOEevQnt3kPCTz7LuKFYxtgVx2o3trXWTPL7pIxw/viewform?usp=publish-editor" target="_blank" rel="noopener">Открыть форму запроса<span aria-hidden="true">↗</span></a></div></article><article class="r51-channel r51-channel--calendar"><div class="r51-channel-head"><svg class="r51-glyph" viewBox="-3 -2 44 44" aria-hidden="true" focusable="false" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="7" width="32" height="29" rx="3"/><path d="M11 3v8M27 3v8M3 15h32M10 21h3m5 0h3m5 0h3m-19 6h3m5 0h3m5 0h3"/></svg><span>03 / ВСТРЕЧА</span></div><div class="r51-channel-content"><h3>Выбрать время</h3><p>Если вопрос лучше обсудить лично, откройте календарь после краткого описания ситуации.</p><a class="r4-secondary" href="https://calendar.app.google/xWh5kEQBoJvy9ien8" target="_blank" rel="noopener">Открыть календарь<span aria-hidden="true">↗</span></a></div></article></div>
-  <div class="r51-records"><div class="r51-records-lead"><svg class="r51-glyph" viewBox="-3 -2 44 44" aria-hidden="true" focusable="false" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9h14l4 4h15v23H3z"/><path d="M13 9V3h18v10M8 20h23M8 26h16"/></svg><div><h3>Нужно передать документы?</h3><p>Укажите, какие документы у вас есть. Согласуйте с нами способ передачи, прежде чем отправлять сами документы.</p></div></div><div><p>Не отправляйте сканы, декларации, пароли, номера EIN, SSN/ITIN или банковские реквизиты в первом сообщении.</p><a class="r4-textlink" href="#contact-form">Уточнить порядок передачи документов</a></div></div>
-  <div class="r51-direct"><strong>Связаться напрямую</strong><a href="tel:+12064303464">+1 (206) 430-3464</a><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></div>
- </div>
-</section>
-<section class="r4-band r4-band--soft" id="contact-form" aria-labelledby="contact-form-title">
- <div class="r4-wrap r4-layout r4-form-layout"><div class="r4-form-intro"><p class="r4-kicker">Первое сообщение</p><h2 id="contact-form-title">Короткий вопрос — без лишних данных.</h2><p>Расскажите о задаче своими словами. Если нужен более подробный разбор, используйте структурированный запрос.</p><p>Достаточно краткого описания. Мы не просим номера документов, декларации или данные сотрудников до согласования дальнейшего шага.</p><p class="r4-note" id="r4-form-privacy"><strong>Прежде чем написать:</strong> укажите штат, вид бизнеса, период и типы документов. Если EIN уже получен, достаточно об этом сказать. Не отправляйте номера EIN, SSN/ITIN, банковские реквизиты, пароли, сканы документов или декларации в первом сообщении.</p></div><form class="contact-form-card" action="https://formspree.io/f/xwvqekla" method="POST" data-fs-r4-contact-form data-form-endpoint="https://formspree.io/f/xwvqekla" novalidate aria-describedby="r4-form-privacy">
-        <div class="form-status" data-form-status role="status" aria-live="polite"></div>
-        <input name="_subject" type="hidden" value="Financial Stream - Website request">
-        <input id="formLang" name="site_lang" type="hidden" value="ru">
-        <input class="hp-field" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-        <label class="contact-field" for="contact-name">
-          <span>Имя</span>
-          <input id="contact-name" name="name" type="text" autocomplete="name" required data-error="Укажите имя.">
-          <small class="field-error" id="contact-name-error"></small>
-        </label>
-
-        <label class="contact-field" for="contact-email">
-          <span>Email</span>
-          <input id="contact-email" name="email" type="email" autocomplete="email" required data-error="Укажите корректный email.">
-          <small class="field-error" id="contact-email-error"></small>
-        </label>
-
-        <label class="contact-field" for="contact-phone">
-          <span>Телефон, необязательно</span>
-          <input id="contact-phone" name="phone" aria-describedby="r4-phone-hint" type="tel" autocomplete="tel">
-          <small id="r4-phone-hint">Обязательно, если вы выбрали связь по телефону.</small><small class="field-error" id="contact-phone-error"></small>
-        </label>
-
-        <label class="contact-field" for="contact-method">
-          <span>Удобный способ связи</span>
-          <select id="contact-method" name="preferred_contact_method">
-            <option value="">Выберите вариант</option>
-            <option>Email</option>
-            <option>Телефон</option>
-            <option>Любой вариант</option>
-          </select>
-          <small class="field-error" id="contact-method-error"></small>
-        </label>
-
-        <label class="contact-field" for="contact-topic">
-          <span>Тема обращения</span>
-          <select id="contact-topic" name="topic" required data-error="Выберите тему обращения.">
-            <option value="">Выберите тему</option>
-            <option>Бухгалтерия / QuickBooks</option>
-            <option>Sales tax</option>
-            <option>Payroll</option>
-            <option>Налоговая декларация</option>
-            <option>Регистрация бизнеса</option>
-            <option>Финансовый разбор</option>
-            <option>Пока не уверен(а)</option>
-          </select>
-          <small class="field-error" id="contact-topic-error"></small>
-        </label>
-
-        <label class="contact-field contact-field--full" for="contact-message">
-          <span>Сообщение</span>
-          <textarea id="contact-message" name="message" aria-describedby="r4-form-privacy" rows="6" required minlength="12" data-error="Добавьте сообщение минимум из 12 символов."></textarea>
-          <small class="field-error" id="contact-message-error"></small>
-        </label>
-
-        <div class="contact-field contact-field--full contact-consent">
-          <label class="contact-checkbox">
-            <input name="sms_consent" type="checkbox" value="yes">
-            <span><strong>Согласие на SMS (необязательно):</strong> Я согласен(на), что Financial Stream LLC может отправить мне SMS по моему обращению или при пропущенном звонке (только по вопросам сервиса). Частота сообщений зависит от ситуации. Могут применяться тарифы оператора. STOP — отказ, HELP — помощь.</span>
-          </label>
-          <p class="contact-legal-note">Отправляя форму, вы подтверждаете ознакомление с <a href="/ru/privacy-policy.html">Политикой конфиденциальности</a> и <a href="/ru/terms-and-conditions.html">Условиями использования</a>. <a href="/ru/sms-consent.html">Согласие на SMS</a></p>
-        </div>
-
-        <button class="r4-primary contact-submit" type="submit">Отправить сообщение</button>
-      </form></div>
-</section>
-<section class="r4-band r4-process" data-r4-reveal aria-labelledby="contact-next-title">
- <div class="r4-wrap r4-layout r4-process-layout"><div><p class="r4-kicker">После обращения</p><h2 id="contact-next-title">Что происходит после обращения?</h2><p class="r4-deck">Вы не обязаны знать заранее, как называется услуга или как собрать документы. Сначала разберёмся в задаче.</p></div><ol id="detailed-title" class="r4-process-ledger" aria-label="После обращения"><li class="r4-process-step"><span>01</span><div><h3>Вы описываете ситуацию</h3><p>Уточните, что нужно понять или проверить, и за какой период.</p></div></li><li class="r4-process-step"><span>02</span><div><h3>Мы рассмотрим ваш запрос</h3><p>Определим, каких сведений не хватает и какая услуга подходит.</p></div></li><li class="r4-process-step"><span>03</span><div><h3>Согласуем следующий шаг</h3><p>При необходимости договоримся о звонке или безопасном способе передать документы.</p></div></li></ol></div>
-</section>
-<section class="section section--compact contact-testimonials-section" aria-labelledby="contact-testimonials-title">
-    <div class="container">
-      <div class="section-heading contact-testimonials-heading">
-        <div class="eyebrow">Отзывы клиентов</div>
-        <h2 id="contact-testimonials-title">Отзывы клиентов</h2>
-        <p class="lead">Отзывы клиентов о работе с Financial Stream LLC.</p>
-      </div>
-      <div class="trust-marquee contact-testimonials-carousel" aria-label="Карусель отзывов клиентов">
-        <div class="trust-marquee__track">
-          <div class="trust-marquee__group contact-testimonials-grid">
-            <article class="trust-card trust-card--testimonial trust-card--champagne" data-testimonial-origin="new"><div class="trust-card__top"><span class="trust-tag trust-tag--filing" data-glyph="tax">Налоги</span><span class="trust-quote" aria-hidden="true">&ldquo;</span></div><blockquote>В этом году впервые обратился к Татьяне из Financial Stream LLC по налогам по рекомендации и остался максимально доволен этим опытом. Видно, что человек действительно разбирается в своей сфере и любит то, чем занимается. Большое спасибо за ваш труд.</blockquote><div class="trust-author"><span class="trust-marker trust-marker--ring" aria-hidden="true"></span>Ишхан Сарибекян &middot; Клиент</div></article>
-            <article class="trust-card trust-card--testimonial trust-card--base" data-testimonial-origin="old"><div class="trust-card__top"><span class="trust-tag trust-tag--ops" data-glyph="ledger">Восстановление учёта</span><span class="trust-quote" aria-hidden="true">&ldquo;</span></div><blockquote>Мы пришли с запущенным учётом и без понятного ежемесячного процесса. Financial Stream аккуратно всё восстановили, объяснили отчёты простым языком и помогли выстроить учёт, которому теперь можно доверять.</blockquote><div class="trust-author"><span class="trust-marker trust-marker--orb" aria-hidden="true"></span>Алексей &middot; клиент</div></article>
-            <article class="trust-card trust-card--testimonial trust-card--sage" data-testimonial-origin="new"><div class="trust-card__top"><span class="trust-tag trust-tag--communication" data-glyph="clarity">Налоги и отчётность</span><span class="trust-quote" aria-hidden="true">&ldquo;</span></div><blockquote>Хочу выразить огромную благодарность Татьяне из Financial Stream LLC за помощь и профессионализм. У нас были вопросы по налогам и отчётности, и мы не знали, как правильно всё решить. Татьяна помогла разобраться, спокойно объяснила ситуацию и профессионально помогла с вопросами. Рекомендую Financial Stream LLC тем, кому нужна помощь с налогами и отчётностью.</blockquote><div class="trust-author"><span class="trust-marker trust-marker--capsule" aria-hidden="true"></span>Мариам Кислица &middot; Владелица бизнеса, beauty services</div></article>
-            <article class="trust-card trust-card--testimonial trust-card--steel" data-testimonial-origin="old"><div class="trust-card__top"><span class="trust-tag trust-tag--ops" data-glyph="payroll">Зарплатные отчёты / payroll</span><span class="trust-quote" aria-hidden="true">&ldquo;</span></div><blockquote>Профессионально, быстро и по делу. Ежемесячные отчёты стали понятнее, вопросы по зарплатным отчётам / payroll закрываются без затяжек, а квартальная отчётность больше не ощущается как срочная гонка в последний момент.</blockquote><div class="trust-author"><span class="trust-marker trust-marker--orb" aria-hidden="true"></span>Виктор &middot; клиент</div></article>
-            <article class="trust-card trust-card--proof trust-card--metallic" aria-label="Подтверждённый опыт Financial Stream"><div class="trust-card__top"><span class="trust-tag trust-tag--proof" data-glyph="clarity">Подтверждённый опыт</span></div><h3>Опыт в бухгалтерии, налогах и документах</h3><div class="trust-metrics"><p><strong>127+</strong> <span>компаний получили поддержку</span></p><p><strong>300+</strong> <span>налоговых форм и деклараций подано · январь–апрель 2026</span></p></div><p class="trust-proof-copy">Эти цифры отражают нашу регулярную работу с учётом и декларациями.</p></article>
-            <article class="trust-card trust-card--testimonial trust-card--platinum" data-testimonial-origin="new"><div class="trust-card__top"><span class="trust-tag trust-tag--filing" data-glyph="tax">Налоговая помощь</span><span class="trust-quote" aria-hidden="true">&ldquo;</span></div><blockquote>Хочу оставить огромную благодарность Татьяне из Financial Stream LLC за её профессионализм и помощь с налогами. Это человек, который действительно знает своё дело и относится к работе очень ответственно. Всё было сделано внимательно, понятно и спокойно, без лишнего стресса. Очень приятно работать с человеком, которому можно доверять. Спасибо большое за помощь, терпение и профессиональный подход.</blockquote><div class="trust-author"><span class="trust-marker trust-marker--ring" aria-hidden="true"></span>Лариса Кислица &middot; Владелица бизнеса, nail services</div></article>
-            <article class="trust-card trust-card--testimonial trust-card--champagne" data-testimonial-origin="old"><div class="trust-card__top"><span class="trust-tag trust-tag--filing" data-glyph="tax">Налоговая подготовка</span><span class="trust-quote" aria-hidden="true">&ldquo;</span></div><blockquote>Сезон налоговой подготовки стал гораздо спокойнее, когда документы разложили по понятному списку. Мне понравилось, что вопросы уточняли заранее, а не в последний момент перед подготовкой декларации.</blockquote><div class="trust-author"><span class="trust-marker trust-marker--ring" aria-hidden="true"></span>Майкл Т. &middot; подрядчик</div></article>
-            <article class="trust-card trust-card--testimonial trust-card--sage" data-testimonial-origin="new"><div class="trust-card__top"><span class="trust-tag trust-tag--communication" data-glyph="chat">Отчётность</span><span class="trust-quote" aria-hidden="true">&ldquo;</span></div><blockquote>Хотим выразить благодарность Татьяне из Financial Stream LLC за отличную работу. Настоящий профессионал своего дела. Всегда на связи, на вопросы отвечает чётко и понятно. Отчётность сдаётся в срок. Наши наилучшие рекомендации Financial Stream LLC.</blockquote><div class="trust-author"><span class="trust-marker trust-marker--capsule" aria-hidden="true"></span>Сергей Стратонов &middot; Владелец, STRATONOVSV LLC<br>Грузоперевозки</div></article>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-<section class="r4-band r4-contact-bottom" id="consultation" aria-labelledby="consultation-title">
- <div class="r4-wrap r4-layout"><div><p class="r4-kicker">Связь с Financial Stream</p><h2 id="consultation-title">Хотите обсудить лично?</h2><p class="r4-deck">Если разговор будет полезен после первичного запроса, можно выбрать время. Для коротких вопросов доступны email и телефон.</p><div class="r4-local-info"><a href="tel:+12064303464">+1 (206) 430-3464</a><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></div></div><div id="contact-notes-title"><h3>Не уверены, какая помощь нужна?</h3><p class="r4-deck">Ответьте на три простых вопроса, чтобы понять, с чего начать.</p><div class="r4-actions"><a class="r4-secondary" href="/ru/start-here/">С чего начать?</a><a class="r4-textlink" href="https://calendar.app.google/xWh5kEQBoJvy9ien8" target="_blank" rel="noopener">Выбрать время после обращения</a></div></div></div>
-</section></main>
+<main class="fs-contact-hub" id="fs-main-content" tabindex="-1"><section class="entry wrap" aria-labelledby="main-title"><div class="hero-copy"><p class="eyebrow">FINANCIAL STREAM LLC · КОНТАКТЫ</p><h1 id="main-title">Разберёмся с вашей задачей.</h1><p class="lead">Бухгалтерия, налоги и отчётность бизнеса. Расскажите, с чем нужна помощь, и мы определим, с чего начать.</p><div class="facts"><span>Район Сиэтла · штат Вашингтон · удалённо по США</span><span>На русском и английском</span></div><div class="hero-actions"><a class="primary" href="#inquiry">Оставить запрос</a><a class="text-action" href="tel:+12064303464"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.8 3h3.4l2 5-2.2 2.2c1.4 2.6 3.2 4.4 5.8 5.8l2.2-2.2 5 2v3.4c0 .9-.7 1.6-1.6 1.6C10.6 20.8 3.2 13.4 3.2 4.6 3.2 3.7 3.9 3 4.8 3Z"/></svg>Позвонить нам</a></div><button type="button" class="intro-link" data-intent="intro">Первое знакомство · 15 минут</button><figure class="hero-art"><img src="/assets/fs-r51-contact-art/contact-studio.webp" width="1100" height="820" alt="" aria-hidden="true"><figcaption><span>FINANCIAL STREAM LLC</span><span>На русском и английском</span></figcaption></figure><div class="direct"><p>ПРЯМАЯ СВЯЗЬ</p><a  href="tel:+12064303464">+1 (206) 430-3464</a><a  href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></div></div>
+<section class="inquiry" id="inquiry" aria-labelledby="formtitle"><span id="contact-form" class="hub-anchor" aria-hidden="true"></span><span id="structured-request" class="hub-anchor" aria-hidden="true"></span><p class="eyebrow">С ЧЕГО НАЧАТЬ</p><h2 id="formtitle">С чем нужна помощь?</h2><p class="formsub">Достаточно нескольких строк. Не нужны аккаунт или документы.</p><form id="form" action="https://formspree.io/f/xwvqekla" method="post" data-form-endpoint="https://formspree.io/f/xwvqekla" novalidate><input type="hidden" name="_subject" value="Financial Stream - Website request"><input type="hidden" name="site_lang" value="ru"><div class="hub-honeypot" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div><fieldset class="intent"><legend>Как вам удобнее начать?</legend><div class="intent-grid"><label class="intent-choice" id="choice-question"><input type="radio" name="request_type" value="question" checked><span>Задать вопрос</span></label><label class="intent-choice" id="choice-appointment"><input type="radio" name="request_type" value="appointment"><span>Запросить полноценный приём</span></label><label class="intent-choice" id="choice-intro"><input type="radio" name="request_type" value="intro"><span>Знакомство, 15 минут</span></label><label class="intent-choice" id="choice-documents"><input type="radio" name="request_type" value="documents"><span>Уточнить порядок передачи документов</span></label></div></fieldset><p id="intent-hint" class="intent-hint">Для короткого вопроса или запроса на услугу достаточно описать, что нужно.</p><label for="topic">Тема обращения<select id="topic" name="topic" required><option value="general">Выберите услугу</option><option value="bookkeeping">Бухгалтерия / QuickBooks</option><option value="tax">Налоговая декларация</option><option value="sales-tax">Sales Tax / DOR</option><option value="payroll">Payroll / L&amp;I</option><option value="formation">Регистрация бизнеса / EIN</option><option value="consulting">Финансовый разбор / документы</option><option value="unsure">Пока не уверен(а)</option></select></label><label for="name">Ваше имя<input id="name" name="name" autocomplete="name" required maxlength="100"></label><fieldset class="reply"><legend>Как с вами связаться?</legend><div class="reply-grid"><label><input type="radio" name="preferred_contact_method" value="email" checked>Email</label><label><input type="radio" name="preferred_contact_method" value="phone">Телефон</label></div></fieldset><label for="email" id="email-label">Email<input id="email" name="email" type="email" autocomplete="email" required maxlength="180"></label><label for="phone" id="phone-label" hidden>Номер телефона<input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" disabled maxlength="35"></label><label for="preferred-date" id="preferred-date-label" hidden>Желаемая дата (необязательно)<input id="preferred-date" type="date" name="preferred_date" disabled></label><label for="when" id="when-label" hidden>Удобное время (необязательно)<select id="when" name="time_preference" disabled><option value="flexible">В любое время</option><option value="morning">Утром (по тихоокеанскому времени)</option><option value="afternoon">Днём (по тихоокеанскому времени)</option></select><small>Время приёма подтвердим отдельно.</small></label><label for="message">Кратко опишите задачу<textarea id="message" name="message" placeholder="Например: нужно восстановить бухгалтерский учёт за три месяца." rows="3" required minlength="12" maxlength="1200"></textarea></label><details class="deadline"><summary>Есть срок отчётности или ответа? (необязательно)</summary><label for="deadline">Срок / дата<input type="date" id="deadline" name="deadline"></label><small>Укажите срок, если он известен. Это не гарантирует срочное выполнение.</small></details><p class="privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V6a4 4 0 0 1 8 0v4"/></svg>Не указывайте SSN/ITIN, EIN, банковские реквизиты, пароли и данные из налоговых документов.</p><label id="sms-consent" class="sms-consent" hidden><input type="checkbox" name="sms_consent" id="sms" value="yes" disabled><span><strong>Согласие на SMS (необязательно):</strong> Я согласен(на), что Financial Stream LLC может отправить мне SMS по моему обращению или при пропущенном звонке (только по вопросам сервиса). Частота сообщений зависит от ситуации. Могут применяться тарифы оператора. STOP — отказ, HELP — помощь. <a class="legal-link" href="/ru/sms-consent.html">Согласие на SMS</a>.</span></label><p class="legal-note">Отправляя запрос, вы подтверждаете ознакомление с <a class="legal-link" href="/ru/privacy-policy.html">Политикой конфиденциальности</a> и <a class="legal-link" href="/ru/terms-and-conditions.html">Условиями использования</a>.</p><button id="send" class="primary submit" type="submit" disabled>Отправить запрос</button><p id="result" role="status" aria-live="polite" class="result"></p></form></section></section>
+<section class="other wrap" id="consultation" aria-labelledby="other-title"><div class="section-intro"><h2 id="other-title">Другие варианты связи</h2><p>Иногда удобнее начать с короткого разговора. А если мы уже работаем вместе, поможем найти следующий шаг.</p></div><div class="alt-rows"><article><div class="symbol"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="7" width="24" height="21" rx="3"/><path d="M9 3v8M23 3v8M4 15h24M16 18v5M13.5 20.5h5"/></svg></div><div><p class="eyebrow small">НОВЫМ КЛИЕНТАМ</p><h3>Знакомство за 15 минут</h3><p>Для новых клиентов. Уточним ваш вопрос и следующий шаг за короткий разговор. Время согласовывается индивидуально.</p></div><button type="button" class="secondary" data-intent="intro">Запросить время знакомства</button></article><article><div class="symbol"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 6h9l3 4h10v17H5z"/><path d="M9 17h14M9 22h9"/></svg></div><div><p class="eyebrow small">ДЕЙСТВУЮЩИМ КЛИЕНТАМ</p><h3>Уже работаете с нами?</h3><p>Хотите передать документы или уточнить текущий вопрос? Подскажем порядок дальнейших действий. Не отправляйте налоговые документы по email.</p></div><button type="button" class="secondary" data-intent="documents">Уточнить порядок передачи</button></article></div></section>
+<section class="next wrap" aria-labelledby="next-title"><div class="next-head"><p class="eyebrow">FINANCIAL STREAM</p><h2 id="next-title">Что будет дальше</h2><p>Всё время — по тихоокеанскому часовому поясу.</p></div><ol><li><span class="step-num">01</span><div><h3>Рассмотрим ваш запрос</h3><p>На этом этапе аккаунт и документы не нужны.</p></div></li><li><span class="step-num">02</span><div><h3>Уточним задачу и сроки</h3><p>При необходимости обсудим объём работы.</p></div></li><li><span class="step-num">03</span><div><h3>Согласуем дальнейшие действия</h3><p>Встречи и порядок передачи документов подтвердим отдельно.</p></div></li></ol></section>
+</main><script type="application/json" id="fs-hub-i18n">{"states": ["Для короткого вопроса или запроса на услугу достаточно описать, что нужно.", "Для полноценного приёма согласуем объём работы и время, затем подтвердим встречу.", "Для новых клиентов: короткое знакомство, а не полноценный налоговый приём. Время согласуем отдельно.", "Не отправляйте личные документы здесь. Уточните порядок их безопасной передачи."], "msgshort": "Кратко опишите задачу (минимум 12 символов).", "invalid": "Проверьте заполнение полей.", "success": "Запрос получен. Свяжемся с вами, чтобы согласовать следующий шаг. Запись пока не подтверждена.", "error": "Не удалось отправить запрос. Попробуйте ещё раз или свяжитесь с нами по телефону."}</script>
 
 <footer class="footer footer--premium fs-shared-footer" id="footer">
   <div class="container footer-shell">
@@ -214,11 +105,12 @@
       <div class="footer-brand"><picture class="brand-logo-picture"><source srcset="/assets/brand/financial-stream/brand-footer-clear.webp" type="image/webp"><img class="footer-logo" src="/assets/brand/financial-stream/brand-footer-clear.png" alt="Financial Stream LLC" width="640" height="203" decoding="async"></picture><p class="footer-brand-name">Financial Stream LLC</p><p class="footer-note">Бухгалтерское и налоговое сопровождение малого бизнеса в США.</p></div>
       <nav aria-label="Услуги в футере"><h3 class="footer-title">Услуги</h3><ul class="footer-links"><li><a href="/ru/services/company-formation.html">Регистрация бизнеса</a></li><li><a href="/ru/services/quickbooks-bookkeeping.html">Бухгалтерия в QuickBooks</a></li><li><a href="/ru/services/sales-tax-dor-reporting.html">Налог с продаж / Sales Tax и DOR</a></li><li><a href="/ru/services/payroll-li-quarterly.html">Payroll / L&amp;I</a></li><li><a href="/ru/services/tax-returns.html">Налоговые декларации</a></li><li><a href="/ru/services/financial-consulting.html">Финансовый разбор</a></li></ul></nav>
       <nav aria-label="Навигация в футере"><h3 class="footer-title">Навигация</h3><ul class="footer-links"><li><a href="/ru/services/">Услуги</a></li><li><a href="/ru/about/">О нас</a></li><li><a href="/ru/blog/">Материалы</a></li><li><a href="/ru/contact/">Контакты</a></li><li><a href="/ru/start-here/">С чего начать?</a></li></ul></nav>
-      <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#structured-request">Оставить запрос</a></div>
+      <div class="footer-contact"><h3 class="footer-title">Контакты</h3><ul class="footer-links footer-contact-list"><li data-contact-icon="phone"><a href="tel:+12064303464">+1 (206) 430-3464</a></li><li data-contact-icon="email"><a href="mailto:financialstreamllc@gmail.com">financialstreamllc@gmail.com</a></li></ul><a class="footer-contact-cta" href="/ru/contact/#contact-form">Оставить запрос</a></div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Financial Stream LLC. Все права защищены.</p><nav class="footer-legal" aria-label="Юридические ссылки"><a href="/ru/privacy-policy.html">Политика конфиденциальности</a><a href="/ru/terms-and-conditions.html">Условия использования</a><a href="/ru/sms-consent.html">Согласие на SMS</a><a href="/contact/" hreflang="en" lang="en">EN</a></nav><a class="footer-credit fs-studio-credit fs-studio-credit--inline" href="https://proai-expert.com/ru/" target="_blank" rel="noopener nofollow" aria-label="Сайт разработан ProAI Expert"><span class="fs-studio-label">Сайт разработан</span><span class="fs-studio-cube"><img src="/assets/brand/proai-expert/quickbooks-studio-signature.png" alt="" width="32" height="32" loading="lazy" decoding="async"></span><b class="fs-studio-name">ProAI Expert</b></a></div>
   </div>
 </footer>
 <script src="../../assets/js/site.js"></script>
+<script src="/assets/js/fs-contact-hub-r21.js" defer></script>
 </body>
 </html>
